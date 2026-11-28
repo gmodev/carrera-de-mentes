@@ -128,5 +128,20 @@
   "menu.reviewAria": "Repassar les {n} preguntes que et costen de {unit}",
   "menu.notStarted": "Sense començar",
   "menu.level": "{level} · {p} % dominat",
-  "menu.reviewAria1": "Repassar la pregunta que et costa de {unit}"
+  "menu.reviewAria1": "Repassar la pregunta que et costa de {unit}",
+  "menu.resKicker": "📖 Abans de jugar",
+  "menu.resTitle": "Resum: {unit}",
+  "menu.resSub": "Trucs, exemples i un minirepte",
+  "menu.resGo": "▶ Veure la presentació",
+  "menu.resAria": "Veure el resum de {unit}",
+  "resumen.title": "Resum · {unit}",
+  "resumen.tagline": "El que has de saber abans de jugar.",
+  "resumen.role": "presentació",
+  "resumen.close": "✕ Tanca",
+  "resumen.prev": "← Anterior",
+  "resumen.next": "Següent →",
+  "resumen.count": "{i} / {n}",
+  "resumen.goTo": "Anar a la diapositiva {n}",
+  "resumen.readyTitle": "Preparats? 🎯",
+  "resumen.readyText": "Ara, a guanyar els 6 formatgets."
 }

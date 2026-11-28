@@ -1,0 +1,16 @@
+/**
+ * Presentaciones de resumen («📖 Antes de jugar»). Son opcionales y van por unidad:
+ * a diferencia de las preguntas (solo YAML), cada una tiene ejemplos interactivos
+ * hechos a medida, así que viven en código. Para añadir otra, se escribe su módulo
+ * y se registra aquí con la clave de la unidad («materia/unidad»).
+ */
+import type { Unit } from "../../data/schema";
+import { unitKey } from "../../data/keys";
+import { divisibilidad } from "./divisibilidad";
+import type { Presentacion } from "./types";
+
+const PRESENTACIONES: Record<string, Presentacion> = {
+  "matematicas/u03-divisibilidad": divisibilidad,
+};
+
+export const presentacionDe = (u: Unit): Presentacion | undefined => PRESENTACIONES[unitKey(u)];

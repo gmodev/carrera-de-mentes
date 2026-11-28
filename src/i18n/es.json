@@ -128,5 +128,20 @@
   "menu.reviewAria": "Repasar las {n} preguntas que te cuestan de {unit}",
   "menu.notStarted": "Sin empezar",
   "menu.level": "{level} · {p} % dominado",
-  "menu.reviewAria1": "Repasar la pregunta que te cuesta de {unit}"
+  "menu.reviewAria1": "Repasar la pregunta que te cuesta de {unit}",
+  "menu.resKicker": "📖 Antes de jugar",
+  "menu.resTitle": "Resumen: {unit}",
+  "menu.resSub": "Trucos, ejemplos y un mini-reto",
+  "menu.resGo": "▶ Ver presentación",
+  "menu.resAria": "Ver el resumen de {unit}",
+  "resumen.title": "Resumen · {unit}",
+  "resumen.tagline": "Lo que tienes que saber antes de jugar.",
+  "resumen.role": "presentación",
+  "resumen.close": "✕ Cerrar",
+  "resumen.prev": "← Anterior",
+  "resumen.next": "Siguiente →",
+  "resumen.count": "{i} / {n}",
+  "resumen.goTo": "Ir a la diapositiva {n}",
+  "resumen.readyTitle": "¿Listo? 🎯",
+  "resumen.readyText": "Ahora, a ganar los 6 quesitos."
 }

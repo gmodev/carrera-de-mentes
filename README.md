@@ -38,7 +38,8 @@ src/
   progress/  progreso guardado en localStorage
   i18n/      textos de interfaz: es.json y va.json
   audio/     música y efectos de 8 bits con Web Audio
-  ui/        pantallas: menú, preparación, partida, progreso
+  ui/        pantallas: menú, preparación, partida, progreso y resumen
+  ui/resumen/  presentaciones «📖 Antes de jugar» (por ahora, Matemáticas U3)
   pwa/       generación del service worker
   pages/index.astro   la página (carga y valida el contenido al compilar)
 tests/unit   Vitest
@@ -127,6 +128,19 @@ No hay que tocar código: el juego descubre las carpetas solo.
 2. **Materia nueva:** crea `src/data/subjects/<materia>/subject.yaml` (con `id` igual que el nombre de la carpeta, nombre, emoji, `orden` en el menú y al menos 4 personajes) y dentro, una carpeta por unidad como en el paso 1.
 3. **Fondo (opcional):** pon un `fondo.svg` en la carpeta de la materia. Es un mosaico que se repite cada 520 px y se muestra muy tenue detrás del juego y en su tarjeta del menú; el de Historia son pinturas rupestres. Solo puede contener dibujo: sin scripts, sin eventos, sin enlaces a archivos externos (los `<use href="#id">` internos sí valen) y como mucho 40 KB. Si no lo cumple, el build falla.
 4. Ejecuta `npm test` y `npm run build`.
+
+## Resumen «📖 Antes de jugar» (presentación)
+
+Una unidad puede tener, además, una presentación de repaso: en el menú sale una tarjeta rosa al lado de la unidad («Resumen: U3 · Divisibilidad») que abre diapositivas con Anterior/Siguiente, los puntos de abajo, las flechas del teclado o deslizando el dedo (Escape cierra). La última diapositiva lleva a preparar la partida.
+
+Hoy solo la tiene **Matemáticas, unidad 3**: una diapositiva por color con un ejemplo del libro para tocar (el listón, los trucos de las tablas con «Pon tu número», la criba, los taxis y autobuses para el mín.c.m., el patio y las garrafas para el máx.c.d.), el duelo **mín.c.m. 🆚 máx.c.d.** y un mini-reto de 8 problemas del libro. El texto está solo en castellano. Los trucos del 4, 6 y 25 no están en el libro y salen marcados como «extra».
+
+A diferencia de las preguntas, las presentaciones **no son solo YAML**: cada una tiene ejemplos interactivos hechos a medida.
+
+- `src/ui/resumen/divisibilidad.ts`: las diapositivas de la unidad 3.
+- `src/ui/resumen/datos-divisibilidad.ts`: los ejemplos y problemas (las soluciones se calculan, no se escriben a mano).
+- `src/ui/resumen/mates.ts`: mcd, mcm, factorización y trucos de las tablas (funciones puras, probadas en `tests/unit/resumen.test.ts`).
+- `src/ui/resumen/index.ts`: el registro. Para añadir la presentación de otra unidad, se escribe su módulo y se añade aquí con su clave (`materia/unidad`).
 
 ## Progreso y modo Repaso
 
