@@ -267,3 +267,103 @@ test("con 2 jugadores, la pantalla final muestra el podio", async ({ page }) => 
   await expect(page.getByRole("list", { name: "Classificació" })).toBeVisible();
   await expect(page.locator(".win.anim")).toHaveCount(0);
 });
+
+test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y ¡A jugar!", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/");
+  // Solo Matemáticas tiene resumen
+  await expect(page.locator(".rescard")).toHaveCount(1);
+  await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(0);
+  await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
+
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unidad 3: Divisibilidad");
+  const count = page.locator(".pres-count");
+  const next = () => page.locator("#next").click();
+  await expect(count).toHaveText("1 / 10");
+
+  // 1. El listón
+  await next();
+  await page.getByRole("button", { name: "✂️ Trozos de 25 cm" }).click();
+  await expect(page.locator("#out")).toContainText("sobran 10");
+  // 2. Múltiplos: siempre hay otro
+  await next();
+  await page.getByRole("button", { name: "+ otro múltiplo" }).click();
+  await expect(page.locator(".mchip")).toHaveCount(5);
+  // 3. Trucos: el 72 está en la tabla del 3 porque 7 + 2 = 9
+  await next();
+  await expect(page.locator(".trick .xtra")).toHaveCount(3);
+  const input = page.getByLabel("🧪 Pon tu número:");
+  await input.fill("72");
+  await expect(page.locator('.trick[data-d="3"]')).toHaveClass(/\bsi\b/);
+  await expect(page.locator('.trick[data-d="3"]')).toContainText("7 + 2 = 9");
+  await expect(page.locator('.trick[data-d="5"]')).toHaveClass(/\bno\b/);
+  // Las flechas no cambian de diapositiva mientras se escribe
+  await input.press("ArrowRight");
+  await expect(count).toHaveText("4 / 10");
+  // 4. Primos
+  await next();
+  await page.getByRole("button", { name: "🧹 Cribar" }).click();
+  await expect(page.locator("#cout")).toContainText("2, 3, 5, 7, 11, 13, 17, 19, 23 y 29");
+  for (let k = 0; k < 7; k++) await page.getByRole("button", { name: "▶ Siguiente paso" }).click();
+  await expect(page.locator("#fout")).toContainText("792 = 23 · 32 · 11");
+  // 5. mín.c.m. con los autobuses
+  await next();
+  await page.getByRole("button", { name: "🚌 Autobuses" }).click();
+  await page.getByRole("button", { name: "▶ Pasar el tiempo" }).click();
+  await expect(page.locator("#out")).toContainText("mín.c.m.(20, 30) = 60 → a las 3:00");
+  // 6. máx.c.d. con las garrafas
+  await next();
+  await page.getByRole("button", { name: "🫒 Garrafas" }).click();
+  await page.getByRole("button", { name: "30 L" }).click();
+  await expect(page.locator("#out")).toContainText("30 no es divisor de 80");
+  await page.getByRole("button", { name: "20 L" }).click();
+  await expect(page.locator("#out")).toContainText("máx.c.d.(80, 60) = 20");
+  // Duelo con 200 y 260
+  await next();
+  await page.getByRole("button", { name: "200 y 260" }).click();
+  await page.getByRole("button", { name: "Calcular" }).first().click();
+  await expect(page.locator("#rm")).toHaveText("23 · 52 · 13 = 2600");
+  await page.getByRole("button", { name: "Calcular" }).last().click();
+  await expect(page.locator("#rd")).toHaveText("22 · 5 = 20");
+  await expect(page.locator(".fac i.mcd")).toHaveCount(6);
+  // Mini-reto: falla el primero y acierta todos
+  await next();
+  const tipos = ["mcm", "mcd", "mcd", "mcm", "mcm", "mcd", "mcm", "mcd"];
+  for (const [k, tipo] of tipos.entries()) {
+    if (k === 0) {
+      await page.locator(`[data-a="${tipo === "mcm" ? "mcd" : "mcm"}"]`).click();
+      await expect(page.locator("#rout")).toContainText("Casi");
+    }
+    await page.locator(`[data-a="${tipo}"]`).click();
+    await expect(page.locator("#rout")).toContainText("¡Eso es!");
+    await page.getByRole("button", { name: "Siguiente →" }).first().click();
+  }
+  await expect(page.locator(".reto-q")).toContainText("7 de 8 a la primera");
+  // Final: a jugar esa unidad
+  await next();
+  await expect(count).toHaveText("10 / 10");
+  await page.getByRole("button", { name: "¡A jugar!" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Carrera de la Divisibilidad");
+
+  // Teclado: flecha a la derecha avanza y Escape vuelve al menú
+  await page.getByRole("button", { name: "← Menú" }).click();
+  await page.locator(".rescard").click();
+  await page.keyboard.press("ArrowRight");
+  await expect(count).toHaveText("2 / 10");
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("heading", { name: "Elige materia y unidad" })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("el resumen se ve bien a 400 px, sin scroll horizontal", async ({ page }) => {
+  await page.setViewportSize({ width: 400, height: 800 });
+  await page.goto("/");
+  await page.locator(".rescard").click();
+  for (let k = 1; k <= 10; k++) {
+    await expect(page.locator(".pres-count")).toHaveText(`${k} / 10`);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
+    expect(overflow, `diapositiva ${k}`).toBe(false);
+    if (k < 10) await page.locator("#next").click();
+  }
+});
