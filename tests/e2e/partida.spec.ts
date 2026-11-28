@@ -125,13 +125,15 @@ test("partida completa de 1 jugador de Historia", async ({ page }) => {
   // El progreso se ha guardado: la pregunta fallada aparece «por repasar».
   await page.locator("#tomenu").click();
   await page.getByRole("button", { name: "Ver mi progreso" }).click();
-  await expect(page.locator(".levels")).toContainText("1 por repasar");
+  // Hay varias unidades en «Mi progreso»: se mira solo la de Historia.
+  const historiaProgress = page.getByRole("region", { name: "Historia · Unidad 8: La prehistoria" });
+  await expect(historiaProgress.locator(".levels")).toContainText("1 por repasar");
   await expect(page.getByRole("button", { name: "Repasar lo que me cuesta" })).toBeVisible();
 
   // Menú: quesito de progreso y acceso directo al repaso; el fondo de Historia
   // solo aparece dentro de la materia.
   await page.getByRole("button", { name: "← Menú" }).click();
-  await expect(page.locator(".unit-pie svg")).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Unidad 8/ }).locator(".unit-pie svg")).toBeVisible();
   await expect(page.locator("body")).not.toHaveClass(/has-art/);
   await page.getByRole("button", { name: "Repasar la pregunta que te cuesta de Unidad 8: La prehistoria" }).click();
   await expect(page.getByRole("button", { name: "Repaso: solo lo que me cuesta" })).toHaveAttribute("aria-pressed", "true");
