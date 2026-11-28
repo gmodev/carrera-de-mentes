@@ -1,0 +1,14 @@
+# Materia: Matemáticas
+id: matematicas
+nombre: { es: Matemáticas, va: Matemàtiques }
+emoji: "🔢"
+orden: 20
+personajes:
+  - { emoji: "🦉", nombre: { es: Búho, va: Mussol } }
+  - { emoji: "🐙", nombre: { es: Pulpo, va: Polp } }
+  - { emoji: "🐝", nombre: { es: Abeja, va: Abella } }
+  - { emoji: "🐌", nombre: { es: Caracol, va: Caragol } }
+  - { emoji: "🦊", nombre: { es: Zorro, va: Rabosa } }
+  - { emoji: "🐼", nombre: { es: Panda, va: Panda } }
+  - { emoji: "🐬", nombre: { es: Delfín, va: Dofí } }
+  - { emoji: "🦋", nombre: { es: Mariposa, va: Papallona } }
