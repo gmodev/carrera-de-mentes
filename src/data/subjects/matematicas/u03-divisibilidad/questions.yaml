@@ -1,0 +1,771 @@
+# Matemáticas · Unidad 3 · Divisibilidad (libro, págs. 60-79)
+# 12 preguntas por tema, pensadas para cálculo mental (el juego tiene tiempo por pregunta):
+# números pequeños, factorizaciones ya dadas u opción múltiple para los cálculos largos.
+# Las respuestas de los ejercicios no vienen en el libro: se han calculado y comprobado con un programa.
+# Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
+
+# ---------- 1. La relación de divisibilidad (págs. 62-63, 79) ----------
+- id: mat-u03-001
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "60 es divisible por 15.", va: "60 és divisible per 15." }
+  explicacion: { es: "60 : 15 = 4 y no sobra nada: la división es exacta.", va: "60 : 15 = 4 i no sobra res: la divisió és exacta." }
+  fuente: "Libro, p. 62"
+  verificada: true
+
+- id: mat-u03-002
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "60 es divisible por 25.", va: "60 és divisible per 25." }
+  explicacion: { es: "60 : 25 = 2 y sobran 10: la división no es exacta.", va: "60 : 25 = 2 i en sobren 10: la divisió no és exacta." }
+  fuente: "Libro, p. 62"
+  verificada: true
+
+- id: mat-u03-003
+  tema: relacion
+  tipo: multiple
+  pregunta: { es: "Si la división a : b es exacta, decimos que…", va: "Si la divisió a : b és exacta, diem que…" }
+  correcta: { es: "a es múltiplo de b", va: "a és múltiple de b" }
+  incorrectas:
+    - { es: "b es múltiplo de a", va: "b és múltiple de a" }
+    - { es: "a es divisor de b", va: "a és divisor de b" }
+    - { es: "a y b son primos", va: "a i b són primers" }
+  explicacion: { es: "Si a : b es exacta, a es múltiplo de b y b es divisor de a.", va: "Si a : b és exacta, a és múltiple de b i b és divisor de a." }
+  fuente: "Libro, p. 62"
+  verificada: true
+
+- id: mat-u03-004
+  tema: relacion
+  tipo: multiple
+  pregunta: { es: "40 = 8 · 5. Entonces…", va: "40 = 8 · 5. Aleshores…" }
+  correcta: { es: "8 es divisor de 40", va: "8 és divisor de 40" }
+  incorrectas:
+    - { es: "40 es divisor de 8", va: "40 és divisor de 8" }
+    - { es: "8 es múltiplo de 40", va: "8 és múltiple de 40" }
+    - { es: "5 no es divisor de 40", va: "5 no és divisor de 40" }
+  explicacion: { es: "El mayor es múltiplo del menor y el menor es divisor del mayor: 8 y 5 son divisores de 40.", va: "El major és múltiple del menor i el menor és divisor del major: 8 i 5 són divisors de 40." }
+  fuente: "Libro, p. 62"
+  verificada: true
+
+- id: mat-u03-005
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "7 es múltiplo de 21.", va: "7 és múltiple de 21." }
+  explicacion: { es: "Es al revés: 21 es múltiplo de 7 (21 = 7 · 3). El mayor es el múltiplo.", va: "És al revés: 21 és múltiple de 7 (21 = 7 · 3). El major és el múltiple." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-006
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "12 es divisor de 120.", va: "12 és divisor de 120." }
+  explicacion: { es: "120 : 12 = 10, exacta.", va: "120 : 12 = 10, exacta." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-007
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "162 es múltiplo de 8.", va: "162 és múltiple de 8." }
+  explicacion: { es: "8 · 20 = 160, así que 162 : 8 da 20 y sobran 2.", va: "8 · 20 = 160, així que 162 : 8 dona 20 i en sobren 2." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-008
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "42 es divisible por 7.", va: "42 és divisible per 7." }
+  explicacion: { es: "42 : 7 = 6, exacta.", va: "42 : 7 = 6, exacta." }
+  fuente: "Libro, p. 63"
+  verificada: true
+
+- id: mat-u03-009
+  tema: relacion
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "54 es divisible por 8.", va: "54 és divisible per 8." }
+  explicacion: { es: "8 · 6 = 48 y 8 · 7 = 56: 54 : 8 da 6 y sobran 6.", va: "8 · 6 = 48 i 8 · 7 = 56: 54 : 8 dona 6 i en sobren 6." }
+  fuente: "Libro, p. 63"
+  verificada: true
+
+- id: mat-u03-010
+  tema: relacion
+  tipo: numerica
+  respuesta: 7
+  unidad: { es: autobuses, va: autobusos }
+  pregunta: { es: "Un colegio lleva de excursión a 294 alumnos en autobuses de 42 plazas, todos llenos. ¿Cuántos autobuses necesita?", va: "Un col·legi porta d'excursió 294 alumnes en autobusos de 42 places, tots plens. Quants autobusos necessita?" }
+  explicacion: { es: "42 · 7 = 294: la división 294 : 42 es exacta.", va: "42 · 7 = 294: la divisió 294 : 42 és exacta." }
+  fuente: "Libro, p. 63"
+  verificada: true
+
+- id: mat-u03-011
+  tema: relacion
+  tipo: multiple
+  pregunta: { es: "¿Se puede dividir una clase de 30 alumnos en equipos de 7 sin que sobre nadie?", va: "Es pot dividir una classe de 30 alumnes en equips de 7 sense que sobre ningú?" }
+  correcta: { es: "No: 30 : 7 da 4 y sobran 2", va: "No: 30 : 7 dona 4 i en sobren 2" }
+  incorrectas:
+    - { es: "Sí: salen 4 equipos justos", va: "Sí: ixen 4 equips justos" }
+    - { es: "Sí: 7 es divisor de 30", va: "Sí: 7 és divisor de 30" }
+    - { es: "No: 30 es un número primo", va: "No: 30 és un nombre primer" }
+  explicacion: { es: "7 · 4 = 28 y sobran 2 alumnos. 7 no es divisor de 30.", va: "7 · 4 = 28 i en sobren 2 alumnes. 7 no és divisor de 30." }
+  fuente: "Libro, p. 63"
+  verificada: true
+
+- id: mat-u03-012
+  tema: relacion
+  tipo: multiple
+  pregunta: { es: "¿Qué pareja está emparentada por la relación de divisibilidad?", va: "Quina parella està emparentada per la relació de divisibilitat?" }
+  correcta: { es: "90 y 15", va: "90 i 15" }
+  incorrectas:
+    - { es: "35 y 15", va: "35 i 15" }
+    - { es: "80 y 35", va: "80 i 35" }
+    - { es: "240 y 35", va: "240 i 35" }
+  explicacion: { es: "90 : 15 = 6, exacta. En las otras parejas la división no es exacta.", va: "90 : 15 = 6, exacta. En les altres parelles la divisió no és exacta." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+# ---------- 2. Múltiplos y divisores (págs. 64, 66, 76, 79) ----------
+- id: mat-u03-013
+  tema: multiplos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Un número distinto de cero tiene infinitos múltiplos.", va: "Un nombre diferent de zero té infinits múltiples." }
+  explicacion: { es: "Se obtienen multiplicándolo por 1, 2, 3, 4… y la serie no se acaba nunca.", va: "S'obtenen multiplicant-lo per 1, 2, 3, 4… i la sèrie no s'acaba mai." }
+  fuente: "Libro, p. 64"
+  verificada: true
+
+- id: mat-u03-014
+  tema: multiplos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El 1 es divisor de cualquier número.", va: "L'1 és divisor de qualsevol nombre." }
+  explicacion: { es: "Cualquier número a : 1 = a, siempre exacta.", va: "Qualsevol nombre a : 1 = a, sempre exacta." }
+  fuente: "Libro, p. 64"
+  verificada: true
+
+- id: mat-u03-015
+  tema: multiplos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Todo número es divisor de sí mismo.", va: "Tot nombre és divisor de si mateix." }
+  explicacion: { es: "a : a = 1, exacta. Por ejemplo, 18 : 18 = 1.", va: "a : a = 1, exacta. Per exemple, 18 : 18 = 1." }
+  fuente: "Libro, p. 64"
+  verificada: true
+
+- id: mat-u03-016
+  tema: multiplos
+  tipo: numerica
+  respuesta: 6
+  unidad: { es: divisores, va: divisors }
+  pregunta: { es: "¿Cuántos divisores tiene el 18?", va: "Quants divisors té el 18?" }
+  explicacion: { es: "1, 2, 3, 6, 9 y 18. Van por parejas: 1 · 18, 2 · 9, 3 · 6.", va: "1, 2, 3, 6, 9 i 18. Van per parelles: 1 · 18, 2 · 9, 3 · 6." }
+  fuente: "Libro, p. 64"
+  verificada: true
+
+- id: mat-u03-017
+  tema: multiplos
+  tipo: numerica
+  respuesta: 4
+  unidad: { es: divisores, va: divisors }
+  pregunta: { es: "¿Cuántos divisores tiene el 15?", va: "Quants divisors té el 15?" }
+  explicacion: { es: "1, 3, 5 y 15 (1 · 15 y 3 · 5).", va: "1, 3, 5 i 15 (1 · 15 i 3 · 5)." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-018
+  tema: multiplos
+  tipo: numerica
+  respuesta: 104
+  pregunta: { es: "¿Cuál es el primer múltiplo de 8 mayor que 100?", va: "Quin és el primer múltiple de 8 major que 100?" }
+  explicacion: { es: "8 · 12 = 96 (menor que 100) y 8 · 13 = 104.", va: "8 · 12 = 96 (menor que 100) i 8 · 13 = 104." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-019
+  tema: multiplos
+  tipo: numerica
+  respuesta: 1001
+  pregunta: { es: "¿Cuál es el primer múltiplo de 13 después de 1 000?", va: "Quin és el primer múltiple de 13 després de 1 000?" }
+  explicacion: { es: "13 · 77 = 1 001 (13 · 70 = 910 y 13 · 7 = 91).", va: "13 · 77 = 1 001 (13 · 70 = 910 i 13 · 7 = 91)." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-020
+  tema: multiplos
+  tipo: numerica
+  respuesta: 195
+  pregunta: { es: "Escribe el múltiplo de 13 que está entre 190 y 200.", va: "Escriu el múltiple de 13 que hi ha entre 190 i 200." }
+  explicacion: { es: "13 · 15 = 195. El anterior (182) y el siguiente (208) se salen.", va: "13 · 15 = 195. L'anterior (182) i el següent (208) en queden fora." }
+  fuente: "Libro, p. 76"
+  verificada: true
+
+- id: mat-u03-021
+  tema: multiplos
+  tipo: multiple
+  pregunta: { es: "¿Cuál es el número cuyos divisores son 1, 2, 3, 4, 6, 8, 12 y 24?", va: "Quin és el nombre que té per divisors 1, 2, 3, 4, 6, 8, 12 i 24?" }
+  correcta: { es: "24", va: "24" }
+  incorrectas:
+    - { es: "12", va: "12" }
+    - { es: "48", va: "48" }
+    - { es: "36", va: "36" }
+  explicacion: { es: "El mayor divisor de un número es el propio número: 24.", va: "El divisor més gran d'un nombre és el mateix nombre: 24." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-022
+  tema: multiplos
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estos números NO es múltiplo de 25?", va: "Quin d'aquests nombres NO és múltiple de 25?" }
+  correcta: { es: "105", va: "105" }
+  incorrectas:
+    - { es: "75", va: "75" }
+    - { es: "150", va: "150" }
+    - { es: "225", va: "225" }
+  explicacion: { es: "Los múltiplos de 25 son 25, 50, 75, 100, 125, 150, 175, 200, 225… El 105 no está.", va: "Els múltiples de 25 són 25, 50, 75, 100, 125, 150, 175, 200, 225… El 105 no hi és." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-023
+  tema: multiplos
+  tipo: multiple
+  pregunta: { es: "Los divisores van por parejas. Si 4 es divisor de 20, ¿cuál es su pareja?", va: "Els divisors van per parelles. Si 4 és divisor de 20, quina és la seua parella?" }
+  correcta: { es: "5", va: "5" }
+  incorrectas:
+    - { es: "10", va: "10" }
+    - { es: "16", va: "16" }
+    - { es: "2", va: "2" }
+  explicacion: { es: "4 · 5 = 20, así que 20 : 4 = 5 y 20 : 5 = 4.", va: "4 · 5 = 20, així que 20 : 4 = 5 i 20 : 5 = 4." }
+  fuente: "Libro, p. 64"
+  verificada: true
+
+- id: mat-u03-024
+  tema: multiplos
+  tipo: ordenar
+  pregunta: { es: "Ordena de menor a mayor todos los divisores de 44.", va: "Ordena de menor a major tots els divisors de 44." }
+  elementos:
+    - { es: "1", va: "1" }
+    - { es: "2", va: "2" }
+    - { es: "4", va: "4" }
+    - { es: "11", va: "11" }
+    - { es: "22", va: "22" }
+    - { es: "44", va: "44" }
+  explicacion: { es: "Parejas: 1 · 44, 2 · 22 y 4 · 11. No tiene más divisores.", va: "Parelles: 1 · 44, 2 · 22 i 4 · 11. No en té més." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+# ---------- 3. Criterios de divisibilidad (págs. 65-66, 76) ----------
+- id: mat-u03-025
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "516 es múltiplo de 2.", va: "516 és múltiple de 2." }
+  explicacion: { es: "Termina en cifra par (6).", va: "Acaba en xifra parella (6)." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-026
+  tema: criterios
+  tipo: multiple
+  pregunta: { es: "Un número es divisible por 5 si…", va: "Un nombre és divisible per 5 si…" }
+  correcta: { es: "termina en 0 o en 5", va: "acaba en 0 o en 5" }
+  incorrectas:
+    - { es: "solo si termina en 5", va: "només si acaba en 5" }
+    - { es: "la suma de sus cifras es múltiplo de 5", va: "la suma de les seues xifres és múltiple de 5" }
+    - { es: "termina en cifra par", va: "acaba en xifra parella" }
+  explicacion: { es: "Los múltiplos de 5, y solo ellos, terminan en 0 o en 5.", va: "Els múltiples de 5, i només ells, acaben en 0 o en 5." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-027
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "703 es múltiplo de 5.", va: "703 és múltiple de 5." }
+  explicacion: { es: "Termina en 3: no es múltiplo ni de 5 ni de 10.", va: "Acaba en 3: no és múltiple ni de 5 ni de 10." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-028
+  tema: criterios
+  tipo: multiple
+  pregunta: { es: "Un número es divisible por 10 si…", va: "Un nombre és divisible per 10 si…" }
+  correcta: { es: "termina en 0", va: "acaba en 0" }
+  incorrectas:
+    - { es: "termina en 0 o en 5", va: "acaba en 0 o en 5" }
+    - { es: "la suma de sus cifras es 10", va: "la suma de les seues xifres és 10" }
+    - { es: "tiene dos cifras", va: "té dues xifres" }
+  explicacion: { es: "Los múltiplos de 10 terminan en 0: 10, 20, 30…", va: "Els múltiples de 10 acaben en 0: 10, 20, 30…" }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-029
+  tema: criterios
+  tipo: multiple
+  pregunta: { es: "411 → 4 + 1 + 1 = 6. Entonces 411 es…", va: "411 → 4 + 1 + 1 = 6. Aleshores 411 és…" }
+  correcta: { es: "múltiplo de 3 pero no de 9", va: "múltiple de 3 però no de 9" }
+  incorrectas:
+    - { es: "múltiplo de 3 y de 9", va: "múltiple de 3 i de 9" }
+    - { es: "múltiplo de 9 pero no de 3", va: "múltiple de 9 però no de 3" }
+    - { es: "ni múltiplo de 3 ni de 9", va: "ni múltiple de 3 ni de 9" }
+  explicacion: { es: "6 es múltiplo de 3 pero no de 9.", va: "6 és múltiple de 3 però no de 9." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-030
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "432 es múltiplo de 9.", va: "432 és múltiple de 9." }
+  explicacion: { es: "4 + 3 + 2 = 9, que es múltiplo de 9 (y también de 3).", va: "4 + 3 + 2 = 9, que és múltiple de 9 (i també de 3)." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-031
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "473 es múltiplo de 3.", va: "473 és múltiple de 3." }
+  explicacion: { es: "4 + 7 + 3 = 14, que no es múltiplo de 3.", va: "4 + 7 + 3 = 14, que no és múltiple de 3." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-032
+  tema: criterios
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estos números es divisible por 3 y por 9?", va: "Quin d'aquests nombres és divisible per 3 i per 9?" }
+  correcta: { es: "513", va: "513" }
+  incorrectas:
+    - { es: "105", va: "105" }
+    - { es: "145", va: "145" }
+    - { es: "83", va: "83" }
+  explicacion: { es: "5 + 1 + 3 = 9. En 105 las cifras suman 6 (solo divisible por 3); en 145, 10, y en 83, 11.", va: "5 + 1 + 3 = 9. En 105 les xifres sumen 6 (només divisible per 3); en 145, 10, i en 83, 11." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-033
+  tema: criterios
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estos números es múltiplo de 5 pero NO de 10?", va: "Quin d'aquests nombres és múltiple de 5 però NO de 10?" }
+  correcta: { es: "85", va: "85" }
+  incorrectas:
+    - { es: "60", va: "60" }
+    - { es: "130", va: "130" }
+    - { es: "210", va: "210" }
+  explicacion: { es: "85 termina en 5. Los otros terminan en 0: son múltiplos de 5 y de 10.", va: "85 acaba en 5. Els altres acaben en 0: són múltiples de 5 i de 10." }
+  fuente: "Libro, p. 66"
+  verificada: true
+
+- id: mat-u03-034
+  tema: criterios
+  tipo: numerica
+  respuesta: 2
+  pregunta: { es: "¿Qué cifra pondrías en 2_8 para que sea divisible por 3? Hay varias: escribe la más pequeña.", va: "Quina xifra posaries en 2_8 perquè siga divisible per 3? N'hi ha diverses: escriu la més xicoteta." }
+  explicacion: { es: "2 + 8 = 10. Con un 2 suma 12, múltiplo de 3: 228. También valen 5 (258) y 8 (288).", va: "2 + 8 = 10. Amb un 2 suma 12, múltiple de 3: 228. També valen 5 (258) i 8 (288)." }
+  fuente: "Libro, p. 76"
+  verificada: true
+
+- id: mat-u03-035
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "418 es múltiplo de 11.", va: "418 és múltiple de 11." }
+  explicacion: { es: "Cifras de lugar par menos las de lugar impar: (4 + 8) − 1 = 11. Sí es múltiplo de 11.", va: "Xifres de lloc parell menys les de lloc senar: (4 + 8) − 1 = 11. Sí que és múltiple d'11." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+- id: mat-u03-036
+  tema: criterios
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "1 543 es múltiplo de 11.", va: "1 543 és múltiple d'11." }
+  explicacion: { es: "(5 + 3) − (1 + 4) = 3, que no es 0 ni múltiplo de 11.", va: "(5 + 3) − (1 + 4) = 3, que no és 0 ni múltiple d'11." }
+  fuente: "Libro, p. 65"
+  verificada: true
+
+# ---------- 4. Primos, compuestos y factorización (págs. 67-69, 76) ----------
+- id: mat-u03-037
+  tema: primos
+  tipo: multiple
+  pregunta: { es: "Un número primo es el que…", va: "Un nombre primer és el que…" }
+  correcta: { es: "solo tiene dos divisores: él mismo y la unidad", va: "només té dos divisors: ell mateix i la unitat" }
+  incorrectas:
+    - { es: "es impar", va: "és senar" }
+    - { es: "no tiene ningún divisor", va: "no té cap divisor" }
+    - { es: "tiene más de dos divisores", va: "té més de dos divisors" }
+  explicacion: { es: "Por ejemplo, 13 solo se puede dividir de forma exacta entre 1 y 13.", va: "Per exemple, 13 només es pot dividir de manera exacta entre 1 i 13." }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-038
+  tema: primos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El número 1 no es primo ni compuesto.", va: "El nombre 1 no és primer ni compost." }
+  explicacion: { es: "Solo tiene un divisor (él mismo), así que no se considera primo.", va: "Només té un divisor (ell mateix), així que no es considera primer." }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-039
+  tema: primos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "Si un número es impar, es primo.", va: "Si un nombre és senar, és primer." }
+  explicacion: { es: "Hay impares compuestos: 9 = 3 · 3, 15 = 3 · 5, 21 = 3 · 7…", va: "Hi ha senars compostos: 9 = 3 · 3, 15 = 3 · 5, 21 = 3 · 7…" }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-040
+  tema: primos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Todos los números primos, excepto el 2, son impares.", va: "Tots els nombres primers, excepte el 2, són senars." }
+  explicacion: { es: "Cualquier otro número par se puede dividir entre 2, así que es compuesto.", va: "Qualsevol altre nombre parell es pot dividir entre 2, així que és compost." }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-041
+  tema: primos
+  tipo: numerica
+  respuesta: 17
+  unidad: { es: primos, va: primers }
+  pregunta: { es: "¿Cuántos números primos hay menores que 60?", va: "Quants nombres primers hi ha menors que 60?" }
+  explicacion: { es: "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53 y 59.", va: "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53 i 59." }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-042
+  tema: primos
+  tipo: multiple
+  pregunta: { es: "Entre 47, 57, 67, 77 y 87 hay dos primos. ¿Cuáles son?", va: "Entre 47, 57, 67, 77 i 87 hi ha dos primers. Quins són?" }
+  correcta: { es: "47 y 67", va: "47 i 67" }
+  incorrectas:
+    - { es: "57 y 87", va: "57 i 87" }
+    - { es: "47 y 77", va: "47 i 77" }
+    - { es: "67 y 87", va: "67 i 87" }
+  explicacion: { es: "57 = 3 · 19, 77 = 7 · 11 y 87 = 3 · 29 son compuestos.", va: "57 = 3 · 19, 77 = 7 · 11 i 87 = 3 · 29 són compostos." }
+  fuente: "Libro, p. 67"
+  verificada: true
+
+- id: mat-u03-043
+  tema: primos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "91 es un número primo.", va: "91 és un nombre primer." }
+  explicacion: { es: "91 = 7 · 13, así que es compuesto.", va: "91 = 7 · 13, així que és compost." }
+  fuente: "Libro, p. 76"
+  verificada: true
+
+- id: mat-u03-044
+  tema: primos
+  tipo: multiple
+  pregunta: { es: "¿Cuál es la descomposición en factores primos de 36?", va: "Quina és la descomposició en factors primers de 36?" }
+  correcta: { es: "2<sup>2</sup> · 3<sup>2</sup>", va: "2<sup>2</sup> · 3<sup>2</sup>" }
+  incorrectas:
+    - { es: "4 · 9", va: "4 · 9" }
+    - { es: "2 · 3<sup>2</sup>", va: "2 · 3<sup>2</sup>" }
+    - { es: "2<sup>3</sup> · 3", va: "2<sup>3</sup> · 3" }
+  explicacion: { es: "36 = 4 · 9 = 2 · 2 · 3 · 3 = 2<sup>2</sup> · 3<sup>2</sup>. 4 · 9 no vale: 4 y 9 no son primos.", va: "36 = 4 · 9 = 2 · 2 · 3 · 3 = 2<sup>2</sup> · 3<sup>2</sup>. 4 · 9 no val: 4 i 9 no són primers." }
+  fuente: "Libro, p. 68"
+  verificada: true
+
+- id: mat-u03-045
+  tema: primos
+  tipo: multiple
+  pregunta: { es: "¿Cuál es la descomposición en factores primos de 792?", va: "Quina és la descomposició en factors primers de 792?" }
+  correcta: { es: "2<sup>3</sup> · 3<sup>2</sup> · 11", va: "2<sup>3</sup> · 3<sup>2</sup> · 11" }
+  incorrectas:
+    - { es: "2<sup>2</sup> · 3<sup>2</sup> · 11", va: "2<sup>2</sup> · 3<sup>2</sup> · 11" }
+    - { es: "2<sup>3</sup> · 3 · 11", va: "2<sup>3</sup> · 3 · 11" }
+    - { es: "2<sup>3</sup> · 3<sup>2</sup> · 13", va: "2<sup>3</sup> · 3<sup>2</sup> · 13" }
+  explicacion: { es: "792 : 2 : 2 : 2 = 99; 99 : 3 : 3 = 11. Así, 792 = 2<sup>3</sup> · 3<sup>2</sup> · 11.", va: "792 : 2 : 2 : 2 = 99; 99 : 3 : 3 = 11. Així, 792 = 2<sup>3</sup> · 3<sup>2</sup> · 11." }
+  fuente: "Libro, p. 68"
+  verificada: true
+
+- id: mat-u03-046
+  tema: primos
+  tipo: numerica
+  respuesta: 130
+  pregunta: { es: "¿Qué número tiene esta descomposición en factores primos: 2 · 5 · 13?", va: "Quin nombre té aquesta descomposició en factors primers: 2 · 5 · 13?" }
+  explicacion: { es: "2 · 5 = 10 y 10 · 13 = 130.", va: "2 · 5 = 10 i 10 · 13 = 130." }
+  fuente: "Libro, p. 68"
+  verificada: true
+
+- id: mat-u03-047
+  tema: primos
+  tipo: ordenar
+  pregunta: { es: "Ordena los pasos para descomponer un número en factores primos.", va: "Ordena els passos per a descompondre un nombre en factors primers." }
+  elementos:
+    - { es: "Divido entre 2 tantas veces como pueda", va: "Dividisc entre 2 tantes vegades com puga" }
+    - { es: "Después divido entre 3", va: "Després dividisc entre 3" }
+    - { es: "Luego entre 5, 7… (los siguientes primos)", va: "Després entre 5, 7… (els primers següents)" }
+    - { es: "Paro cuando el cociente es 1", va: "Pare quan el quocient és 1" }
+  explicacion: { es: "Se divide entre los primos de menor a mayor hasta llegar a 1.", va: "Es divideix entre els primers de menor a major fins a arribar a 1." }
+  fuente: "Libro, p. 68"
+  verificada: true
+
+- id: mat-u03-048
+  tema: primos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "8 = 2 · 2 · 2 y 36 = 2 · 2 · 3 · 3. Por tanto, 8 es divisor de 36.", va: "8 = 2 · 2 · 2 i 36 = 2 · 2 · 3 · 3. Per tant, 8 és divisor de 36." }
+  explicacion: { es: "Un divisor solo puede tener factores que estén en el número. 8 necesita tres doses y 36 solo tiene dos.", va: "Un divisor només pot tindre factors que estiguen en el nombre. 8 necessita tres dosos i 36 només en té dos." }
+  fuente: "Libro, p. 69"
+  verificada: true
+
+# ---------- 5. Mínimo común múltiplo (págs. 61, 70-72, 77, 79) ----------
+- id: mat-u03-049
+  tema: mcm
+  tipo: multiple
+  pregunta: { es: "El mínimo común múltiplo de varios números es…", va: "El mínim comú múltiple de diversos nombres és…" }
+  correcta: { es: "el menor de sus múltiplos comunes", va: "el menor dels seus múltiples comuns" }
+  incorrectas:
+    - { es: "el mayor de sus divisores comunes", va: "el major dels seus divisors comuns" }
+    - { es: "el producto de los números", va: "el producte dels nombres" }
+    - { es: "el menor de sus divisores comunes", va: "el menor dels seus divisors comuns" }
+  explicacion: { es: "Por ejemplo, los múltiplos comunes de 4 y 6 son 12, 24, 36… y el menor es 12.", va: "Per exemple, els múltiples comuns de 4 i 6 són 12, 24, 36… i el menor és 12." }
+  fuente: "Libro, p. 70"
+  verificada: true
+
+- id: mat-u03-050
+  tema: mcm
+  tipo: numerica
+  respuesta: 12
+  unidad: { es: días, va: dies }
+  pregunta: { es: "Una compañía de taxis lava los coches cada 4 días y revisa el aceite cada 6 días. ¿Cada cuántos días coinciden las dos tareas?", va: "Una companyia de taxis renta els cotxes cada 4 dies i revisa l'oli cada 6 dies. Cada quants dies coincideixen les dues tasques?" }
+  explicacion: { es: "Coinciden en los múltiplos comunes de 4 y 6. El menor es mín.c.m.(4, 6) = 12.", va: "Coincideixen en els múltiples comuns de 4 i 6. El menor és m.c.m.(4, 6) = 12." }
+  fuente: "Libro, p. 70"
+  verificada: true
+
+- id: mat-u03-051
+  tema: mcm
+  tipo: numerica
+  respuesta: 24
+  pregunta: { es: "mín.c.m.(6, 8) = ?", va: "m.c.m.(6, 8) = ?" }
+  explicacion: { es: "Múltiplos de 6: 6, 12, 18, 24… Múltiplos de 8: 8, 16, 24… El primero común es 24.", va: "Múltiples de 6: 6, 12, 18, 24… Múltiples de 8: 8, 16, 24… El primer comú és 24." }
+  fuente: "Libro, p. 70"
+  verificada: true
+
+- id: mat-u03-052
+  tema: mcm
+  tipo: numerica
+  respuesta: 36
+  pregunta: { es: "mín.c.m.(9, 12) = ?", va: "m.c.m.(9, 12) = ?" }
+  explicacion: { es: "Múltiplos de 9: 9, 18, 27, 36… Múltiplos de 12: 12, 24, 36… El primero común es 36.", va: "Múltiples de 9: 9, 18, 27, 36… Múltiples de 12: 12, 24, 36… El primer comú és 36." }
+  fuente: "Libro, p. 70"
+  verificada: true
+
+- id: mat-u03-053
+  tema: mcm
+  tipo: numerica
+  respuesta: 30
+  pregunta: { es: "mín.c.m.(10, 15) = ?", va: "m.c.m.(10, 15) = ?" }
+  explicacion: { es: "Múltiplos de 10: 10, 20, 30… Múltiplos de 15: 15, 30… El primero común es 30.", va: "Múltiples de 10: 10, 20, 30… Múltiples de 15: 15, 30… El primer comú és 30." }
+  fuente: "Libro, p. 70"
+  verificada: true
+
+- id: mat-u03-054
+  tema: mcm
+  tipo: numerica
+  respuesta: 30
+  pregunta: { es: "mín.c.m.(15, 30) = ?", va: "m.c.m.(15, 30) = ?" }
+  explicacion: { es: "30 es múltiplo de 15. Cuando uno es múltiplo del otro, el mín.c.m. es el mayor.", va: "30 és múltiple de 15. Quan un és múltiple de l'altre, el m.c.m. és el major." }
+  fuente: "Libro, p. 71"
+  verificada: true
+
+- id: mat-u03-055
+  tema: mcm
+  tipo: multiple
+  pregunta: { es: "Para calcular el mín.c.m. con la descomposición en factores primos, se toman…", va: "Per a calcular el m.c.m. amb la descomposició en factors primers, es prenen…" }
+  correcta: { es: "todos los factores (comunes y no comunes) con el mayor exponente", va: "tots els factors (comuns i no comuns) amb l'exponent més gran" }
+  incorrectas:
+    - { es: "solo los factores comunes con el menor exponente", va: "només els factors comuns amb l'exponent més xicotet" }
+    - { es: "solo los factores comunes con el mayor exponente", va: "només els factors comuns amb l'exponent més gran" }
+    - { es: "todos los factores con el menor exponente", va: "tots els factors amb l'exponent més xicotet" }
+  explicacion: { es: "El mín.c.m. tiene que ser múltiplo de todos, así que necesita todos sus factores.", va: "El m.c.m. ha de ser múltiple de tots, així que necessita tots els seus factors." }
+  fuente: "Libro, p. 71"
+  verificada: true
+
+- id: mat-u03-056
+  tema: mcm
+  tipo: multiple
+  pregunta: { es: "a = 2<sup>2</sup> · 3 · 5 y b = 2<sup>3</sup> · 5. ¿Cuánto vale mín.c.m.(a, b)?", va: "a = 2<sup>2</sup> · 3 · 5 i b = 2<sup>3</sup> · 5. Quant val m.c.m.(a, b)?" }
+  correcta: { es: "2<sup>3</sup> · 3 · 5 = 120", va: "2<sup>3</sup> · 3 · 5 = 120" }
+  incorrectas:
+    - { es: "2<sup>2</sup> · 5 = 20", va: "2<sup>2</sup> · 5 = 20" }
+    - { es: "2<sup>2</sup> · 3 · 5 = 60", va: "2<sup>2</sup> · 3 · 5 = 60" }
+    - { es: "2<sup>5</sup> · 3 · 5<sup>2</sup> = 2 400", va: "2<sup>5</sup> · 3 · 5<sup>2</sup> = 2 400" }
+  explicacion: { es: "Todos los factores con el mayor exponente: 2<sup>3</sup>, 3 y 5. 8 · 3 · 5 = 120.", va: "Tots els factors amb l'exponent més gran: 2<sup>3</sup>, 3 i 5. 8 · 3 · 5 = 120." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-057
+  tema: mcm
+  tipo: numerica
+  respuesta: 60
+  unidad: { es: minutos, va: minuts }
+  pregunta: { es: "El autobús rojo pasa cada 20 minutos y el verde, cada 30. Si pasan juntos a las 2 de la tarde, ¿cuántos minutos después vuelven a coincidir?", va: "L'autobús roig passa cada 20 minuts i el verd, cada 30. Si passen junts a les 2 de la vesprada, quants minuts després tornen a coincidir?" }
+  explicacion: { es: "mín.c.m.(20, 30) = 60: vuelven a coincidir a las 3.", va: "m.c.m.(20, 30) = 60: tornen a coincidir a les 3." }
+  fuente: "Libro, p. 72"
+  verificada: true
+
+- id: mat-u03-058
+  tema: mcm
+  tipo: numerica
+  respuesta: 24
+  unidad: { es: días, va: dies }
+  pregunta: { es: "Una fábrica envía mercancía a Valencia cada 6 días y a Sevilla cada 8 días. Hoy han coincidido. ¿Dentro de cuántos días volverán a coincidir?", va: "Una fàbrica envia mercaderia a València cada 6 dies i a Sevilla cada 8 dies. Hui han coincidit. D'ací a quants dies tornaran a coincidir?" }
+  explicacion: { es: "mín.c.m.(6, 8) = 24.", va: "m.c.m.(6, 8) = 24." }
+  fuente: "Libro, p. 72"
+  verificada: true
+
+- id: mat-u03-059
+  tema: mcm
+  tipo: numerica
+  respuesta: 36
+  unidad: { es: cm, va: cm }
+  pregunta: { es: "Apilamos cajas de 12 cm en un lado y de 18 cm en el otro. ¿A qué altura quedan las dos pilas iguales por primera vez?", va: "Apilem caixes de 12 cm en un costat i de 18 cm en l'altre. A quina altura queden les dues piles iguals per primera vegada?" }
+  explicacion: { es: "mín.c.m.(12, 18) = 36: 3 cajas de 12 y 2 de 18.", va: "m.c.m.(12, 18) = 36: 3 caixes de 12 i 2 de 18." }
+  fuente: "Libro, p. 61"
+  verificada: true
+
+- id: mat-u03-060
+  tema: mcm
+  tipo: numerica
+  respuesta: 120
+  unidad: { es: monedas, va: monedes }
+  pregunta: { es: "Unas monedas de 1 € se pueden empaquetar en cartuchos de 10 o de 15 sin que sobre ninguna. Hay más de 100 y menos de 150. ¿Cuántas monedas hay?", va: "Unes monedes d'1 € es poden empaquetar en cartutxos de 10 o de 15 sense que en sobre cap. N'hi ha més de 100 i menys de 150. Quantes monedes hi ha?" }
+  explicacion: { es: "mín.c.m.(10, 15) = 30. Múltiplos de 30: 30, 60, 90, 120, 150… El único entre 100 y 150 es 120.", va: "m.c.m.(10, 15) = 30. Múltiples de 30: 30, 60, 90, 120, 150… L'únic entre 100 i 150 és 120." }
+  fuente: "Libro, p. 77"
+  verificada: true
+
+# ---------- 6. Máximo común divisor (págs. 73-75, 79) ----------
+- id: mat-u03-061
+  tema: mcd
+  tipo: multiple
+  pregunta: { es: "El máximo común divisor de varios números es…", va: "El màxim comú divisor de diversos nombres és…" }
+  correcta: { es: "el mayor de sus divisores comunes", va: "el major dels seus divisors comuns" }
+  incorrectas:
+    - { es: "el menor de sus múltiplos comunes", va: "el menor dels seus múltiples comuns" }
+    - { es: "el mayor de los números", va: "el major dels nombres" }
+    - { es: "la suma de sus divisores", va: "la suma dels seus divisors" }
+  explicacion: { es: "Por ejemplo, los divisores comunes de 8 y 12 son 1, 2 y 4; el mayor es 4.", va: "Per exemple, els divisors comuns de 8 i 12 són 1, 2 i 4; el major és 4." }
+  fuente: "Libro, p. 73"
+  verificada: true
+
+- id: mat-u03-062
+  tema: mcd
+  tipo: numerica
+  respuesta: 4
+  unidad: { es: metros, va: metres }
+  pregunta: { es: "Se ponen maceteros en las esquinas y los bordes de un patio de 8 × 12 metros, a la misma distancia y gastando lo menos posible. ¿A cuántos metros va cada macetero del siguiente?", va: "Es posen testos en les cantonades i les vores d'un pati de 8 × 12 metres, a la mateixa distància i gastant el mínim possible. A quants metres va cada test del següent?" }
+  explicacion: { es: "La distancia tiene que ser divisor de 8 y de 12, y la mayor posible: máx.c.d.(8, 12) = 4.", va: "La distància ha de ser divisor de 8 i de 12, i la més gran possible: m.c.d.(8, 12) = 4." }
+  fuente: "Libro, p. 73"
+  verificada: true
+
+- id: mat-u03-063
+  tema: mcd
+  tipo: numerica
+  respuesta: 4
+  pregunta: { es: "máx.c.d.(12, 16) = ?", va: "m.c.d.(12, 16) = ?" }
+  explicacion: { es: "Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 16: 1, 2, 4, 8, 16. El mayor común es 4.", va: "Divisors de 12: 1, 2, 3, 4, 6, 12. Divisors de 16: 1, 2, 4, 8, 16. El major comú és 4." }
+  fuente: "Libro, p. 73"
+  verificada: true
+
+- id: mat-u03-064
+  tema: mcd
+  tipo: numerica
+  respuesta: 10
+  pregunta: { es: "máx.c.d.(20, 30) = ?", va: "m.c.d.(20, 30) = ?" }
+  explicacion: { es: "Divisores comunes de 20 y 30: 1, 2, 5 y 10. El mayor es 10.", va: "Divisors comuns de 20 i 30: 1, 2, 5 i 10. El major és 10." }
+  fuente: "Libro, p. 73"
+  verificada: true
+
+- id: mat-u03-065
+  tema: mcd
+  tipo: numerica
+  respuesta: 4
+  pregunta: { es: "máx.c.d.(8, 20) = ?", va: "m.c.d.(8, 20) = ?" }
+  explicacion: { es: "Divisores de 8: 1, 2, 4, 8. De ellos, 1, 2 y 4 dividen a 20. El mayor es 4.", va: "Divisors de 8: 1, 2, 4, 8. D'aquests, 1, 2 i 4 divideixen 20. El major és 4." }
+  fuente: "Libro, p. 73"
+  verificada: true
+
+- id: mat-u03-066
+  tema: mcd
+  tipo: numerica
+  respuesta: 15
+  pregunta: { es: "máx.c.d.(15, 30) = ?", va: "m.c.d.(15, 30) = ?" }
+  explicacion: { es: "30 es múltiplo de 15. Cuando uno es múltiplo del otro, el máx.c.d. es el menor.", va: "30 és múltiple de 15. Quan un és múltiple de l'altre, el m.c.d. és el menor." }
+  fuente: "Libro, p. 74"
+  verificada: true
+
+- id: mat-u03-067
+  tema: mcd
+  tipo: multiple
+  pregunta: { es: "Para calcular el máx.c.d. con la descomposición en factores primos, se toman…", va: "Per a calcular el m.c.d. amb la descomposició en factors primers, es prenen…" }
+  correcta: { es: "solo los factores comunes con el menor exponente", va: "només els factors comuns amb l'exponent més xicotet" }
+  incorrectas:
+    - { es: "todos los factores con el mayor exponente", va: "tots els factors amb l'exponent més gran" }
+    - { es: "solo los factores comunes con el mayor exponente", va: "només els factors comuns amb l'exponent més gran" }
+    - { es: "solo los factores no comunes", va: "només els factors no comuns" }
+  explicacion: { es: "El máx.c.d. tiene que dividir a todos, así que solo puede llevar lo que tienen en común.", va: "El m.c.d. ha de dividir-los tots, així que només pot portar el que tenen en comú." }
+  fuente: "Libro, p. 74"
+  verificada: true
+
+- id: mat-u03-068
+  tema: mcd
+  tipo: multiple
+  pregunta: { es: "a = 2<sup>2</sup> · 3 · 5 y b = 2<sup>3</sup> · 5. ¿Cuánto vale máx.c.d.(a, b)?", va: "a = 2<sup>2</sup> · 3 · 5 i b = 2<sup>3</sup> · 5. Quant val m.c.d.(a, b)?" }
+  correcta: { es: "2<sup>2</sup> · 5 = 20", va: "2<sup>2</sup> · 5 = 20" }
+  incorrectas:
+    - { es: "2<sup>3</sup> · 3 · 5 = 120", va: "2<sup>3</sup> · 3 · 5 = 120" }
+    - { es: "2 · 5 = 10", va: "2 · 5 = 10" }
+    - { es: "2<sup>3</sup> · 5 = 40", va: "2<sup>3</sup> · 5 = 40" }
+  explicacion: { es: "Factores comunes con el menor exponente: 2<sup>2</sup> y 5. 4 · 5 = 20.", va: "Factors comuns amb l'exponent més xicotet: 2<sup>2</sup> i 5. 4 · 5 = 20." }
+  fuente: "Libro, p. 79"
+  verificada: true
+
+- id: mat-u03-069
+  tema: mcd
+  tipo: numerica
+  respuesta: 20
+  unidad: { es: kg, va: kg }
+  pregunta: { es: "Hay que envasar 200 kg de manzanas y 260 kg de naranjas en cajones del mismo peso, con la mayor carga posible. ¿Cuántos kilos van en cada cajón?", va: "Cal envasar 200 kg de pomes i 260 kg de taronges en caixons del mateix pes, amb la càrrega més gran possible. Quants quilos van en cada caixó?" }
+  explicacion: { es: "máx.c.d.(200, 260) = 20 kg: 10 cajones de manzanas y 13 de naranjas.", va: "m.c.d.(200, 260) = 20 kg: 10 caixons de pomes i 13 de taronges." }
+  fuente: "Libro, p. 74"
+  verificada: true
+
+- id: mat-u03-070
+  tema: mcd
+  tipo: numerica
+  respuesta: 20
+  unidad: { es: litros, va: litres }
+  pregunta: { es: "Un bidón de 80 litros de aceite de oliva y otro de 60 de girasol se envasan en garrafas iguales, lo más grandes posible y sin mezclar. ¿Cuántos litros caben en cada garrafa?", va: "Un bidó de 80 litres d'oli d'oliva i un altre de 60 de gira-sol s'envasen en garrafes iguals, tan grans com siga possible i sense mesclar. Quants litres caben en cada garrafa?" }
+  explicacion: { es: "máx.c.d.(80, 60) = 20 L: 4 garrafas de oliva y 3 de girasol.", va: "m.c.d.(80, 60) = 20 L: 4 garrafes d'oliva i 3 de gira-sol." }
+  fuente: "Libro, p. 75"
+  verificada: true
+
+- id: mat-u03-071
+  tema: mcd
+  tipo: numerica
+  respuesta: 3
+  unidad: { es: cm, va: cm }
+  pregunta: { es: "En una hoja de 30 cm × 21 cm quieres dibujar una cuadrícula con cuadros lo más grandes posible y sin trozos. ¿Cuánto mide el lado de cada cuadro?", va: "En un full de 30 cm × 21 cm vols dibuixar una quadrícula amb quadres tan grans com siga possible i sense trossos. Quant mesura el costat de cada quadre?" }
+  explicacion: { es: "máx.c.d.(30, 21) = 3 cm: 10 cuadros a lo ancho y 7 a lo alto.", va: "m.c.d.(30, 21) = 3 cm: 10 quadres d'ample i 7 d'alt." }
+  fuente: "Libro, p. 75"
+  verificada: true
+
+- id: mat-u03-072
+  tema: mcd
+  tipo: numerica
+  respuesta: 60
+  unidad: { es: cm, va: cm }
+  pregunta: { es: "Un carpintero corta dos listones de 180 cm y 240 cm en trozos iguales, lo más largos posible y sin desperdiciar madera. ¿Cuánto mide cada trozo?", va: "Un fuster talla dos llistons de 180 cm i 240 cm en trossos iguals, tan llargs com siga possible i sense malbaratar fusta. Quant mesura cada tros?" }
+  explicacion: { es: "máx.c.d.(180, 240) = 60 cm: 3 trozos de un listón y 4 del otro.", va: "m.c.d.(180, 240) = 60 cm: 3 trossos d'un llistó i 4 de l'altre." }
+  fuente: "Libro, p. 75"
+  verificada: true

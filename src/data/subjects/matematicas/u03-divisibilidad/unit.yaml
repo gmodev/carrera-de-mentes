@@ -1,0 +1,39 @@
+# Unidad 3: Divisibilidad (libro, págs. 60-79). Los 6 temas son los 6 colores de la ruleta (en este orden).
+id: u03-divisibilidad
+orden: 3
+nombre: { es: "Unidad 3: Divisibilidad", va: "Unitat 3: Divisibilitat" }
+titulo: { es: Carrera de la Divisibilidad, va: Carrera de la Divisibilitat }
+descripcion:
+  es: Juego de preguntas de Matemáticas, unidad 3. Gira la ruleta, calcula de cabeza y reúne los 6 colores.
+  va: Joc de preguntes de Matemàtiques, unitat 3. Gira la ruleta, calcula de cap i reuneix els 6 colors.
+temas:
+  - id: relacion
+    nombre: { es: La relación de divisibilidad, va: La relació de divisibilitat }
+    corto: { es: Relación, va: Relació }
+    emoji: "🔗"
+    color: "#5BA4FF"
+  - id: multiplos
+    nombre: { es: Múltiplos y divisores, va: Múltiples i divisors }
+    corto: { es: Múltiplos, va: Múltiples }
+    emoji: "🧮"
+    color: "#FFD23F"
+  - id: criterios
+    nombre: { es: Criterios de divisibilidad, va: Criteris de divisibilitat }
+    corto: { es: Criterios, va: Criteris }
+    emoji: "🔍"
+    color: "#FF7AB6"
+  - id: primos
+    nombre: { es: "Primos, compuestos y factorización", va: "Primers, compostos i factorització" }
+    corto: { es: Primos, va: Primers }
+    emoji: "💎"
+    color: "#FF9F43"
+  - id: mcm
+    nombre: { es: Mínimo común múltiplo, va: Mínim comú múltiple }
+    corto: { es: mín.c.m., va: m.c.m. }
+    emoji: "🚌"
+    color: "#4ADE80"
+  - id: mcd
+    nombre: { es: Máximo común divisor, va: Màxim comú divisor }
+    corto: { es: máx.c.d., va: m.c.d. }
+    emoji: "🍊"
+    color: "#B79CFF"
