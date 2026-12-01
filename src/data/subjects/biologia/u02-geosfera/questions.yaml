@@ -1,0 +1,861 @@
+# Biología · Unidad 2 · La geosfera (libro, págs. 34-53; libro en valenciano)
+# 12 preguntas por tema. Todo sale de las fotos del libro (págs. 36-53).
+# Las actividades de «busca información» se han dejado fuera: sus respuestas no están en el libro.
+# Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
+
+# ---------- 1. La Tierra por dentro (págs. 36-37) ----------
+- id: bio-u02-001
+  tema: capas
+  tipo: multiple
+  pregunta: { es: "¿Qué es la geosfera?", va: "Què és la geosfera?" }
+  correcta: { es: "La parte rocosa y metálica de la Tierra", va: "La part rocosa i metàl·lica de la Terra" }
+  incorrectas:
+    - { es: "La capa de agua de la Tierra", va: "La capa d'aigua de la Terra" }
+    - { es: "La capa de gases que rodea la Tierra", va: "La capa de gasos que envolta la Terra" }
+    - { es: "El conjunto de los seres vivos", va: "El conjunt dels éssers vius" }
+  explicacion: { es: "La geosfera es la parte rocosa y metálica de la Tierra. Encima están la hidrosfera y la atmósfera.", va: "La geosfera és la part rocosa i metàl·lica de la Terra. Damunt hi ha la hidrosfera i l'atmosfera." }
+  fuente: "Libro, p. 36"
+  verificada: true
+
+- id: bio-u02-002
+  tema: capas
+  tipo: ordenar
+  pregunta: { es: "Ordena las capas de la geosfera, de fuera a dentro", va: "Ordena les capes de la geosfera, de fora a dins" }
+  elementos:
+    - { es: Corteza, va: Escorça }
+    - { es: Manto, va: Mantell }
+    - { es: Núcleo externo, va: Nucli extern }
+    - { es: Núcleo interno, va: Nucli intern }
+  explicacion: { es: "Corteza (hasta 50 km), manto (hasta 2900 km), núcleo externo (hasta 5150 km) y núcleo interno (hasta 6371 km).", va: "Escorça (fins a 50 km), mantell (fins a 2900 km), nucli extern (fins a 5150 km) i nucli intern (fins a 6371 km)." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-003
+  tema: capas
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El núcleo externo es la única capa de la geosfera que está en estado líquido.", va: "El nucli extern és l'única capa de la geosfera que es troba en estat líquid." }
+  explicacion: { es: "Sí: el núcleo externo es líquido (3000-5000 °C); el interno es sólido.", va: "Sí: el nucli extern és líquid (3000-5000 °C); l'intern és sòlid." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-004
+  tema: capas
+  tipo: multiple
+  pregunta: { es: "¿Cuál es la capa más voluminosa de la geosfera?", va: "Quina és la capa més voluminosa de la geosfera?" }
+  correcta: { es: El manto, va: El mantell }
+  incorrectas:
+    - { es: La corteza, va: L'escorça }
+    - { es: El núcleo externo, va: El nucli extern }
+    - { es: El núcleo interno, va: El nucli intern }
+  explicacion: { es: "El manto llega hasta los 2900 km. Es sólido pero de carácter plástico y está formado sobre todo por peridotitas.", va: "El mantell arriba fins als 2900 km. És sòlid, però de caràcter plàstic, i el formen principalment peridotites." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-005
+  tema: capas
+  tipo: numerica
+  respuesta: 2900
+  unidad: { es: km, va: km }
+  pregunta: { es: "¿Hasta qué profundidad, en kilómetros, llega el manto?", va: "Fins a quina profunditat, en quilòmetres, arriba el mantell?" }
+  explicacion: { es: "El manto está debajo de la corteza y llega hasta los 2900 km. Ahí empieza el núcleo externo.", va: "El mantell està davall de l'escorça i s'estén fins als 2900 km. Ací comença el nucli extern." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-006
+  tema: capas
+  tipo: multiple
+  pregunta: { es: "¿De qué está compuesto sobre todo el núcleo de la Tierra?", va: "De què està compost sobretot el nucli de la Terra?" }
+  correcta: { es: "De hierro, con un poco de níquel y azufre", va: "De ferro, amb quantitats xicotetes de níquel i sofre" }
+  incorrectas:
+    - { es: De granito, va: De granit }
+    - { es: De peridotitas, va: De peridotites }
+    - { es: De basalto, va: De basalt }
+  explicacion: { es: "El núcleo es sobre todo de hierro. Las peridotitas forman el manto; el granito y el basalto, la corteza.", va: "El nucli és sobretot de ferro. Les peridotites formen el mantell; el granit i el basalt, l'escorça." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-007
+  tema: capas
+  tipo: numerica
+  respuesta: 50
+  unidad: { es: km, va: km }
+  pregunta: { es: "¿Cuántos kilómetros de grosor medio tiene la corteza continental?", va: "Quants quilòmetres de gruix mitjà té l'escorça continental?" }
+  explicacion: { es: "La corteza continental tiene unos 50 km de grosor; la oceánica, unos 12 km.", va: "L'escorça continental té uns 50 km de gruix; l'oceànica, uns 12 km." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-008
+  tema: capas
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "La corteza oceánica es más gruesa que la corteza continental.", va: "L'escorça oceànica és més grossa que l'escorça continental." }
+  explicacion: { es: "Al revés: la oceánica tiene unos 12 km y la continental, unos 50 km. Eso sí, la oceánica es más densa.", va: "Al contrari: l'oceànica té uns 12 km i la continental, uns 50 km. Això sí, l'oceànica és més densa." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-009
+  tema: capas
+  tipo: multiple
+  pregunta: { es: "¿Cuál es la roca más abundante de la corteza oceánica?", va: "Quina és la roca més abundant de l'escorça oceànica?" }
+  correcta: { es: El basalto, va: El basalt }
+  incorrectas:
+    - { es: El granito, va: El granit }
+    - { es: La peridotita, va: La peridotita }
+    - { es: El mármol, va: El marbre }
+  explicacion: { es: "La corteza oceánica tiene rocas oscuras, sobre todo basalto. La continental tiene rocas claras, sobre todo granito.", va: "L'escorça oceànica té roques de color fosc, sobretot basalt. La continental té roques de color clar, sobretot granit." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-010
+  tema: capas
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Cuando la Tierra se enfriaba, los materiales más densos, como el hierro, cayeron hacia el centro por la gravedad.", va: "Quan la Terra es refredava, els materials més densos, com el ferro, van caure cap al centre per gravetat." }
+  explicacion: { es: "Al principio la Tierra era una bola de material fundido. Lo más pesado fue al centro y lo más ligero quedó fuera, formando capas.", va: "En els orígens la Terra era una bola de material fos. El més pesant va anar al centre i el més lleuger va quedar a fora, formant capes." }
+  fuente: "Libro, p. 36"
+  verificada: true
+
+- id: bio-u02-011
+  tema: capas
+  tipo: multiple
+  pregunta: { es: "¿Qué temperatura alcanza el núcleo interno?", va: "Quina temperatura assoleix el nucli intern?" }
+  correcta: { es: "De 5000 °C a 6000 °C", va: "De 5000 °C a 6000 °C" }
+  incorrectas:
+    - { es: "De 1000 °C a 3000 °C", va: "De 1000 °C a 3000 °C" }
+    - { es: "De 3000 °C a 5000 °C", va: "De 3000 °C a 5000 °C" }
+    - { es: "De 100 °C a 500 °C", va: "De 100 °C a 500 °C" }
+  explicacion: { es: "Manto: 1000-3000 °C. Núcleo externo: 3000-5000 °C. Núcleo interno: 5000-6000 °C. Cuanto más hondo, más calor.", va: "Mantell: 1000-3000 °C. Nucli extern: 3000-5000 °C. Nucli intern: 5000-6000 °C. Com més endins, més calor." }
+  fuente: "Libro, p. 37"
+  verificada: true
+
+- id: bio-u02-012
+  tema: capas
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "La geosfera y el planeta Tierra son lo mismo.", va: "La geosfera i el planeta Terra són el mateix." }
+  explicacion: { es: "No: la geosfera es solo la parte rocosa y metálica. La Tierra también tiene encima la hidrosfera y la atmósfera.", va: "No: la geosfera és només la part rocosa i metàl·lica. La Terra també té damunt la hidrosfera i l'atmosfera." }
+  fuente: "Libro, pp. 36 y 51"
+  verificada: true
+
+# ---------- 2. Los minerales y su utilidad (p. 38) ----------
+- id: bio-u02-013
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "Un mineral es un cuerpo…", va: "Un mineral és un cos…" }
+  correcta: { es: "sólido, puro y de origen natural", va: "sòlid, pur i d'origen natural" }
+  incorrectas:
+    - { es: "líquido, puro y de origen natural", va: "líquid, pur i d'origen natural" }
+    - { es: "sólido, puro y fabricado por las personas", va: "sòlid, pur i fabricat per les persones" }
+    - { es: "formado por la mezcla de varias rocas", va: "format per la mescla de diverses roques" }
+  explicacion: { es: "Los minerales son cuerpos sólidos, puros y de origen natural. Las rocas sí son mezclas (de minerales).", va: "Els minerals són cossos sòlids, purs i d'origen natural. Les roques sí que són mescles (de minerals)." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-014
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estos minerales está formado por un solo elemento?", va: "Quin d'aquests minerals està format per un sol element?" }
+  correcta: { es: El diamante, va: El diamant }
+  incorrectas:
+    - { es: El cuarzo, va: El quars }
+    - { es: La cuprita, va: La cuprita }
+    - { es: La bauxita, va: La bauxita }
+  explicacion: { es: "El oro nativo y el diamante son de un solo elemento. Casi todos los demás minerales son combinaciones de elementos.", va: "L'or natiu i el diamant són d'un sol element. Quasi tots els altres minerals són combinacions d'elements." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-015
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿De qué elementos está compuesto el cuarzo?", va: "De quins elements està compost el quars?" }
+  correcta: { es: Oxígeno y silicio, va: Oxigen i silici }
+  incorrectas:
+    - { es: Hierro y azufre, va: Ferro i sofre }
+    - { es: Cobre y oxígeno, va: Coure i oxigen }
+    - { es: Níquel y hierro, va: Níquel i ferro }
+  explicacion: { es: "El cuarzo es una combinación de oxígeno y silicio.", va: "El quars és una combinació d'oxigen i silici." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-016
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿De qué mineral se extrae el cobre de los cables eléctricos?", va: "De quin mineral s'extrau el coure dels cables elèctrics?" }
+  correcta: { es: De la cuprita, va: De la cuprita }
+  incorrectas:
+    - { es: De la bauxita, va: De la bauxita }
+    - { es: De la hematites, va: De l'hematites }
+    - { es: Del coltán, va: Del coltan }
+  explicacion: { es: "El cobre se extrae de la cuprita y sirve para transmitir la electricidad.", va: "El coure s'extrau de la cuprita i és fonamental per a transmetre l'electricitat." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-017
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿De qué mineral se extrae el aluminio?", va: "De quin mineral s'extrau l'alumini?" }
+  correcta: { es: De la bauxita, va: De la bauxita }
+  incorrectas:
+    - { es: De la cuprita, va: De la cuprita }
+    - { es: De la hematites, va: De l'hematites }
+    - { es: Del yeso, va: Del guix }
+  explicacion: { es: "El aluminio sale de la bauxita y se usa, por ejemplo, en utensilios de cocina.", va: "L'alumini s'extrau de la bauxita i s'usa, per exemple, en estris de cuina." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-018
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿De qué mineral se extrae el hierro?", va: "De quin mineral s'extrau el ferro?" }
+  correcta: { es: De la hematites, va: De l'hematites }
+  incorrectas:
+    - { es: De la bauxita, va: De la bauxita }
+    - { es: Del coltán, va: Del coltan }
+    - { es: De la cuprita, va: De la cuprita }
+  explicacion: { es: "El hierro se extrae de la hematites. Se usa en utensilios de cocina y en vigas para la construcción.", va: "El ferro s'extrau de l'hematites. S'usa en estris de cuina i en bigues per a la construcció." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-019
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "Todos los teléfonos móviles llevan niobio y tántalo. ¿De qué mineral se extraen?", va: "Tots els telèfons mòbils porten niobi i tàntal. De quin mineral s'extrauen?" }
+  correcta: { es: Del coltán, va: Del coltan }
+  incorrectas:
+    - { es: Del cuarzo, va: Del quars }
+    - { es: Del yeso, va: Del guix }
+    - { es: De la cuprita, va: De la cuprita }
+  explicacion: { es: "El niobio y el tántalo de los móviles se extraen del coltán.", va: "El niobi i el tàntal dels mòbils s'extrauen del coltan." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-020
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿Qué mineral se usa en la construcción?", va: "Quin mineral s'usa en la construcció?" }
+  correcta: { es: El yeso, va: El guix o algeps }
+  incorrectas:
+    - { es: El coltán, va: El coltan }
+    - { es: El zafiro, va: El safir }
+    - { es: La cuprita, va: La cuprita }
+  explicacion: { es: "Minerales como el yeso (guix o algeps) se usan en la construcción.", va: "Minerals com el guix o algeps s'usen en la construcció." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-021
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "El agua mineral es un mineral.", va: "L'aigua mineral és un mineral." }
+  explicacion: { es: "No: los minerales son cuerpos sólidos, y el agua es líquida.", va: "No: els minerals són cossos sòlids, i l'aigua és líquida." }
+  fuente: "Libro, pp. 38 y 51"
+  verificada: true
+
+- id: bio-u02-022
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "De muchos minerales se extraen metales como el hierro, el aluminio o el cobre.", va: "De molts minerals s'extrauen metalls com el ferro, l'alumini o el coure." }
+  explicacion: { es: "Sí: hierro de la hematites, aluminio de la bauxita y cobre de la cuprita.", va: "Sí: ferro de l'hematites, alumini de la bauxita i coure de la cuprita." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-023
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "La corteza terrestre está compuesta sobre todo por minerales y rocas.", va: "L'escorça terrestre està composta sobretot per minerals i roques." }
+  explicacion: { es: "Así es: la corteza está formada sobre todo por minerales y rocas.", va: "Així és: l'escorça està composta sobretot per minerals i roques." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+- id: bio-u02-024
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "¿Qué minerales se usan en joyería?", va: "Quins minerals es fan servir en joieria?" }
+  correcta: { es: "Zafiro, diamante y oro", va: "Safir, diamant i or" }
+  incorrectas:
+    - { es: "Yeso y bauxita", va: "Guix i bauxita" }
+    - { es: "Coltán y cuprita", va: "Coltan i cuprita" }
+    - { es: "Talco y hematites", va: "Talc i hematites" }
+  explicacion: { es: "En joyería se usan muchos minerales, como el zafiro, el diamante o el oro.", va: "En joieria es fan servir molts minerals, com el safir, el diamant o l'or." }
+  fuente: "Libro, p. 38"
+  verificada: true
+
+# ---------- 3. Propiedades de los minerales (págs. 39-41) ----------
+- id: bio-u02-025
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Qué es el color de la raya de un mineral?", va: "Què és el color de la ratlla d'un mineral?" }
+  correcta: { es: "El color que tiene el mineral en polvo", va: "El color que té el mineral en pols" }
+  incorrectas:
+    - { es: "El color de su superficie con luz blanca", va: "El color de la seua superfície amb llum blanca" }
+    - { es: "La manera en que refleja la luz", va: "La manera en què reflecteix la llum" }
+    - { es: "Su resistencia a ser rayado", va: "La seua resistència a ser ratllat" }
+  explicacion: { es: "Se obtiene rayando el mineral sobre una porcelana blanca y dura.", va: "S'obté ratllant el mineral sobre una superfície blanca i dura de porcellana." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-026
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "La hematites puede tener distintos colores, pero su raya siempre es…", va: "L'hematites pot variar de color, però la ratlla sempre és…" }
+  correcta: { es: roja, va: roja }
+  incorrectas:
+    - { es: blanca, va: blanca }
+    - { es: negra, va: negra }
+    - { es: amarilla, va: groga }
+  explicacion: { es: "Por eso la raya sirve para identificar minerales: no cambia aunque cambie el color.", va: "Per això la ratlla servix per a identificar minerals: no canvia encara que canvie el color." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-027
+  tema: propiedades
+  tipo: ordenar
+  pregunta: { es: "Ordena estos minerales de más blando a más duro (escala de Mohs)", va: "Ordena aquests minerals del més tou al més dur (escala de Mohs)" }
+  elementos:
+    - { es: Talco (1), va: Talc (1) }
+    - { es: Yeso (2), va: Algeps (2) }
+    - { es: Calcita (3), va: Calcita (3) }
+    - { es: Cuarzo (7), va: Quars (7) }
+    - { es: Diamante (10), va: Diamant (10) }
+  explicacion: { es: "Escala de Mohs: 1 talco, 2 yeso, 3 calcita, 4 fluorita, 5 apatito, 6 ortosa, 7 cuarzo, 8 topacio, 9 corindón, 10 diamante.", va: "Escala de Mohs: 1 talc, 2 algeps, 3 calcita, 4 fluorita, 5 apatita, 6 ortosa, 7 quars, 8 topazi, 9 corindó, 10 diamant." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-028
+  tema: propiedades
+  tipo: numerica
+  respuesta: 7
+  pregunta: { es: "¿Qué número tiene el cuarzo en la escala de dureza de Mohs?", va: "Quin número té el quars en l'escala de duresa de Mohs?" }
+  explicacion: { es: "El cuarzo tiene dureza 7: raya el vidrio (5) y la navaja (6).", va: "El quars té duresa 7: ratlla el vidre (5) i la navalla (6)." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-029
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Cuál es el mineral más duro de la escala de Mohs?", va: "Quin és el mineral més dur de l'escala de Mohs?" }
+  correcta: { es: El diamante, va: El diamant }
+  incorrectas:
+    - { es: El cuarzo, va: El quars }
+    - { es: El corindón, va: El corindó }
+    - { es: El talco, va: El talc }
+  explicacion: { es: "El diamante tiene dureza 10, la máxima. El talco (1) es el más blando.", va: "El diamant té duresa 10, la màxima. El talc (1) és el més tou." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-030
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Qué brillo tiene la galena?", va: "Quina lluïssor té la galena?" }
+  correcta: { es: Metálico, va: Metàl·lica }
+  incorrectas:
+    - { es: Vítreo, va: Vítria }
+    - { es: Nacarado, va: Nacrada }
+    - { es: No tiene brillo, va: No té lluïssor }
+  explicacion: { es: "La galena tiene brillo metálico; la halita, vítreo; el talco, nacarado.", va: "La galena té lluïssor metàl·lica; l'halita, vítria; el talc, nacrada." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-031
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Qué forma tienen los cristales de pirita?", va: "Quina forma tenen els cristalls de pirita?" }
+  correcta: { es: Cúbica, va: Cúbica }
+  incorrectas:
+    - { es: Romboédrica, va: Romboèdrica }
+    - { es: Piramidal, va: Piramidal }
+    - { es: En láminas, va: En làmines }
+  explicacion: { es: "Hábito: la pirita forma cristales cúbicos; la calcita, romboédricos; el cuarzo, piramidales.", va: "Hàbit: la pirita forma cristalls cúbics; la calcita, romboèdrics; el quars, piramidals." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-032
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Qué es la exfoliación?", va: "Què és l'exfoliació?" }
+  correcta: { es: "Que al romperse, el cristal suelta trozos con una forma parecida", va: "Que quan es trenca, el cristall desprén fragments amb una forma similar" }
+  incorrectas:
+    - { es: "El color del mineral en polvo", va: "El color del mineral en pols" }
+    - { es: "La resistencia a ser rayado", va: "La resistència a ser ratllat" }
+    - { es: "La forma en que refleja la luz", va: "La manera en què reflecteix la llum" }
+  explicacion: { es: "Por ejemplo, la mica tiene exfoliación laminar: se rompe en láminas más finas.", va: "Per exemple, la mica presenta exfoliació laminar: es trenca en làmines més primes." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-033
+  tema: propiedades
+  tipo: numerica
+  respuesta: 5
+  unidad: { es: "g/cm<sup>3</sup>", va: "g/cm<sup>3</sup>" }
+  pregunta: { es: "Un mineral pesa 100 g y tiene un volumen de 20 cm<sup>3</sup>. ¿Cuál es su densidad?", va: "Un mineral pesa 100 g i té un volum de 20 cm<sup>3</sup>. Quina és la seua densitat?" }
+  explicacion: { es: "Densidad = masa : volumen = 100 : 20 = 5 g/cm<sup>3</sup>. ¡Es la densidad de la pirita!", va: "Densitat = massa : volum = 100 : 20 = 5 g/cm<sup>3</sup>. És la densitat de la pirita!" }
+  fuente: "Libro, pp. 40, 41 y 51"
+  verificada: true
+
+- id: bio-u02-034
+  tema: propiedades
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "La uña (dureza 2,5) puede rayar el talco.", va: "L'ungla (duresa 2,5) pot ratllar el talc." }
+  explicacion: { es: "Sí: el talco tiene dureza 1, menor que la de la uña. La uña raya el talco y el yeso.", va: "Sí: el talc té duresa 1, menor que la de l'ungla. L'ungla ratlla el talc i l'algeps." }
+  fuente: "Libro, p. 39"
+  verificada: true
+
+- id: bio-u02-035
+  tema: propiedades
+  tipo: numerica
+  respuesta: 6
+  pregunta: { es: "Un mineral es rayado por el cuarzo y raya el apatito. ¿Qué dureza tiene en la escala de Mohs?", va: "Un mineral és ratllat pel quars i ratlla l'apatita. Quina duresa té en l'escala de Mohs?" }
+  explicacion: { es: "Está entre el apatito (5) y el cuarzo (7): dureza 6, como la ortosa.", va: "Està entre l'apatita (5) i el quars (7): duresa 6, com l'ortosa." }
+  fuente: "Libro, pp. 39 y 51"
+  verificada: true
+
+- id: bio-u02-036
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "Según la clave dicotómica, un mineral sin brillo metálico que raya el vidrio es…", va: "Segons la clau dicotòmica, un mineral sense lluïssor metàl·lica que ratlla el vidre és…" }
+  correcta: { es: el cuarzo, va: el quars }
+  incorrectas:
+    - { es: la calcita, va: la calcita }
+    - { es: la mica, va: la mica }
+    - { es: el yeso, va: l'algeps }
+  explicacion: { es: "El cuarzo (7) raya el vidrio (5). La mica y la calcita son rayadas por el vidrio; el yeso, por la uña.", va: "El quars (7) ratlla el vidre (5). La mica i la calcita són ratllades pel vidre; l'algeps, per l'ungla." }
+  fuente: "Libro, p. 40"
+  verificada: true
+
+# ---------- 4. El origen de las rocas (págs. 42-43) ----------
+- id: bio-u02-037
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Qué es una roca?", va: "Què és una roca?" }
+  correcta: { es: "Una mezcla de minerales formada de manera natural", va: "Una mescla de minerals formada d'una manera natural" }
+  incorrectas:
+    - { es: "Un mineral sólido y puro", va: "Un mineral sòlid i pur" }
+    - { es: "Una mezcla de minerales fabricada por las personas", va: "Una mescla de minerals fabricada per les persones" }
+    - { es: "Un trozo del núcleo de la Tierra", va: "Un tros del nucli de la Terra" }
+  explicacion: { es: "Las rocas son mezclas de minerales formadas de manera natural. Algunas tienen un solo mineral, como la caliza (calcita).", va: "Les roques són mescles de minerals formades d'una manera natural. Algunes tenen un sol mineral, com la calcària (calcita)." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-038
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Cómo se forman las rocas magmáticas?", va: "Com es formen les roques magmàtiques?" }
+  correcta: { es: "Por la solidificación del magma", va: "Per la solidificació del magma" }
+  incorrectas:
+    - { es: "Por la compactación de sedimentos", va: "Per la compactació de sediments" }
+    - { es: "Por la transformación de otras rocas con calor y presión", va: "Per la transformació d'altres roques amb calor i pressió" }
+    - { es: "Por la acumulación de restos de seres vivos", va: "Per l'acumulació de restes d'éssers vius" }
+  explicacion: { es: "El magma es una masa de roca fundida que viene del manto. Al solidificarse forma rocas magmáticas.", va: "El magma és una massa fosa de roques que prové del mantell. En solidificar-se forma roques magmàtiques." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-039
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "Si el magma se solidifica en el interior de la corteza, la roca que se forma es…", va: "Si el magma se solidifica a l'interior de l'escorça, la roca que es forma és…" }
+  correcta: { es: plutónica, va: plutònica }
+  incorrectas:
+    - { es: volcánica, va: volcànica }
+    - { es: sedimentaria, va: sedimentària }
+    - { es: metamórfica, va: metamòrfica }
+  explicacion: { es: "Dentro de la corteza → plutónica (como el granito). En la superficie, expulsada por un volcán → volcánica.", va: "A l'interior de l'escorça → plutònica (com el granit). A la superfície, expulsada per un volcà → volcànica." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-040
+  tema: tipos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "La lava se solidifica rápidamente y origina rocas sin cristales o con cristales muy pequeños.", va: "La lava se solidifica ràpidament i origina roques sense cristalls o amb cristalls menuts." }
+  explicacion: { es: "Sí: así se forman las rocas volcánicas. Las plutónicas, en cambio, se solidifican lentamente.", va: "Sí: així es formen les roques volcàniques. Les plutòniques, en canvi, se solidifiquen lentament." }
+  fuente: "Libro, p. 46"
+  verificada: true
+
+- id: bio-u02-041
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Qué tipo de rocas se forma con sedimentos y puede contener fósiles?", va: "Quin tipus de roques es forma amb sediments i pot incloure fòssils?" }
+  correcta: { es: Las sedimentarias, va: Les sedimentàries }
+  incorrectas:
+    - { es: Las volcánicas, va: Les volcàniques }
+    - { es: Las plutónicas, va: Les plutòniques }
+    - { es: Las magmáticas, va: Les magmàtiques }
+  explicacion: { es: "Los sedimentos (arena, arcilla…) se acumulan, se compactan y forman rocas sedimentarias, que pueden tener fósiles.", va: "Els sediments (arena, argila…) s'acumulen, es compacten i formen roques sedimentàries, que poden incloure fòssils." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-042
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "Las rocas metamórficas se forman…", va: "Les roques metamòrfiques es formen…" }
+  correcta: { es: "por la transformación de otras rocas por altas temperaturas, presiones o fluidos calientes", va: "per la transformació d'altres roques per altes temperatures, pressions o fluids calents" }
+  incorrectas:
+    - { es: "por la solidificación de la lava en la superficie", va: "per la solidificació de la lava a la superfície" }
+    - { es: "por la acumulación de arena en el fondo del mar", va: "per l'acumulació d'arena al fons del mar" }
+    - { es: "por la caída del hierro hacia el centro de la Tierra", va: "per la caiguda del ferro cap al centre de la Terra" }
+  explicacion: { es: "Metamórfica = roca transformada. Por ejemplo, el mármol viene de la caliza y la pizarra, de la arcilla.", va: "Metamòrfica = roca transformada. Per exemple, el marbre ve de la calcària i la pissarra, de l'argila." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-043
+  tema: tipos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Si la temperatura aumenta mucho, las rocas se funden y se transforman en magma.", va: "Si la temperatura augmenta molt, les roques es fonen i es transformen en magma." }
+  explicacion: { es: "Sí: así se cierra el ciclo de las rocas. Del magma volverán a salir rocas magmáticas.", va: "Sí: així es tanca el cicle de les roques. Del magma tornaran a eixir roques magmàtiques." }
+  fuente: "Libro, pp. 42 y 52"
+  verificada: true
+
+- id: bio-u02-044
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "La caliza está formada por un solo mineral. ¿Cuál?", va: "La calcària està formada per un sol mineral. Quin?" }
+  correcta: { es: La calcita, va: La calcita }
+  incorrectas:
+    - { es: El cuarzo, va: El quars }
+    - { es: La mica, va: La mica }
+    - { es: El feldespato, va: El feldspat }
+  explicacion: { es: "La roca caliza se compone del mineral calcita.", va: "La roca calcària es compon del mineral calcita." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-045
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "Según la clave de rocas, una roca con aspecto de vidrio negro o de color es…", va: "Segons la clau de roques, una roca amb aspecte de vidre negre o de color és…" }
+  correcta: { es: "magmática, como la obsidiana", va: "magmàtica, com l'obsidiana" }
+  incorrectas:
+    - { es: "sedimentaria, como la caliza", va: "sedimentària, com la calcària" }
+    - { es: "metamórfica, como la pizarra", va: "metamòrfica, com la pissarra" }
+    - { es: "sedimentaria, como el conglomerado", va: "sedimentària, com el conglomerat" }
+  explicacion: { es: "La obsidiana es una roca magmática con aspecto de vidrio.", va: "L'obsidiana és una roca magmàtica amb aspecte de vidre." }
+  fuente: "Libro, p. 43"
+  verificada: true
+
+- id: bio-u02-046
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Qué tipo de roca es el conglomerado?", va: "Quin tipus de roca és el conglomerat?" }
+  correcta: { es: Sedimentaria, va: Sedimentària }
+  incorrectas:
+    - { es: Metamórfica, va: Metamòrfica }
+    - { es: Volcánica, va: Volcànica }
+    - { es: Plutónica, va: Plutònica }
+  explicacion: { es: "El conglomerado incluye fragmentos de rocas: es sedimentario, como la caliza.", va: "El conglomerat inclou fragments de roques: és sedimentari, com la calcària." }
+  fuente: "Libro, p. 43"
+  verificada: true
+
+- id: bio-u02-047
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿De qué capa de la Tierra viene el magma?", va: "De quina capa de la Terra prové el magma?" }
+  correcta: { es: Del manto, va: Del mantell }
+  incorrectas:
+    - { es: Del núcleo interno, va: Del nucli intern }
+    - { es: De la hidrosfera, va: De la hidrosfera }
+    - { es: De la atmósfera, va: De l'atmosfera }
+  explicacion: { es: "El magma es una masa de roca fundida que viene del manto terrestre.", va: "El magma és una massa fosa de roques que prové del mantell terrestre." }
+  fuente: "Libro, p. 42"
+  verificada: true
+
+- id: bio-u02-048
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "Una roca con muchos cristales colocados en capas, como el gneis, es…", va: "Una roca amb molts cristalls distribuïts en capes, com el gneis, és…" }
+  correcta: { es: metamórfica, va: metamòrfica }
+  incorrectas:
+    - { es: sedimentaria, va: sedimentària }
+    - { es: plutónica, va: plutònica }
+    - { es: volcánica, va: volcànica }
+  explicacion: { es: "En la clave de rocas: muchos cristales en capas → metamórfica (gneis). Muchos cristales sin capas → magmática (granito).", va: "En la clau de roques: molts cristalls en capes → metamòrfica (gneis). Molts cristalls sense capes → magmàtica (granit)." }
+  fuente: "Libro, p. 43"
+  verificada: true
+
+# ---------- 5. Las rocas y su utilidad (págs. 44-47) ----------
+- id: bio-u02-049
+  tema: utiles
+  tipo: ordenar
+  pregunta: { es: "Ordena los tipos de carbón, del más pobre al más energético", va: "Ordena els tipus de carbó, del més pobre al més energètic" }
+  elementos:
+    - { es: Turba, va: Torba }
+    - { es: Lignito, va: Lignit }
+    - { es: Hulla, va: Hulla }
+    - { es: Antracita, va: Antracita }
+  explicacion: { es: "Primero se forma la turba; los sedimentos la compactan y dan lignito y después hulla; al final, la antracita, el más energético.", va: "Primer es forma la torba; els sediments la compacten i donen lignit i després hulla; finalment, l'antracita, el més energètic." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+- id: bio-u02-050
+  tema: utiles
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El petróleo es la única roca líquida.", va: "El petroli és l'única roca líquida." }
+  explicacion: { es: "Sí. Es un combustible fósil y casi siempre está enterrado a gran profundidad.", va: "Sí. És un combustible fòssil i quasi sempre es troba enterrat a gran profunditat." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+- id: bio-u02-051
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿A partir de qué se formó el carbón?", va: "A partir de què es va formar el carbó?" }
+  correcta: { es: "De restos de árboles de zonas pantanosas", va: "De restes d'arbres de zones pantanoses" }
+  incorrectas:
+    - { es: "De restos de microorganismos del fondo del mar", va: "De restes de microorganismes del fons del mar" }
+    - { es: "De lava que se enfrió rápidamente", va: "De lava que es va refredar ràpidament" }
+    - { es: "De arena y grava compactadas", va: "D'arena i grava compactades" }
+  explicacion: { es: "Los árboles quedaron enterrados; la falta de oxígeno impidió que se pudrieran y se transformaron poco a poco en carbón.", va: "Els arbres van quedar enterrats; la falta d'oxigen en va impedir la putrefacció i es van transformar a poc a poc en carbó." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+- id: bio-u02-052
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿A partir de qué se formó el petróleo?", va: "A partir de què es va formar el petroli?" }
+  correcta: { es: "De restos de microorganismos acumulados en el fondo del mar", va: "De restes de microorganismes acumulats al fons del mar" }
+  incorrectas:
+    - { es: "De restos de árboles de zonas pantanosas", va: "De restes d'arbres de zones pantanoses" }
+    - { es: "De magma del manto", va: "De magma del mantell" }
+    - { es: "De arcilla transformada por el calor", va: "D'argila transformada per la calor" }
+  explicacion: { es: "Como en el carbón, la falta de oxígeno impidió que se pudrieran y facilitó su transformación.", va: "Igual que amb el carbó, la falta d'oxigen en va impedir la putrefacció i en va facilitar la transformació." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+- id: bio-u02-053
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué minerales forman el granito?", va: "Quins minerals formen el granit?" }
+  correcta: { es: "Cuarzo, feldespato y mica", va: "Quars, feldspat i mica" }
+  incorrectas:
+    - { es: "Calcita y yeso", va: "Calcita i algeps" }
+    - { es: "Talco y grafito", va: "Talc i grafit" }
+    - { es: "Pirita y galena", va: "Pirita i galena" }
+  explicacion: { es: "En el granito se ven el cuarzo (transparente), el feldespato (rosa) y la mica (negro).", va: "Al granit es veuen el quars (transparent), el feldspat (rosa) i la mica (negre)." }
+  fuente: "Libro, p. 46"
+  verificada: true
+
+- id: bio-u02-054
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué roca volcánica, muy porosa, se encuentra en los baños de muchas casas?", va: "Quina roca volcànica, molt porosa, es troba als banys de moltes cases?" }
+  correcta: { es: La piedra pómez, va: La pedra tosca }
+  incorrectas:
+    - { es: El basalto, va: El basalt }
+    - { es: El granito, va: El granit }
+    - { es: La pizarra, va: La pissarra }
+  explicacion: { es: "La piedra pómez (pedra tosca) es una roca volcánica muy porosa.", va: "La pedra tosca és una roca volcànica molt porosa." }
+  fuente: "Libro, p. 46"
+  verificada: true
+
+- id: bio-u02-055
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "El mármol es una roca metamórfica que deriva de…", va: "El marbre és una roca metamòrfica que deriva de…" }
+  correcta: { es: la caliza, va: les calcàries }
+  incorrectas:
+    - { es: la arcilla, va: l'argila }
+    - { es: el gres, va: els gresos }
+    - { es: el basalto, va: el basalt }
+  explicacion: { es: "Mármol ← caliza; pizarra ← arcilla; cuarcita ← gres. Muchas esculturas antiguas son de mármol.", va: "Marbre ← calcàries; pissarra ← argila; quarsita ← gresos. Moltes escultures de l'antiguitat són de marbre." }
+  fuente: "Libro, p. 47"
+  verificada: true
+
+- id: bio-u02-056
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿De qué roca se origina la pizarra?", va: "De quina roca s'origina la pissarra?" }
+  correcta: { es: De la arcilla, va: De l'argila }
+  incorrectas:
+    - { es: De la caliza, va: De la calcària }
+    - { es: Del gres, va: Del gres }
+    - { es: Del granito, va: Del granit }
+  explicacion: { es: "La pizarra es metamórfica, viene de la arcilla y se usa en tejados y para recubrir fachadas y suelos.", va: "La pissarra és metamòrfica, s'origina a partir d'argila i s'utilitza en teulades i per a recobrir façanes i sòls." }
+  fuente: "Libro, p. 47"
+  verificada: true
+
+- id: bio-u02-057
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué roca, muy oscura, se usa para adoquines y como base de las vías del tren?", va: "Quina roca, molt fosca, s'utilitza per a llambordes i com a base de les vies del tren?" }
+  correcta: { es: El basalto, va: El basalt }
+  incorrectas:
+    - { es: El travertino, va: El travertí }
+    - { es: La arcilla, va: L'argila }
+    - { es: La piedra pómez, va: La pedra tosca }
+  explicacion: { es: "El basalto es la roca volcánica más abundante y el componente principal de la corteza oceánica.", va: "El basalt és la roca volcànica més abundant i el component principal de l'escorça oceànica." }
+  fuente: "Libro, p. 46"
+  verificada: true
+
+- id: bio-u02-058
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué roca sedimentaria se usa para fabricar tejas y baldosas?", va: "Quina roca sedimentària es fa servir en la fabricació de teules i rajoles?" }
+  correcta: { es: La arcilla, va: L'argila }
+  incorrectas:
+    - { es: El conglomerado, va: El conglomerat }
+    - { es: El travertino, va: El travertí }
+    - { es: La piedra pómez, va: La pedra tosca }
+  explicacion: { es: "La arcilla se usa para tejas y baldosas. El conglomerado se añade al cemento como grava para hacer hormigón.", va: "L'argila es fa servir per a teules i rajoles. El conglomerat s'afig al ciment en forma de grava per a aconseguir formigó." }
+  fuente: "Libro, p. 44"
+  verificada: true
+
+- id: bio-u02-059
+  tema: utiles
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El carbón se usa en la siderurgia: mezclado con hierro, sirve para producir acero.", va: "El carbó s'utilitza en la siderúrgia: mesclat amb ferro, servix per a produir acer." }
+  explicacion: { es: "Sí. Su uso principal es como fuente de energía para generar electricidad.", va: "Sí. El seu ús principal és com a font d'energia per a generar electricitat." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+- id: bio-u02-060
+  tema: utiles
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "La turba es el carbón más energético.", va: "La torba és el carbó més energètic." }
+  explicacion: { es: "Al revés: la turba es el carbón más pobre. El más energético es la antracita.", va: "Al contrari: la torba és el carbó més pobre. El més energètic és l'antracita." }
+  fuente: "Libro, p. 45"
+  verificada: true
+
+# ---------- 6. Uso responsable de los recursos minerales (págs. 48-49) ----------
+- id: bio-u02-061
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llaman las explotaciones donde se extraen minerales y rocas?", va: "Com s'anomenen les explotacions on s'extrauen minerals i roques?" }
+  correcta: { es: Minas, va: Mines }
+  incorrectas:
+    - { es: Turberas, va: Torberes }
+    - { es: Centrales eléctricas, va: Centrals elèctriques }
+    - { es: Volcanes, va: Volcans }
+  explicacion: { es: "Las extracciones de minerales y rocas se hacen en minas, que pueden ser a cielo abierto o subterráneas.", va: "Les extraccions de minerals i roques es duen a terme en mines, que poden ser a cel obert o subterrànies." }
+  fuente: "Libro, p. 48"
+  verificada: true
+
+- id: bio-u02-062
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "¿Cómo es una mina subterránea?", va: "Com és una mina subterrània?" }
+  correcta: { es: "Los materiales están a gran profundidad y hay que excavar túneles o pozos", va: "Els materials es troben a gran profunditat i cal excavar túnels o pous" }
+  incorrectas:
+    - { es: "Los materiales están en la superficie", va: "Els materials es troben a la superfície" }
+    - { es: "Solo se extrae arena y grava", va: "Només s'extrau arena i grava" }
+    - { es: "Solo se extraen bloques grandes de mármol", va: "Només s'extrauen blocs grans de marbre" }
+  explicacion: { es: "Ejemplo: las minas de Almadén (Ciudad Real). En las minas a cielo abierto los materiales están en la superficie.", va: "Exemple: les mines d'Almadén (Ciudad Real). En les mines a cel obert els materials es troben a la superfície." }
+  fuente: "Libro, p. 48"
+  verificada: true
+
+- id: bio-u02-063
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "Las minas de Benaguasil (Valencia) son minas…", va: "Les mines de Benaguasil (València) són mines…" }
+  correcta: { es: a cielo abierto, va: a cel obert }
+  incorrectas:
+    - { es: subterráneas, va: subterrànies }
+    - { es: de petróleo, va: de petroli }
+    - { es: bajo el mar, va: davall del mar }
+  explicacion: { es: "En Benaguasil los materiales están en la superficie: es una mina a cielo abierto.", va: "A Benaguasil els materials es troben a la superfície: és una mina a cel obert." }
+  fuente: "Libro, p. 48"
+  verificada: true
+
+- id: bio-u02-064
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "¿Qué se extrae en una gravera?", va: "Què s'extrau en una gravera?" }
+  correcta: { es: "Fragmentos de rocas, como arena o grava", va: "Fragments de roques, com arena o grava" }
+  incorrectas:
+    - { es: "Rocas de gran tamaño, como mármol o granito", va: "Roques de gran mida, com marbres o granit" }
+    - { es: Petróleo, va: Petroli }
+    - { es: Carbón, va: Carbó }
+  explicacion: { es: "En las graveras se sacan fragmentos (arena, grava); en las canteras, rocas grandes (mármol, granito, gres).", va: "A les graveres s'extrauen fragments (arena, grava); a les pedreres, roques de gran mida (marbres, granit, gres)." }
+  fuente: "Libro, p. 48"
+  verificada: true
+
+- id: bio-u02-065
+  tema: mineria
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "En las canteras se extraen rocas de gran tamaño, como mármol, granito o gres.", va: "A les pedreres s'extrauen roques de gran mida, com ara marbres, granit o gres." }
+  explicacion: { es: "Sí. Ejemplo del libro: una cantera de granito en Alicante.", va: "Sí. Exemple del llibre: una pedrera de granit a Alacant." }
+  fuente: "Libro, p. 48"
+  verificada: true
+
+- id: bio-u02-066
+  tema: mineria
+  tipo: ordenar
+  pregunta: { es: "Ordena las medidas de la minería según cuándo se toman", va: "Ordena les mesures de la mineria segons quan es prenen" }
+  elementos:
+    - { es: Preventivas (antes de empezar), va: Preventives (abans de començar) }
+    - { es: Paliativas (durante la explotación), va: Pal·liatives (durant l'explotació) }
+    - { es: Correctoras (después de la extracción), va: Correctores (després de l'extracció) }
+  explicacion: { es: "Preventivas: prevenir impactos. Paliativas: reducirlos. Correctoras: devolver la zona a como estaba o darle otro uso.", va: "Preventives: previndre impactes. Pal·liatives: reduir-los. Correctores: retornar la zona a la situació anterior o donar-li un altre ús." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-067
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "Las medidas que se toman después de la extracción para devolver la zona a como estaba son…", va: "Les mesures que es prenen després de l'extracció per a retornar la zona a la situació anterior són…" }
+  correcta: { es: correctoras, va: correctores }
+  incorrectas:
+    - { es: preventivas, va: preventives }
+    - { es: paliativas, va: pal·liatives }
+    - { es: subterráneas, va: subterrànies }
+  explicacion: { es: "Ejemplo: la mina de As Pontes se recuperó con praderas, bosques y charcas después de cerrar.", va: "Exemple: la mina d'As Pontes es va recuperar amb praderies, boscos i tolls després de tancar." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-068
+  tema: mineria
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "Las rocas y los minerales son recursos renovables.", va: "Les roques i els minerals són recursos renovables." }
+  explicacion: { es: "No: son recursos no renovables. Si se sobreexplotan, se pueden agotar.", va: "No: són recursos no renovables. Si se sobreexploten, es poden esgotar." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-069
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "¿Qué ayuda a evitar que se agoten los minerales y las rocas?", va: "Què ajuda a evitar l'esgotament dels minerals i les roques?" }
+  correcta: { es: El reciclaje, va: El reciclatge }
+  incorrectas:
+    - { es: La sobreexplotación, va: La sobreexplotació }
+    - { es: Abrir más minas, va: Obrir més mines }
+    - { es: Gastar más carbón, va: Gastar més carbó }
+  explicacion: { es: "El reciclaje ayuda a evitar el agotamiento y reduce otros impactos de la minería.", va: "El reciclatge ajuda a evitar-ne l'esgotament i minimitza altres impactes de la mineria." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-070
+  tema: mineria
+  tipo: numerica
+  respuesta: 1998
+  pregunta: { es: "¿En qué año ocurrió el desastre ambiental de Aznalcóllar (Sevilla) por la fuga de una balsa de residuos tóxicos?", va: "En quin any va tindre lloc el desastre ambiental d'Aznalcóllar (Sevilla) per la fuga d'una bassa de residus tòxics?" }
+  explicacion: { es: "Fue en 1998. Las fugas de residuos tóxicos son uno de los impactos de la minería.", va: "Va ser l'any 1998. Les fugues de residus tòxics són un dels impactes de la mineria." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-071
+  tema: mineria
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "El polvo que se acumula en los pulmones de los mineros puede provocarles graves enfermedades respiratorias y cardíacas.", va: "Les partícules de pols que s'acumulen als pulmons dels miners poden provocar-los greus malalties respiratòries i cardíaques." }
+  explicacion: { es: "Sí: la minería tiene impactos para el medio ambiente y también para la salud humana.", va: "Sí: la mineria comporta impactes per al medi ambient i també per a la salut humana." }
+  fuente: "Libro, p. 49"
+  verificada: true
+
+- id: bio-u02-072
+  tema: mineria
+  tipo: multiple
+  pregunta: { es: "¿Qué se extraía en la mina de As Pontes (A Coruña) entre 1972 y 2007?", va: "Què s'extreia a la mina d'As Pontes (la Corunya) entre 1972 i 2007?" }
+  correcta: { es: Lignito, va: Lignit }
+  incorrectas:
+    - { es: Oro, va: Or }
+    - { es: Cobre, va: Coure }
+    - { es: Mármol, va: Marbre }
+  explicacion: { es: "Era una mina de lignito. El paisaje quedó destruido y, al cerrar, se recuperó con praderas, bosques y charcas.", va: "Era una mina de lignit. El paisatge va quedar destruït i, en tancar, es va recuperar amb praderies, boscos i tolls." }
+  fuente: "Libro, p. 49"
+  verificada: true

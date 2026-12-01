@@ -1,0 +1,14 @@
+# Materia: Biología (Biología y Geología)
+id: biologia
+nombre: { es: Biología, va: Biologia }
+emoji: "🌍"
+orden: 30
+personajes:
+  - { emoji: "🦎", nombre: { es: Lagartija, va: Sargantana } }
+  - { emoji: "🦔", nombre: { es: Erizo, va: Eriçó } }
+  - { emoji: "🐞", nombre: { es: Mariquita, va: Marieta } }
+  - { emoji: "🦉", nombre: { es: Búho, va: Mussol } }
+  - { emoji: "🐸", nombre: { es: Rana, va: Granota } }
+  - { emoji: "🦀", nombre: { es: Cangrejo, va: Cranc } }
+  - { emoji: "🐿️", nombre: { es: Ardilla, va: Esquirol } }
+  - { emoji: "🐧", nombre: { es: Pingüino, va: Pingüí } }

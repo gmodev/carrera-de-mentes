@@ -26,3 +26,4 @@ Todo el detalle técnico está en README.md: léelo antes de nada.
 ## Materias
 - Historia: u08 Prehistoria (85 preguntas).
 - Matemáticas: u03 Divisibilidad (72 preguntas).
+- Biología: u02 La geosfera (72 preguntas).
