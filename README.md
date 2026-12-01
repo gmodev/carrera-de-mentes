@@ -39,7 +39,7 @@ src/
   i18n/      textos de interfaz: es.json y va.json
   audio/     música y efectos de 8 bits con Web Audio
   ui/        pantallas: menú, preparación, partida, progreso y resumen
-  ui/resumen/  presentaciones «📖 Antes de jugar» (Matemáticas U3 y Biología U2)
+  ui/resumen/  presentaciones «📖 Antes de jugar» (Matemáticas U3, Biología U2 e Inglés U2)
   pwa/       generación del service worker
   pages/index.astro   la página (carga y valida el contenido al compilar)
 tests/unit   Vitest
@@ -133,10 +133,11 @@ No hay que tocar código: el juego descubre las carpetas solo.
 
 Una unidad puede tener, además, una presentación de repaso: en el menú sale una tarjeta rosa al lado de la unidad («Resumen: U3 · Divisibilidad») que abre diapositivas con Anterior/Siguiente, los puntos de abajo, las flechas del teclado o deslizando el dedo (Escape cierra). La última diapositiva lleva a preparar la partida.
 
-Hoy la tienen dos unidades:
+Hoy la tienen tres unidades:
 
 - **Matemáticas, unidad 3**: una diapositiva por color con un ejemplo del libro para tocar (el listón, los trucos de las tablas con «Pon tu número», la criba, los taxis y autobuses para el mín.c.m., el patio y las garrafas para el máx.c.d.), el duelo **mín.c.m. 🆚 máx.c.d.** y un mini-reto de 8 problemas del libro. El texto está solo en castellano. Los trucos del 4, 6 y 25 no están en el libro y salen marcados como «extra».
 - **Biología, unidad 2 (La geosfera)**: el corte de la Tierra con el «viaje al centro», «¿es un mineral?» y de qué mineral sale cada cosa, el laboratorio de dureza de Mohs y el detective de densidad (ejercicio 39), la fábrica de rocas (cómo se forma cada tipo), de qué roca está hecho cada objeto y el carbón de turba a antracita, la minería (As Pontes y las medidas) y un mini-reto de 9 rocas. Está en castellano y en valenciano: sigue el idioma elegido en el juego.
+- **Inglés, unidad 2 (My week)**: tarjetas de las rutinas (do / get / go / have), el anuncio del Summer Camp, la máquina de frases del present simple (afirmativa y negativa, con la -s de he/she/it), las tareas de casa con in / at / on / every, la tabla de Sofia y Jayden (preguntas y respuestas cortas), el diálogo para quedar y and / but, y un mini-reto de Do / Does y don't / doesn't. Solo en castellano.
 
 A diferencia de las preguntas, las presentaciones **no son solo YAML**: cada una tiene ejemplos interactivos hechos a medida.
 
