@@ -1,0 +1,40 @@
+# Unidad 2: La geosfera (libro, págs. 34-53). Los 6 temas son los 6 colores de la ruleta (en este orden).
+# Mismos colores que el resumen impreso.
+id: u02-geosfera
+orden: 2
+nombre: { es: "Unidad 2: La geosfera", va: "Unitat 2: La geosfera" }
+titulo: { es: Carrera de la Geosfera, va: Carrera de la Geosfera }
+descripcion:
+  es: Juego de preguntas de Biología, unidad 2. Gira la ruleta, demuestra lo que sabes de rocas y minerales y reúne los 6 colores.
+  va: Joc de preguntes de Biologia, unitat 2. Gira la ruleta, demostra el que saps de roques i minerals i reuneix els 6 colors.
+temas:
+  - id: capas
+    nombre: { es: La Tierra por dentro, va: La Terra per dins }
+    corto: { es: Capas, va: Capes }
+    emoji: "🌍"
+    color: "#FF9F43"
+  - id: minerales
+    nombre: { es: Los minerales y su utilidad, va: Els minerals i la seua utilitat }
+    corto: { es: Minerales, va: Minerals }
+    emoji: "💎"
+    color: "#5BA4FF"
+  - id: propiedades
+    nombre: { es: Propiedades de los minerales, va: Propietats dels minerals }
+    corto: { es: Propiedades, va: Propietats }
+    emoji: "🔍"
+    color: "#B79CFF"
+  - id: tipos
+    nombre: { es: El origen de las rocas, va: L'origen de les roques }
+    corto: { es: Tipos de rocas, va: Tipus de roques }
+    emoji: "🌋"
+    color: "#FFD23F"
+  - id: utiles
+    nombre: { es: Las rocas y su utilidad, va: Les roques i la seua utilitat }
+    corto: { es: Rocas útiles, va: Roques útils }
+    emoji: "🧱"
+    color: "#4ADE80"
+  - id: mineria
+    nombre: { es: Uso responsable de los recursos minerales, va: Ús responsable dels recursos minerals }
+    corto: { es: Minería, va: Mineria }
+    emoji: "⛏️"
+    color: "#FF7AB6"
