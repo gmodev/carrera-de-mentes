@@ -272,8 +272,8 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
-  // Solo Matemáticas tiene resumen
-  await expect(page.locator(".rescard")).toHaveCount(1);
+  // Tienen resumen Matemáticas y Biología (no Historia)
+  await expect(page.locator(".rescard")).toHaveCount(2);
   await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(0);
   await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
 
@@ -348,7 +348,7 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
 
   // Teclado: flecha a la derecha avanza y Escape vuelve al menú
   await page.getByRole("button", { name: "← Menú" }).click();
-  await page.locator(".rescard").click();
+  await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
   await page.keyboard.press("ArrowRight");
   await expect(count).toHaveText("2 / 10");
   await page.keyboard.press("Escape");
@@ -356,14 +356,88 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   expect(errors).toEqual([]);
 });
 
-test("el resumen se ve bien a 400 px, sin scroll horizontal", async ({ page }) => {
-  await page.setViewportSize({ width: 400, height: 800 });
+for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9]] as const) {
+  test(`el resumen de ${unidad} se ve bien a 400 px, sin scroll horizontal`, async ({ page }) => {
+    await page.setViewportSize({ width: 400, height: 800 });
+    await page.goto("/");
+    await page.getByRole("button", { name: `Ver el resumen de ${unidad}` }).click();
+    for (let k = 1; k <= n; k++) {
+      await expect(page.locator(".pres-count")).toHaveText(`${k} / ${n}`);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
+      expect(overflow, `diapositiva ${k}`).toBe(false);
+      if (k < n) await page.locator("#next").click();
+    }
+  });
+}
+
+test("resumen de Biología: capas, Mohs, densidad, fábrica de rocas, reto y valenciano", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
-  await page.locator(".rescard").click();
-  for (let k = 1; k <= 10; k++) {
-    await expect(page.locator(".pres-count")).toHaveText(`${k} / 10`);
-    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
-    expect(overflow, `diapositiva ${k}`).toBe(false);
-    if (k < 10) await page.locator("#next").click();
+  await page.getByRole("button", { name: "Ver el resumen de Unidad 2: La geosfera" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unidad 2: La geosfera");
+  const count = page.locator(".pres-count");
+  const next = () => page.locator("#next").click();
+  await expect(count).toHaveText("1 / 9");
+
+  // 1. Capas: el núcleo externo es líquido
+  await next();
+  await page.getByRole("button", { name: "Núcleo externo" }).click();
+  await expect(page.locator("#ficha")).toContainText("la única capa líquida");
+  await expect(page.locator("path.sel")).toHaveCount(1);
+  // 2. ¿Es un mineral? El agua mineral no
+  await next();
+  await page.locator('.cand[data-k="1"] [data-v="1"]').click();
+  await expect(page.locator('.cand[data-k="1"]')).toHaveClass(/\bko\b/);
+  await expect(page.locator('.cand[data-k="1"] .why')).toContainText("los minerales son sólidos");
+  await page.getByRole("button", { name: "🔌 Cables" }).click();
+  await expect(page.locator("#oout")).toContainText("cuprita");
+  // 3. Mohs: la uña raya el yeso pero no la calcita; densidad de la muestra A = pirita
+  await next();
+  await page.getByRole("button", { name: /Uña/ }).click();
+  await page.locator('#mohs [data-m="1"]').click();
+  await expect(page.locator("#mout")).toContainText("¡lo raya!");
+  await page.locator('#mohs [data-m="2"]').click();
+  await expect(page.locator("#mout")).toContainText("no lo raya");
+  await expect(page.locator("#mohs .soft")).toHaveCount(2);
+  await page.getByRole("button", { name: "🪨 Muestra A" }).click();
+  await expect(page.locator("#dout")).toContainText("¡es la pirita!");
+  // 4. Fábrica de rocas: el camino de la lava acaba en roca volcánica
+  await next();
+  await page.getByRole("button", { name: /Lava que sale de un volcán/ }).click();
+  await expect(page.locator(".step.res")).toContainText("volcánica");
+  // 5. Rocas útiles y carbón
+  await next();
+  await page.locator('[data-u="0"]').click();
+  await expect(page.locator('[data-u="0"]')).toContainText("Pizarra");
+  for (let k = 0; k < 4; k++) await page.getByRole("button", { name: /Pasan millones de años/ }).click();
+  await expect(page.locator("#cout")).toContainText("Antracita: ¡El carbón más energético!");
+  await expect(page.getByRole("button", { name: /Pasan millones de años/ })).toBeDisabled();
+  // 6. Minería: medidas correctoras en As Pontes
+  await next();
+  await page.getByRole("button", { name: "DESPUÉS" }).click();
+  await expect(page.locator("#dout")).toContainText("Correctoras");
+  // Mini-reto: falla la primera y acierta todas
+  await next();
+  const tipos = ["magmatica", "sedimentaria", "metamorfica", "magmatica", "metamorfica", "sedimentaria", "magmatica", "metamorfica", "sedimentaria"];
+  for (const [k, tipo] of tipos.entries()) {
+    if (k === 0) {
+      await page.locator('[data-a="sedimentaria"]').click();
+      await expect(page.locator("#rout")).toContainText("Casi");
+    }
+    await page.locator(`[data-a="${tipo}"]`).click();
+    await expect(page.locator("#rout")).toContainText("¡Eso es!");
+    await page.getByRole("button", { name: "Siguiente →" }).first().click();
   }
+  await expect(page.locator(".reto-q")).toContainText("8 de 9 a la primera");
+  await next();
+  await expect(count).toHaveText("9 / 9");
+
+  // En valenciano, la presentación también cambia
+  await page.getByRole("button", { name: "Valencià" }).click();
+  await page.locator(".pips button").nth(1).click();
+  await expect(page.getByRole("button", { name: "Nucli extern" })).toBeVisible();
+  await page.getByRole("button", { name: "Nucli extern" }).click();
+  await expect(page.locator("#ficha")).toContainText("l'única capa líquida");
+  expect(errors).toEqual([]);
 });
