@@ -1,18 +1,21 @@
 /**
  * Presentación de Inglés, Unit 2 (My week): una diapositiva por color con algo para tocar
- * (las rutinas, el Summer Camp, la máquina de frases, las tareas de casa, la tabla de
- * Sofia y Jayden y el diálogo para quedar) y un mini-reto: ¿Do o Does? ¿don't o doesn't?
+ * (las rutinas, los días y las preposiciones de tiempo, la máquina de frases, las tareas de
+ * casa, la tabla de Sofia y Jayden y el diálogo para quedar) y un mini-reto: ¿Do o Does? ¿don't o doesn't?
  * Solo en castellano (el contenido que se aprende está en inglés). Libro, págs. 20-31.
  */
 import type { Tema } from "../../data/schema";
 import { confetti } from "../confetti";
 import { $, $$ } from "../util";
 import {
-  ACCIONES, ANDBUT, CAMP, CUANDO, DIALOGO, PREPOS, RETO, RUTINAS, SUJETOS, TABLA, TAREAS, VERBO_COLOR,
+  ACCIONES, ANDBUT, CUANDO, DIALOGO, DIAS, PREPOS, RETO, RUTINAS, SUJETOS, TABLA, TAREAS, VERBO_COLOR,
   conPunto, frase, preguntaCorta, type Quien, type Verbo,
 } from "./datos-myweek";
 import { burst, shake } from "./fx";
 import type { Presentacion, Slide } from "./types";
+
+/** Mezcla fija (siempre igual): así los días no salen en orden y las pruebas son previsibles. */
+const barajar = (xs: number[]) => [3, 0, 5, 1, 6, 2, 4].filter((k) => k < xs.length).map((k) => xs[k]);
 
 export const myweek: Presentacion = (app, subject, unit) => {
   const { tx } = app.i18n;
@@ -71,22 +74,47 @@ export const myweek: Presentacion = (app, subject, unit) => {
     },
   };
 
-  /* ---------- 2. Reading: el Summer Camp (ej. 3) ---------- */
-  const camp: Slide = {
-    color: tema("camp").color,
-    html: `${head(tema("camp"), 2, "p. 22")}
-      <p class="idea">British Youth Music Theatre <b>Summer Camp</b>: elige la opción correcta.</p>
-      <div class="cands wide">${CAMP.map((c, k) => `<div class="cand" data-k="${k}"><b>${c.frase}</b>
-          <span class="row"><button type="button" class="btn small ghost" data-k="${k}" data-o="a">${c.a}</button><button type="button" class="btn small ghost" data-k="${k}" data-o="b">${c.b}</button></span>
-          <span class="why" aria-live="polite"></span></div>`).join("")}</div>
-      <div class="clave">🎭 No hay clases normales: crean un <b>musical</b> en <b>una semana</b> y duermen en el colegio. ⭐ <b>Ed Sheeran</b> fue alumno.</div>`,
+  /* ---------- 2. Time: los días de la semana + in / at / on / every ---------- */
+  const time: Slide = {
+    color: tema("time").color,
+    html: `${head(tema("time"), 2, "pp. 21, 24 y 27")}
+      <div class="two">
+        <div class="box"><h3>📅 Ordena la semana: toca de lunes a domingo</h3>
+          <div class="row tabs" id="dias">${barajar(DIAS.map((d, k) => k)).map((k) => `<button type="button" class="btn small ghost" data-d="${k}">${DIAS[k].en}</button>`).join("")}</div>
+          <div class="week" id="week" aria-live="polite"></div>
+          <p class="small muted">Los días van con <b>mayúscula</b> y con <b>on</b>: on Mondays.</p></div>
+        <div class="box"><h3>⏱️ ¿in, at, on o every?</h3>
+          ${CUANDO.map((c, k) => `<div class="cand prep" data-c="${k}"><span><b class="hueco">___</b> ${c.que}</span>
+            <span class="row">${PREPOS.map((p) => `<button type="button" class="btn small ghost" data-c="${k}" data-p="${p}">${p}</button>`).join("")}</span>
+            <span class="why" aria-live="polite"></span></div>`).join("")}</div>
+      </div>
+      <div class="clave">⏰ <b>at</b> + hora / lunchtime / the weekend · <b>on</b> + día · <b>in</b> the morning / afternoon / evening · <b>every</b> day (sin preposición)</div>`,
     mount(el, { app }) {
-      $$<HTMLButtonElement>(".cand [data-o]", el).forEach((b) =>
+      let next = 0;
+      const week = $("#week", el);
+      $$<HTMLButtonElement>("#dias [data-d]", el).forEach((b) =>
         b.addEventListener("click", () => {
-          const k = +b.dataset.k!, c = CAMP[k], ok = b.dataset.o === c.ok, card = $(`.cand[data-k="${k}"]`, el);
-          card.className = "cand " + (ok ? "ok" : "ko");
-          $(".why", card).innerHTML = ok ? `✅ ${c.porque}` : "❌ Vuelve a mirar el anuncio…";
-          if (ok) (app.snd.right(), burst(b, ["🎭", "🎵", "✨"]));
+          const k = +b.dataset.d!;
+          if (k !== next) {
+            app.snd.wrong();
+            shake(b);
+            return;
+          }
+          b.disabled = true;
+          week.insertAdjacentHTML("beforeend", `<span><b>${DIAS[k].en}</b> ${DIAS[k].es}</span>`);
+          next++;
+          if (next === DIAS.length) (app.snd.right(), burst(b, ["📅", "⭐", "✨"]));
+          else app.snd.blip();
+        }),
+      );
+      $$<HTMLButtonElement>(".prep [data-p]", el).forEach((b) =>
+        b.addEventListener("click", () => {
+          const k = +b.dataset.c!, c = CUANDO[k], ok = b.dataset.p === c.ok, card = $(`.prep[data-c="${k}"]`, el);
+          card.classList.toggle("ok", ok);
+          card.classList.toggle("ko", !ok);
+          if (ok) $(".hueco", card).textContent = c.ok;
+          $(".why", card).textContent = ok ? `✅ ${c.nota}` : "❌ Prueba otra";
+          if (ok) app.snd.right();
           else (app.snd.wrong(), shake(card));
         }),
       );
@@ -129,36 +157,23 @@ export const myweek: Presentacion = (app, subject, unit) => {
     },
   };
 
-  /* ---------- 4. Chores + in / at / on / every ---------- */
+  /* ---------- 4. Chores: ¿qué significa? ---------- */
   const chores: Slide = {
     color: tema("chores").color,
     html: `${head(tema("chores"), 4, "p. 24")}
-      <div class="two">
-        <div class="box"><h3>🧹 ¿Qué significa?</h3>
-          <div class="usos">${TAREAS.map((t, k) => `<button type="button" class="uso" data-t="${k}"><span class="em" aria-hidden="true">${t.emoji}</span><b>${t.en}</b><span class="ans"></span></button>`).join("")}</div></div>
-        <div class="box"><h3>⏱️ ¿in, at, on o every?</h3>
-          ${CUANDO.map((c, k) => `<div class="cand prep" data-c="${k}"><span><b class="hueco">___</b> ${c.que}</span>
-            <span class="row">${PREPOS.map((p) => `<button type="button" class="btn small ghost" data-c="${k}" data-p="${p}">${p}</button>`).join("")}</span>
-            <span class="why" aria-live="polite"></span></div>`).join("")}</div>
-      </div>`,
+      <p class="idea">🧹 ¿Qué significa? Toca cada tarea:</p>
+      <div class="usos">${TAREAS.map((t, k) => `<button type="button" class="uso" data-t="${k}"><span class="em" aria-hidden="true">${t.emoji}</span><b>${t.en}</b><span class="ans"></span></button>`).join("")}</div>
+      <div class="clave">⚠️ Hacer la cama es <b>make</b> my bed (¡no do!). <b>wash up</b> = fregar; <b>dry the dishes</b> = secar los platos.</div>`,
     mount(el, { app }) {
+      const seen = new Set<number>();
       $$<HTMLButtonElement>("[data-t]", el).forEach((b) =>
         b.addEventListener("click", () => {
           const t = TAREAS[+b.dataset.t!];
           b.classList.add("on");
           $(".ans", b).textContent = t.es;
-          app.snd.blip();
-        }),
-      );
-      $$<HTMLButtonElement>(".prep [data-p]", el).forEach((b) =>
-        b.addEventListener("click", () => {
-          const k = +b.dataset.c!, c = CUANDO[k], ok = b.dataset.p === c.ok, card = $(`.prep[data-c="${k}"]`, el);
-          card.classList.toggle("ok", ok);
-          card.classList.toggle("ko", !ok);
-          if (ok) $(".hueco", card).textContent = c.ok;
-          $(".why", card).textContent = ok ? `✅ ${c.nota}` : "❌ Prueba otra";
-          if (ok) app.snd.right();
-          else (app.snd.wrong(), shake(card));
+          seen.add(+b.dataset.t!);
+          if (seen.size === TAREAS.length) (app.snd.right(), burst(b, ["🧹", "⭐", "✨"]));
+          else app.snd.blip();
         }),
       );
     },
@@ -296,5 +311,5 @@ export const myweek: Presentacion = (app, subject, unit) => {
     },
   };
 
-  return [portada, routines, camp, afirmativa, chores, preguntas, arrangements, reto];
+  return [portada, routines, time, afirmativa, chores, preguntas, arrangements, reto];
 };

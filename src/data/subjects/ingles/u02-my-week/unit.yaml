@@ -11,10 +11,10 @@ temas:
     corto: Routines
     emoji: "🕖"
     color: "#FF9F43"
-  - id: camp
-    nombre: "Reading: Summer Camp"
-    corto: Summer Camp
-    emoji: "🎭"
+  - id: time
+    nombre: "Time: at / on / in / every"
+    corto: Time
+    emoji: "📅"
     color: "#5BA4FF"
   - id: afirmativa
     nombre: "Present simple: affirmative and negative"
