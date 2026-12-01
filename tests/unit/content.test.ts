@@ -122,6 +122,17 @@ describe("validación del esquema", () => {
     expect(q.pregunta).toEqual({ es: "Solo español" });
   });
 
+  it("una materia con «solo_castellano: true» no avisa de que falta el valenciano", () => {
+    const es = `- { id: e1, tema: a, tipo: verdadero_falso, respuesta: false, pregunta: Solo español, explicacion: E, fuente: L, verificada: true }`;
+    const soloEs = { ...files(allThemes + "\n" + es), "./subjects/prueba/subject.yaml": SUBJECT + "solo_castellano: true\n" };
+    const r = parseContent(soloEs);
+    expect(r.errors).toEqual([]);
+    expect(r.warnings).toEqual([]);
+    expect(r.content.subjects[0].solo_castellano).toBe(true);
+    // Sin la marca, las demás materias siguen avisando.
+    expect(parseContent(files(allThemes + "\n" + es)).warnings.length).toBeGreaterThan(0);
+  });
+
   it("una unidad necesita exactamente 6 temas", () => {
     const five = UNIT.split("\n").filter((l) => !l.includes("id: f,")).join("\n");
     expect(parseContent(files(allThemes, five)).errors.join("\n")).toMatch(/6 temas/);

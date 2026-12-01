@@ -110,7 +110,7 @@ Ejemplos de cada tipo:
 
 Detalles:
 
-- **Valenciano:** si no está la traducción, puedes escribir solo el texto en español (`pregunta: "¿…?"`). El juego lo mostrará en español y el build avisará, sin fallar. La prueba `no le falta ninguna traducción` sí fallará, para que no se olvide.
+- **Valenciano:** si no está la traducción, puedes escribir solo el texto en español (`pregunta: "¿…?"`). El juego lo mostrará en español y el build avisará, sin fallar. La prueba `no le falta ninguna traducción` sí fallará, para que no se olvide. Si una materia entera va solo en castellano (como Inglés), pon `solo_castellano: true` en su `subject.yaml` y no avisará.
 - **Exponentes y formato:** dentro de los textos se permiten `<sup>`, `<sub>`, `<b>` e `<i>` (p. ej. `3<sup>4</sup>`). No uses caracteres Unicode de superíndice (³). Cualquier otra etiqueta da error.
 - **Comillas:** si un texto lleva `:`, `,` o `#`, o empieza por `¿`, ponlo entre comillas para evitar sorpresas del formato YAML.
 - **Números escritos:** `3,5` y `3.5` valen 3,5. `1.000` y `1 000` valen mil (un punto seguido de 3 cifras se lee como separador de miles).
