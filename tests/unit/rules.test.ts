@@ -79,6 +79,69 @@ describe("turnos y quesitos", () => {
   });
 });
 
+describe("límite de 3 aciertos seguidos por turno", () => {
+  const hit = (g: ReturnType<typeof two>, theme: number) => {
+    const out = recordAnswer(g, theme, true, `q${theme}`);
+    advance(g, out);
+    return out;
+  };
+
+  it("al tercer acierto seguido pasa el turno aunque no falle", () => {
+    const g = two();
+    expect(hit(g, 0)).toMatchObject({ nextPlayer: 0, limitReached: false });
+    expect(hit(g, 1)).toMatchObject({ nextPlayer: 0, limitReached: false });
+    expect(hit(g, 2)).toMatchObject({ nextPlayer: 1, limitReached: true });
+    expect(g.cur).toBe(1);
+    expect(wedgeCount(g.players[0])).toBe(3);
+  });
+
+  it("la cuenta empieza de cero en cada turno", () => {
+    const g = two();
+    hit(g, 0);
+    hit(g, 1);
+    hit(g, 2); // pasa a Leo
+    expect(hit(g, 0)).toMatchObject({ nextPlayer: 1, limitReached: false });
+    advance(g, recordAnswer(g, 1, false, "x")); // Leo falla: vuelve Ana
+    expect(g.cur).toBe(0);
+    expect(hit(g, 3)).toMatchObject({ nextPlayer: 0, limitReached: false });
+    expect(hit(g, 4)).toMatchObject({ nextPlayer: 0, limitReached: false });
+    expect(hit(g, 5)).toMatchObject({ won: true, limitReached: false });
+  });
+
+  it("un fallo no gasta el turno de nadie: la cuenta se reinicia", () => {
+    const g = createGame([{ name: "Ana", avatar: "🦬" }]);
+    recordAnswer(g, 0, true, "a");
+    recordAnswer(g, 1, true, "b");
+    recordAnswer(g, 2, false, "c");
+    expect(g.turnHits).toBe(0);
+  });
+
+  it("si gana con el tercer acierto, gana (no se pasa el turno)", () => {
+    const g = two();
+    g.players[0].has = [true, true, true, false, false, false];
+    hit(g, 3);
+    hit(g, 4);
+    const out = recordAnswer(g, 5, true, "q5");
+    expect(out).toMatchObject({ won: true, limitReached: false, nextPlayer: 0 });
+    expect(g.winner).toBe(0);
+  });
+
+  it("jugando solo no hay límite", () => {
+    const g = createGame([{ name: "Ana", avatar: "🦬" }]);
+    for (let t = 0; t < 5; t++) expect(hit(g, t)).toMatchObject({ nextPlayer: 0, limitReached: false });
+  });
+
+  it("la racha de las estadísticas sigue contando entre turnos", () => {
+    const g = two();
+    hit(g, 0);
+    hit(g, 1);
+    hit(g, 2); // pasa a Leo
+    advance(g, recordAnswer(g, 0, false, "x")); // Leo falla: vuelve Ana
+    hit(g, 3);
+    expect([g.players[0].streak, g.players[0].best]).toEqual([4, 4]);
+  });
+});
+
 describe("50/50", () => {
   it("solo una vez por jugador y partida", () => {
     const g = two();

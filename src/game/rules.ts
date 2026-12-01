@@ -5,6 +5,9 @@
 import { shuffle, type Rng } from "./rng";
 import { THEMES } from "./wheel";
 
+/** Aciertos seguidos que puede encadenar un jugador antes de pasar el turno (si hay 2 o más). */
+export const TURN_LIMIT = 3;
+
 export interface PlayerSetup {
   name: string;
   avatar: string;
@@ -29,6 +32,8 @@ export interface GameState {
   cur: number;
   missed: Missed[];
   winner: number | null;
+  /** Aciertos seguidos del jugador actual en este turno (para TURN_LIMIT). */
+  turnHits: number;
 }
 
 export interface AnswerOutcome {
@@ -37,7 +42,9 @@ export interface AnswerOutcome {
   gained: boolean;
   /** Tiene ya los 6 colores. */
   won: boolean;
-  /** Quién juega después (el mismo si acierta o si juega solo). */
+  /** Ha llegado a TURN_LIMIT aciertos seguidos y pasa el turno sin haber fallado. */
+  limitReached: boolean;
+  /** Quién juega después (el mismo si acierta, salvo al llegar al límite, o si juega solo). */
   nextPlayer: number;
 }
 
@@ -56,6 +63,7 @@ export function createGame(setup: readonly PlayerSetup[]): GameState {
     cur: 0,
     missed: [],
     winner: null,
+    turnHits: 0,
   };
 }
 
@@ -84,14 +92,18 @@ export function recordAnswer(s: GameState, theme: number, correct: boolean, qid:
     p.streak = 0;
     s.missed.push({ qid, who: p.name });
   }
+  s.turnHits = correct ? s.turnHits + 1 : 0;
   const won = p.has.every(Boolean);
   if (won) s.winner = s.cur;
-  const nextPlayer = correct ? s.cur : (s.cur + 1) % s.players.length;
-  return { correct, gained, won, nextPlayer };
+  const limitReached = correct && !won && s.players.length > 1 && s.turnHits >= TURN_LIMIT;
+  const keepsTurn = correct && !limitReached;
+  const nextPlayer = keepsTurn ? s.cur : (s.cur + 1) % s.players.length;
+  return { correct, gained, won, limitReached, nextPlayer };
 }
 
 /** Pasa al siguiente turno según el resultado. */
 export function advance(s: GameState, outcome: AnswerOutcome): void {
+  if (outcome.nextPlayer !== s.cur) s.turnHits = 0;
   s.cur = outcome.nextPlayer;
 }
 
