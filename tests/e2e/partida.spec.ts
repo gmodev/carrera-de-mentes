@@ -219,7 +219,7 @@ test("con 2 jugadores, fallar muestra la pantalla de cambio de turno", async ({ 
 });
 
 /** Un turno completo: girar, (comodín), contestar y pulsar «siguiente». */
-async function playTurn(page: Page, Q: Map<string, Q>, correct: boolean) {
+async function playTurn(page: Page, Q: Map<string, Q>, correct: boolean, beforeNext?: () => Promise<void>) {
   if (await page.getByRole("button", { name: "¡Vamos!" }).isVisible()) await page.getByRole("button", { name: "¡Vamos!" }).click();
   await page.locator("#hub").click();
   await expect(page.locator(".qcard, .wild")).toBeVisible({ timeout: 10_000 });
@@ -230,6 +230,7 @@ async function playTurn(page: Page, Q: Map<string, Q>, correct: boolean) {
   await answer(page, q, correct);
   // La opción elegida se anima (rebote si está bien, sacudida si está mal)
   await expect(qcard.locator(correct ? ".bounce" : ".shake").first()).toBeAttached();
+  if (beforeNext) await beforeNext();
   await page.locator("#next").click();
 }
 
@@ -243,10 +244,18 @@ test("con 2 jugadores, la pantalla final muestra el podio", async ({ page }) => 
   await page.getByRole("button", { name: "¡A jugar!" }).click();
   const Q = await questions(page);
 
-  await playTurn(page, Q, false); // Ana falla → Leo
+  await playTurn(page, Q, true); // Ana: 1 quesito
+  await playTurn(page, Q, true); // Ana: 2 quesitos
+  // Al tercer acierto seguido pasa el turno aunque no falle
+  await playTurn(page, Q, true, async () => {
+    await expect(page.locator(".explain")).toContainText("¡3 seguidas! Ahora le toca a Leo.");
+    await expect(page.locator("#next")).toHaveText("Turno de Leo");
+  });
+  await expect(page.getByRole("heading", { name: "¡Turno de Leo!" })).toBeVisible();
   await playTurn(page, Q, true); // Leo gana 1 quesito
   await playTurn(page, Q, false); // Leo falla → Ana
-  for (let k = 0; k < 6; k++) await playTurn(page, Q, true); // Ana gana
+  // Ana gana con el tercer acierto de su turno: ganar va antes que el límite
+  for (let k = 0; k < 3; k++) await playTurn(page, Q, true);
 
   await expect(page.getByRole("heading", { name: /Ana ha reunido los 6 colores/ })).toBeVisible();
   const podium = page.getByRole("list", { name: "Clasificación" });
@@ -255,11 +264,11 @@ test("con 2 jugadores, la pantalla final muestra el podio", async ({ page }) => 
   await expect(places).toHaveCount(2);
   await expect(places.nth(0)).toContainText("Ana");
   await expect(places.nth(0)).toContainText("🥇");
-  await expect(places.nth(0)).toContainText("6 aciertos de 7");
+  await expect(places.nth(0)).toContainText("6 aciertos de 6");
   await expect(places.nth(1)).toContainText("Leo");
   await expect(places.nth(1)).toContainText("🥈");
-  // Ana 6/7 = 86 % → 2 estrellas; Leo 1/2 = 50 % → 1 estrella
-  await expect(places.nth(0).getByRole("img", { name: "2 de 3 estrellas" })).toBeVisible();
+  // Ana 6/6 = 100 % → 3 estrellas; Leo 1/2 = 50 % → 1 estrella
+  await expect(places.nth(0).getByRole("img", { name: "3 de 3 estrellas" })).toBeVisible();
   await expect(places.nth(1).getByRole("img", { name: "1 de 3 estrellas" })).toBeVisible();
 
   // Al cambiar de idioma se repinta traducido y sin repetir la animación

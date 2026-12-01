@@ -8,7 +8,7 @@ import { unitKey } from "../../data/keys";
 import { Deck } from "../../game/deck";
 import { shuffle } from "../../game/rng";
 import {
-  advance, createGame, current, fiftyRemove, missingThemes, ranking, recordAnswer, uniqueMissed, useFifty, wedgeCount,
+  TURN_LIMIT, advance, createGame, current, fiftyRemove, missingThemes, ranking, recordAnswer, uniqueMissed, useFifty, wedgeCount,
   type Standing,
   type AnswerOutcome, type GameState, type PlayerSetup,
 } from "../../game/rules";
@@ -529,8 +529,14 @@ function playScreen(s: Session): Screen {
       const good = list("good");
       msg = `${p.avatar} ${good[qs.msgIdx % good.length]}`;
       if (out.gained) msg += " " + t("q.gained", { theme: tx(unit.temas[qs.theme].corto) });
-      if (p.streak >= 3) msg += " " + t("q.streak", { n: p.streak });
-      btn = out.won ? t("q.seeResult") : t("q.spinAgain");
+      if (out.limitReached) {
+        const nextName = s.game.players[out.nextPlayer].name;
+        msg += " " + t("q.turnLimit", { n: TURN_LIMIT, name: nextName });
+        btn = t("q.turnOf", { name: nextName });
+      } else {
+        if (p.streak >= 3) msg += " " + t("q.streak", { n: p.streak });
+        btn = out.won ? t("q.seeResult") : t("q.spinAgain");
+      }
     } else {
       const bad = list("bad");
       msg = `${p.avatar} ${qs.timeout ? t("q.timeUp") : bad[qs.msgIdx % bad.length]}`;
