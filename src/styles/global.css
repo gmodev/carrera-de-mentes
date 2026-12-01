@@ -559,7 +559,64 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
 .rstars.mini { font-size: 16px; }
 .fin { text-align: center; }
 
+/* ---------- Geosfera (Biología U2) ---------- */
+.tchip { display: inline-block; padding: 1px 9px; border-radius: 99px; font-size: 14px; font-weight: 800; color: var(--ink); background: var(--tc); white-space: nowrap; }
+/* Capas */
+.earth svg { width: 100%; max-width: 440px; height: auto; display: block; }
+.earth path { cursor: pointer; stroke: #0004; stroke-width: 1; transition: .2s; }
+.earth path.sel { stroke: var(--cream); stroke-width: 3; filter: brightness(1.15); }
+.earth .axis { stroke: var(--cream); stroke-dasharray: 3 3; opacity: .5; }
+.ficha { min-height: 150px; }
+.ficha h3 { margin: 0 0 4px; }
+.ficha p { margin: 3px 0; font-size: 17px; }
+/* Minerales */
+.cands { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 8px; }
+.cand { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; border: 2px solid var(--line); border-radius: 14px; padding: 8px 10px; transition: .2s; }
+.cand .em { font-size: 26px; }
+.cand .why { font-size: 14px; }
+.cand.ok { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, transparent); }
+.cand.ko { border-color: #ff6b6b; background: color-mix(in srgb, #ff6b6b 14%, transparent); }
+/* Propiedades */
+.mohsbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.mohsbar button { border: 2px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--cream); font: inherit; font-size: 13px; font-weight: 700; padding: 4px 2px; display: flex; flex-direction: column; align-items: center; line-height: 1.15; overflow-wrap: anywhere; transition: .2s; }
+.mohsbar button b { font-size: 18px; }
+.mohsbar button.soft { opacity: .45; text-decoration: line-through; }
+.mohsbar button[aria-pressed="true"] { background: var(--fc); color: var(--ink); border-color: var(--fc); opacity: 1; text-decoration: none; }
+#tools small { opacity: .7; }
+.formula { font-weight: 800; font-size: 18px; margin: 0; }
+.dout p { margin: 4px 0; font-size: 17px; animation: res-pop .25s both; }
+/* Tipos de rocas */
+.steps { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; min-height: 120px; }
+.step { display: flex; flex-direction: column; gap: 4px; align-items: center; text-align: center; max-width: 220px; background: var(--panel); border: 2px solid var(--line); border-radius: 16px; padding: 10px 12px; font-size: 16px; animation: res-pop .3s both; }
+.step .em { font-size: 34px; }
+.step.res { border-color: var(--tc); background: color-mix(in srgb, var(--tc) 16%, transparent); max-width: 300px; }
+.steps .sarrow { font-size: 26px; font-weight: 800; color: var(--muted); }
+/* Rocas útiles y carbón */
+.usos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: 8px; }
+.uso { display: flex; flex-direction: column; gap: 4px; align-items: center; text-align: center; border: 2px solid var(--line); border-radius: 14px; padding: 8px; background: var(--bg); color: var(--cream); font: inherit; font-size: 15px; cursor: pointer; }
+.uso .em { font-size: 28px; }
+.uso .ans { min-height: 1.3em; font-size: 15px; }
+.uso.on { border-color: var(--fc); }
+.coal { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.coal span { padding: 6px 10px; border-radius: 10px; font-weight: 800; background: var(--panel); color: var(--muted); border: 2px solid var(--line); transition: .25s; }
+.coal span.on { background: var(--c); color: #fff; border-color: var(--c); }
+.coal i { font-style: normal; color: var(--muted); }
+.energy { height: 12px; border-radius: 99px; background: var(--panel); overflow: hidden; }
+.energy span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #FFD23F, #FF7A59); transition: width .4s; }
+.pres .small { font-size: 15px; margin: 0; }
+/* Minería */
+.mines { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 10px; }
+.mine { display: flex; flex-direction: column; gap: 3px; background: var(--panel); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; font-size: 15px; }
+.mine .em { font-size: 26px; }
+.scene { font-size: 40px; letter-spacing: 6px; min-height: 1.3em; }
+/* Reto de 3 respuestas */
+.reto-a.three { grid-template-columns: repeat(3, 1fr); }
+.reto-a.three button { border-color: var(--tc); background: color-mix(in srgb, var(--tc) 15%, transparent); }
+
 @media (max-width: 640px) {
+  .reto-a.three { grid-template-columns: 1fr; }
+  .mohsbar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mohsbar button { font-size: 11px; overflow-wrap: normal; }
   .vs th { width: auto; }
   .vs, .vs tbody, .vs tr, .vs th, .vs td { display: block; }
   .vs tr { margin-bottom: 8px; }
@@ -567,6 +624,6 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
   .reto-a button { font-size: 18px; padding: 14px 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .slide, .liston span, .mchip, .ladder span, .burst { animation: none; }
+  .slide, .liston span, .mchip, .ladder span, .burst, .step, .dout p { animation: none; }
   .deck i, .criba span, .cal .d, .fac i, .trick { transition: none; }
 }

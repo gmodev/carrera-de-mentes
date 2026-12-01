@@ -39,7 +39,7 @@ src/
   i18n/      textos de interfaz: es.json y va.json
   audio/     música y efectos de 8 bits con Web Audio
   ui/        pantallas: menú, preparación, partida, progreso y resumen
-  ui/resumen/  presentaciones «📖 Antes de jugar» (por ahora, Matemáticas U3)
+  ui/resumen/  presentaciones «📖 Antes de jugar» (Matemáticas U3 y Biología U2)
   pwa/       generación del service worker
   pages/index.astro   la página (carga y valida el contenido al compilar)
 tests/unit   Vitest
@@ -133,13 +133,17 @@ No hay que tocar código: el juego descubre las carpetas solo.
 
 Una unidad puede tener, además, una presentación de repaso: en el menú sale una tarjeta rosa al lado de la unidad («Resumen: U3 · Divisibilidad») que abre diapositivas con Anterior/Siguiente, los puntos de abajo, las flechas del teclado o deslizando el dedo (Escape cierra). La última diapositiva lleva a preparar la partida.
 
-Hoy solo la tiene **Matemáticas, unidad 3**: una diapositiva por color con un ejemplo del libro para tocar (el listón, los trucos de las tablas con «Pon tu número», la criba, los taxis y autobuses para el mín.c.m., el patio y las garrafas para el máx.c.d.), el duelo **mín.c.m. 🆚 máx.c.d.** y un mini-reto de 8 problemas del libro. El texto está solo en castellano. Los trucos del 4, 6 y 25 no están en el libro y salen marcados como «extra».
+Hoy la tienen dos unidades:
+
+- **Matemáticas, unidad 3**: una diapositiva por color con un ejemplo del libro para tocar (el listón, los trucos de las tablas con «Pon tu número», la criba, los taxis y autobuses para el mín.c.m., el patio y las garrafas para el máx.c.d.), el duelo **mín.c.m. 🆚 máx.c.d.** y un mini-reto de 8 problemas del libro. El texto está solo en castellano. Los trucos del 4, 6 y 25 no están en el libro y salen marcados como «extra».
+- **Biología, unidad 2 (La geosfera)**: el corte de la Tierra con el «viaje al centro», «¿es un mineral?» y de qué mineral sale cada cosa, el laboratorio de dureza de Mohs y el detective de densidad (ejercicio 39), la fábrica de rocas (cómo se forma cada tipo), de qué roca está hecho cada objeto y el carbón de turba a antracita, la minería (As Pontes y las medidas) y un mini-reto de 9 rocas. Está en castellano y en valenciano: sigue el idioma elegido en el juego.
 
 A diferencia de las preguntas, las presentaciones **no son solo YAML**: cada una tiene ejemplos interactivos hechos a medida.
 
-- `src/ui/resumen/divisibilidad.ts`: las diapositivas de la unidad 3.
+- `src/ui/resumen/divisibilidad.ts`: las diapositivas de Matemáticas U3.
 - `src/ui/resumen/datos-divisibilidad.ts`: los ejemplos y problemas (las soluciones se calculan, no se escriben a mano).
 - `src/ui/resumen/mates.ts`: mcd, mcm, factorización y trucos de las tablas (funciones puras, probadas en `tests/unit/resumen.test.ts`).
+- `src/ui/resumen/geosfera.ts` y `datos-geosfera.ts`: las diapositivas de Biología U2 y sus datos (es/va), también probados en `tests/unit/resumen.test.ts`.
 - `src/ui/resumen/index.ts`: el registro. Para añadir la presentación de otra unidad, se escribe su módulo y se añade aquí con su clave (`materia/unidad`).
 
 ## Progreso y modo Repaso
