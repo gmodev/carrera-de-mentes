@@ -1,5 +1,7 @@
 # Inglés · Unit 2 · My week (libro, págs. 20-31)
 # 12 preguntas por tema. Todo sale de las fotos del libro (págs. 21-31).
+# Sin comprensión de textos (lectura, Summer Camp, historias): solo gramática, rutinas y vocabulario.
+# Los ids 013-024, 036, 059, 066, 067, 071 y 072 se quitaron y no se reutilizan.
 # Solo en castellano (decisión del usuario): las frases en inglés son el contenido que se pregunta.
 # Se han dejado fuera los ejercicios de audio y vídeo: sus respuestas no están en el libro.
 # Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
@@ -127,126 +129,128 @@
   fuente: "Libro, p. 21 y Review, p. 30"
   verificada: true
 
-# ---------- 2. Reading: BYMT Summer Camp (pág. 22) ----------
-- id: ing-u02-013
-  tema: camp
-  tipo: multiple
-  pregunta: "¿Para quién es el BYMT Summer Camp?"
-  correcta: "Para chicos y chicas de 11 a 17 años"
-  incorrectas: ["Para trabajadores de teatro", "Para profesores de música", "Para niños de 5 a 10 años"]
-  explicacion: "The Summer Camp is for students aged <b>11-17</b>: children and teenagers."
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-014
-  tema: camp
-  tipo: verdadero_falso
-  respuesta: false
-  pregunta: "En el Summer Camp hay clases normales del colegio."
-  explicacion: "Falso: «It's in a school, but you <b>don't have normal lessons</b>. Instead, you create a musical!»"
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-015
-  tema: camp
-  tipo: multiple
-  pregunta: "¿Qué crean los alumnos en el Summer Camp?"
-  correcta: "A musical"
-  incorrectas: ["A film", "A video game", "A school magazine"]
-  explicacion: "You create <b>a musical</b>: you sing, act, dance, write lyrics and play music."
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-016
-  tema: camp
-  tipo: numerica
-  respuesta: 7
-  unidad: "días"
-  pregunta: "¿Cuántos días dura el Summer Camp?"
-  explicacion: "«The course is for <b>one week</b>»: siete días (seven days, no seven weeks)."
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-017
-  tema: camp
-  tipo: verdadero_falso
-  respuesta: false
-  pregunta: "Los alumnos del Summer Camp vuelven a casa a dormir cada noche."
-  explicacion: "Falso: «students don't go home in the evening. <b>There are bedrooms at the school!</b>»"
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-018
-  tema: camp
-  tipo: multiple
-  pregunta: "¿Quién enseña en el Summer Camp?"
-  correcta: "Professional theatre workers"
-  incorrectas: ["School teachers", "The students' parents", "Music school students"]
-  explicacion: "«<b>Professional theatre workers</b> teach at the Summer Camp. They're friendly and super talented.»"
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-019
-  tema: camp
-  tipo: verdadero_falso
-  respuesta: true
-  pregunta: "Según el libro, Ed Sheeran fue alumno del British Youth Music Theatre."
-  explicacion: "Verdadero (Did you know?): «<b>Ed Sheeran is a past student</b>.»"
-  fuente: "Libro, p. 22"
-  verificada: true
-
-- id: ing-u02-020
-  tema: camp
+# ---------- 2. Time: at / on / in / every (STOP págs. 21 y 24; pág. 27) ----------
+- id: ing-u02-073
+  tema: time
   tipo: ordenar
-  pregunta: "Ordena un día en el Summer Camp"
+  pregunta: "Ordena los días de lunes a viernes"
   elementos:
-    - "get up"
-    - "have breakfast"
-    - "learn how to create a musical"
-    - "have dinner"
-    - "have free time"
-    - "go to bed"
-  explicacion: "Morning: get up, have breakfast. All day: create a musical. Evening: dinner, free time and bed."
-  fuente: "Libro, p. 22"
+    - "Monday"
+    - "Tuesday"
+    - "Wednesday"
+    - "Thursday"
+    - "Friday"
+  explicacion: "Monday, Tuesday, Wednesday, Thursday, Friday (y el fin de semana: Saturday y Sunday). En inglés, los días van con <b>mayúscula</b>."
+  fuente: "Libro, p. 27 (ej. 8)"
   verificada: true
 
-- id: ing-u02-021
-  tema: camp
+- id: ing-u02-074
+  tema: time
   tipo: multiple
-  pregunta: "¿Qué hacen los alumnos del Summer Camp después de cenar?"
-  correcta: "They have some free time"
-  incorrectas: ["They have lessons", "They go home", "They do their homework"]
-  explicacion: "«After your lessons, you have dinner and then you have <b>some free time</b>. Then you go to bed.»"
-  fuente: "Libro, p. 22"
+  pregunta: "¿Cómo se dice «miércoles»?"
+  correcta: "Wednesday"
+  incorrectas: ["Tuesday", "Thursday", "Friday"]
+  explicacion: "Miércoles = <b>Wednesday</b>. Martes es Tuesday y jueves, Thursday."
+  fuente: "Libro, p. 27"
   verificada: true
 
-- id: ing-u02-022
-  tema: camp
+- id: ing-u02-075
+  tema: time
   tipo: multiple
-  pregunta: "¿Por qué el Summer Camp es un buen sitio para los jóvenes?"
-  correcta: "Practican lo que se les da bien y aprenden cosas nuevas"
-  incorrectas: ["Solo hacen lo que ya saben hacer", "No tienen que levantarse temprano", "Estudian las asignaturas del colegio"]
-  explicacion: "«You practise skills that you're good at, and you <b>learn new ones</b>, too.» Es otro tipo de educación, ¡y divertida!"
-  fuente: "Libro, p. 22"
+  pregunta: "¿Cómo se dice «jueves»?"
+  correcta: "Thursday"
+  incorrectas: ["Tuesday", "Wednesday", "Saturday"]
+  explicacion: "Jueves = <b>Thursday</b>. ¡No lo confundas con Tuesday (martes)!"
+  fuente: "Libro, p. 27"
   verificada: true
 
-- id: ing-u02-023
-  tema: camp
+- id: ing-u02-076
+  tema: time
   tipo: multiple
-  pregunta: "Reading strategy «Identify the main ideas»: ¿qué hay que hacer?"
-  correcta: "Leer rápido para sacar las ideas principales, sin los detalles"
-  incorrectas: ["Traducir el texto palabra por palabra", "Leer solo el título", "Buscar todas las palabras en el diccionario"]
-  explicacion: "«Read the text quickly to identify the main ideas. You can understand the main ideas <b>without the small details</b>.»"
-  fuente: "Libro, p. 22"
+  pregunta: "Completa: «I play football ___ Mondays.»"
+  correcta: "on"
+  incorrectas: ["in", "at", "every"]
+  explicacion: "Con los días de la semana va <b>on</b>: on Mondays, on Wednesdays."
+  fuente: "Libro, p. 27 (ej. 7)"
   verificada: true
 
-- id: ing-u02-024
-  tema: camp
+- id: ing-u02-077
+  tema: time
+  tipo: multiple
+  pregunta: "Completa: «Let's meet ___ 10 o'clock.»"
+  correcta: "at"
+  incorrectas: ["on", "in", "every"]
+  explicacion: "Con las horas va <b>at</b>: at 10 o'clock, at 6.45."
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-078
+  tema: time
+  tipo: multiple
+  pregunta: "Completa: «Yes, I'm free ___ Saturday morning.»"
+  correcta: "on"
+  incorrectas: ["in", "at", "every"]
+  explicacion: "Si va el día delante, se usa <b>on</b>: on Saturday morning (aunque diga morning)."
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-079
+  tema: time
+  tipo: multiple
+  pregunta: "Completa: «I do my homework ___ the afternoon.»"
+  correcta: "in"
+  incorrectas: ["on", "at", "every"]
+  explicacion: "Partes del día con <b>in</b>: in the morning, in the afternoon, in the evening."
+  fuente: "Libro, p. 24 (STOP)"
+  verificada: true
+
+- id: ing-u02-080
+  tema: time
+  tipo: multiple
+  pregunta: "Completa: «I set the table ___ dinnertime.»"
+  correcta: "at"
+  incorrectas: ["in", "on", "every"]
+  explicacion: "Las horas de comer con <b>at</b>: at lunchtime, at dinnertime."
+  fuente: "Libro, p. 24 (STOP)"
+  verificada: true
+
+- id: ing-u02-081
+  tema: time
   tipo: verdadero_falso
   respuesta: true
-  pregunta: "En el Summer Camp los alumnos cantan, actúan, bailan, escriben letras y tocan música."
-  explicacion: "Verdadero: «You sing, act, dance, write <b>lyrics</b> and play music!»"
-  fuente: "Libro, p. 22"
+  pregunta: "Con los días de la semana se usa on: «on Mondays», «on Wednesday»."
+  explicacion: "Verdadero: <b>on</b> + día. Ojo: el fin de semana es <b>at</b> the weekend."
+  fuente: "Libro, págs. 21 y 27"
+  verificada: true
+
+- id: ing-u02-082
+  tema: time
+  tipo: multiple
+  pregunta: "¿Cuál es correcta?"
+  correcta: "every day"
+  incorrectas: ["in every day", "on every day", "at every day"]
+  explicacion: "<b>every</b> va sin preposición delante: I tidy my room every day!"
+  fuente: "Libro, p. 24"
+  verificada: true
+
+- id: ing-u02-083
+  tema: time
+  tipo: multiple
+  pregunta: "Completa: «I get up ___ 7.15 on school days.»"
+  correcta: "at"
+  incorrectas: ["on", "in", "every"]
+  explicacion: "Hora con <b>at</b>: I get up at 7.15. Fíjate en que en inglés la hora se escribe con punto: 7.15."
+  fuente: "Libro, p. 21 (ej. 6)"
+  verificada: true
+
+- id: ing-u02-084
+  tema: time
+  tipo: multiple
+  pregunta: "¿Qué significa «next week»?"
+  correcta: "La semana que viene"
+  incorrectas: ["La semana pasada", "Cada semana", "El fin de semana"]
+  explicacion: "<b>next week</b> = la semana que viene: Do you want to go shopping next week?"
+  fuente: "Libro, p. 27 (ej. 7)"
   verificada: true
 
 # ---------- 3. Present simple: affirmative and negative (pág. 23; Review pág. 31) ----------
@@ -358,13 +362,14 @@
   fuente: "Libro, p. 23"
   verificada: true
 
-- id: ing-u02-036
+- id: ing-u02-085
   tema: afirmativa
-  tipo: verdadero_falso
-  respuesta: false
-  pregunta: "Grammar in context: los alumnos del Summer Camp vienen de escuelas de música."
-  explicacion: "Falso: «The students <b>don't come</b> from music schools, but they all love musical theatre.»"
-  fuente: "Libro, p. 23"
+  tipo: multiple
+  pregunta: "Completa con make: «Kai ___ his bed in the evening.»"
+  correcta: "makes"
+  incorrectas: ["make", "makies", "is make"]
+  explicacion: "Kai = he → make + -s: Kai <b>makes</b> his bed."
+  fuente: "Libro, p. 24 (ej. 4)"
   verificada: true
 
 # ---------- 4. Chores (pág. 24) ----------
@@ -591,16 +596,6 @@
   fuente: "Review, p. 31 (ej. 10)"
   verificada: true
 
-- id: ing-u02-059
-  tema: preguntas
-  tipo: multiple
-  pregunta: "Sparkle, el robot de limpieza: ¿por qué no tiene tiempo libre?"
-  correcta: "Porque sus humanos lo usan mucho"
-  incorrectas: ["Porque va al colegio", "Porque está estropeado", "Porque hace deporte todos los días"]
-  explicacion: "«Do they use you a lot?» «Yes, they do. <b>I don't have any free time.</b>» Además, a los padres no les gustan las tareas."
-  fuente: "Libro, p. 25"
-  verificada: true
-
 - id: ing-u02-060
   tema: preguntas
   tipo: multiple
@@ -609,6 +604,16 @@
   incorrectas: ["Is", "Do", "Are"]
   explicacion: "La pregunta con un verbo normal (go) y she lleva <b>Does</b>: Does she go…? — No, she doesn't."
   fuente: "Review, p. 31 (ej. 11)"
+  verificada: true
+
+- id: ing-u02-086
+  tema: preguntas
+  tipo: multiple
+  pregunta: "«Do your humans give you free time?» Sparkle dice que no. ¿Qué contesta?"
+  correcta: "No, they don't."
+  incorrectas: ["No, they doesn't.", "No, I don't.", "No, they aren't."]
+  explicacion: "your humans = they → <b>No, they don't!</b>"
+  fuente: "Libro, p. 25 (ej. 5)"
   verificada: true
 
 # ---------- 6. Make arrangements + and / but (págs. 26-28) ----------
@@ -662,25 +667,6 @@
   fuente: "Libro, p. 26 (Global skills)"
   verificada: true
 
-- id: ing-u02-066
-  tema: arrangements
-  tipo: verdadero_falso
-  respuesta: true
-  pregunta: "En el diálogo de Farah y Alesha, Alesha juega al fútbol los lunes."
-  explicacion: "Verdadero: «Sorry, I'm busy. <b>I play football on Mondays.</b>» Los miércoles hace karate y los viernes, gimnasia."
-  fuente: "Libro, p. 27 (ej. 7)"
-  verificada: true
-
-- id: ing-u02-067
-  tema: arrangements
-  tipo: multiple
-  pregunta: "¿Qué día quedan Farah y Alesha para ir de compras?"
-  correcta: "Saturday morning"
-  incorrectas: ["Monday evening", "Wednesday", "Friday after school"]
-  explicacion: "«Yes, I'm free on <b>Saturday morning</b>.» «Great. Let's meet at 10 o'clock.»"
-  fuente: "Libro, p. 27 (ej. 7)"
-  verificada: true
-
 - id: ing-u02-068
   tema: arrangements
   tipo: multiple
@@ -710,27 +696,42 @@
   fuente: "Libro, p. 28 (Writing strategy)"
   verificada: true
 
-- id: ing-u02-071
+- id: ing-u02-087
   tema: arrangements
   tipo: multiple
-  pregunta: "¿Qué día es el día perfecto de Reece?"
-  correcta: "Sunday"
-  incorrectas: ["Saturday", "Monday", "Friday"]
-  explicacion: "«What's your perfect day?» «It's a <b>Sunday</b>.»"
-  fuente: "Libro, p. 28 (ej. 1)"
+  pregunta: "Completa: «Do you ___ to go shopping next week?»"
+  correcta: "want"
+  incorrectas: ["wants", "free", "like go"]
+  explicacion: "Para invitar: <b>Do you want to</b> + verbo…? — That sounds good!"
+  fuente: "Libro, p. 27 (ej. 7)"
   verificada: true
 
-- id: ing-u02-072
+- id: ing-u02-088
   tema: arrangements
-  tipo: ordenar
-  pregunta: "Ordena el día perfecto de Reece"
-  elementos:
-    - "have breakfast"
-    - "play computer games"
-    - "have a shower"
-    - "have lunch with friends"
-    - "go to the skatepark"
-    - "watch a film"
-  explicacion: "Desayuna, juega a videojuegos y se ducha; come con amigos y va al skatepark; ayuda a cocinar y después de cenar ve una peli."
-  fuente: "Libro, p. 28 (ej. 2)"
+  tipo: multiple
+  pregunta: "«What do you do on Fridays after school?» ¿Qué respuesta encaja?"
+  correcta: "I do gymnastics on Fridays."
+  incorrectas: ["Yes, I do.", "That sounds good.", "No, I'm not."]
+  explicacion: "A «What do you do on…?» se contesta con lo que haces: <b>I do gymnastics on Fridays.</b>"
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-089
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «Dad makes breakfast, ___ I don't eat a lot.»"
+  correcta: "but"
+  incorrectas: ["and", "at", "on"]
+  explicacion: "<b>but</b> contrasta: papá hace el desayuno, pero yo como poco."
+  fuente: "Libro, p. 28 (Writing strategy)"
+  verificada: true
+
+- id: ing-u02-090
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «I play computer games ___ I have a shower.»"
+  correcta: "and"
+  incorrectas: ["but", "at", "on"]
+  explicacion: "<b>and</b> da más información: juego y (además) me ducho."
+  fuente: "Libro, p. 28 (Writing strategy)"
   verificada: true

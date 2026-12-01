@@ -1,5 +1,6 @@
 /**
- * Datos de la presentación de Inglés, Unit 2 (My week). Todo sale del libro, págs. 21-28;
+ * Datos de la presentación de Inglés, Unit 2 (My week). Todo sale del libro, págs. 21-28
+ * (gramática, rutinas y vocabulario; sin comprensión de textos);
  * la regla de la -s de he/she/it es una ayuda de estudio (los ejemplos son del libro).
  * Solo en castellano: la materia va sin valenciano.
  */
@@ -23,15 +24,15 @@ export const RUTINAS: Rutina[] = [
   { emoji: "🛏️", en: "go to bed", es: "irse a dormir", verbo: "go" },
 ];
 
-/* ---------- 2. Reading: BYMT Summer Camp (p. 22, ej. 3) ---------- */
-export interface Opcion { frase: string; a: string; b: string; ok: "a" | "b"; porque: string }
-export const CAMP: Opcion[] = [
-  { frase: "The Summer Camp is for …", a: "children and teenagers", b: "professional theatre workers", ok: "a", porque: "Es para alumnos de 11 a 17 años." },
-  { frase: "The students … a musical.", a: "learn about", b: "create", ok: "b", porque: "«Instead, you create a musical!»" },
-  { frase: "Students go to bed …", a: "at home", b: "at the school", ok: "b", porque: "«There are bedrooms at the school!»" },
-  { frase: "The Summer Camp is for seven …", a: "weeks", b: "days", ok: "b", porque: "«The course is for one week.»" },
-  { frase: "It's great because students …", a: "only do things they are good at", b: "learn new skills", ok: "b", porque: "«You practise skills that you're good at, and you learn new ones, too.»" },
-  { frase: "The teachers are …", a: "school teachers", b: "theatre workers", ok: "b", porque: "«Professional theatre workers teach at the Summer Camp.»" },
+/* ---------- 2. Time: días de la semana (p. 27) ---------- */
+export const DIAS: { en: string; es: string }[] = [
+  { en: "Monday", es: "lunes" },
+  { en: "Tuesday", es: "martes" },
+  { en: "Wednesday", es: "miércoles" },
+  { en: "Thursday", es: "jueves" },
+  { en: "Friday", es: "viernes" },
+  { en: "Saturday", es: "sábado" },
+  { en: "Sunday", es: "domingo" },
 ];
 
 /* ---------- 3. Present simple: affirmative and negative (p. 23) ---------- */
@@ -88,7 +89,7 @@ export const TAREAS: { emoji: string; en: string; es: string }[] = [
   { emoji: "🧽", en: "wash up", es: "fregar los platos" },
 ];
 
-/** ¿Qué palabra va delante? (STOP de las págs. 21 y 24). */
+/** ¿Qué palabra va delante? (STOP de las págs. 21 y 24; diálogo de la p. 27). */
 export type Prepo = "in" | "at" | "on" | "every";
 export const PREPOS: Prepo[] = ["in", "at", "on", "every"];
 export const CUANDO: { que: string; ok: Prepo; nota: string }[] = [
@@ -98,6 +99,8 @@ export const CUANDO: { que: string; ok: Prepo; nota: string }[] = [
   { que: "6.45", ok: "at", nota: "at + hora" },
   { que: "the weekend", ok: "at", nota: "at the weekend" },
   { que: "evening (cada tarde)", ok: "every", nota: "every evening, sin preposición" },
+  { que: "Saturday morning", ok: "on", nota: "on + día, aunque diga morning" },
+  { que: "10 o'clock", ok: "at", nota: "at + hora: Let's meet at 10 o'clock." },
 ];
 
 /* ---------- 5. Questions and short answers (p. 25, ej. 4) ---------- */

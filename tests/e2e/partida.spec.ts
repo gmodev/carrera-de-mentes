@@ -442,7 +442,7 @@ test("resumen de Biología: capas, Mohs, densidad, fábrica de rocas, reto y val
   expect(errors).toEqual([]);
 });
 
-test("resumen de Inglés: rutinas, Summer Camp, máquina de frases, tabla, diálogo y reto", async ({ page }) => {
+test("resumen de Inglés: rutinas, días y preposiciones, máquina de frases, tabla, diálogo y reto", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
@@ -457,12 +457,17 @@ test("resumen de Inglés: rutinas, Summer Camp, máquina de frases, tabla, diál
   await page.getByRole("button", { name: "have", exact: true }).click();
   await expect(page.locator(".uso.hl")).toHaveCount(5);
   await expect(page.locator('[data-r="2"] .ans')).toHaveText("have breakfast");
-  // 2. Summer Camp: duermen en el colegio
+  // 2. Time: la semana en orden (equivocarse no cuenta) y las preposiciones
   await next();
-  await page.locator('.cand[data-k="2"] [data-o="a"]').click();
-  await expect(page.locator('.cand[data-k="2"]')).toHaveClass(/\bko\b/);
-  await page.locator('.cand[data-k="2"] [data-o="b"]').click();
-  await expect(page.locator('.cand[data-k="2"] .why')).toContainText("bedrooms at the school");
+  await page.locator('#dias [data-d="3"]').click();
+  await expect(page.locator("#week span")).toHaveCount(0);
+  for (let k = 0; k < 7; k++) await page.locator(`#dias [data-d="${k}"]`).click();
+  await expect(page.locator("#week span")).toHaveCount(7);
+  await expect(page.locator("#week")).toContainText("Sunday domingo");
+  await page.locator('.prep[data-c="1"] [data-p="in"]').click();
+  await expect(page.locator('.prep[data-c="1"]')).toHaveClass(/\bko\b/);
+  await page.locator('.prep[data-c="1"] [data-p="at"]').click();
+  await expect(page.locator('.prep[data-c="1"] .hueco')).toHaveText("at");
   // 3. Máquina de frases
   await next();
   await expect(page.locator("#frase")).toHaveText("She gets up at 7 a.m.");
@@ -474,14 +479,10 @@ test("resumen de Inglés: rutinas, Summer Camp, máquina de frases, tabla, diál
   await page.getByRole("button", { name: "➕ afirmativa" }).click();
   await page.locator('#suj [data-s="4"]').click();
   await expect(page.locator("#frase")).toHaveText("My sister tidies the room.");
-  // 4. Tareas y preposiciones
+  // 4. Tareas de casa
   await next();
   await page.locator('[data-t="3"]').click();
   await expect(page.locator('[data-t="3"] .ans')).toHaveText("poner la mesa");
-  await page.locator('.prep[data-c="1"] [data-p="in"]').click();
-  await expect(page.locator('.prep[data-c="1"]')).toHaveClass(/\bko\b/);
-  await page.locator('.prep[data-c="1"] [data-p="at"]').click();
-  await expect(page.locator('.prep[data-c="1"] .hueco')).toHaveText("at");
   // 5. Tabla de Sofia y Jayden
   await next();
   await page.locator('[data-f="2"][data-q="jayden"]').click();

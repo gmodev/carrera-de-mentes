@@ -192,12 +192,21 @@ describe("presentación de Inglés U2 (My week)", () => {
     expect(W.RUTINAS).toHaveLength(10);
     expect(W.TAREAS).toHaveLength(8);
     for (const c of W.CUANDO) expect(W.PREPOS).toContain(c.ok);
+    expect(W.DIAS.map((d) => d.en)).toEqual(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]);
+  });
+
+  it("no queda nada de comprensión de textos (Summer Camp, Reece, Sparkle…) en las preguntas", () => {
+    const u2 = loadContent({ quiet: true }).subjects.find((s) => s.id === "ingles")!.units[0];
+    const quitados = [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 36, 59, 66, 67, 71, 72].map((n) => `ing-u02-${String(n).padStart(3, "0")}`);
+    expect(u2.preguntas.filter((q) => quitados.includes(q.id))).toEqual([]);
+    expect(u2.preguntas.filter((q) => /Summer Camp|BYMT|Ed Sheeran|perfecto de Reece|Reading strategy/.test(q.pregunta.es))).toEqual([]);
+    expect(u2.preguntas).toHaveLength(72);
   });
 
   it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
     const ing = loadContent({ quiet: true }).subjects.find((s) => s.id === "ingles");
     expect(ing?.solo_castellano).toBe(true);
     const u2 = ing?.units.find((u) => u.id === "u02-my-week");
-    expect(u2?.temas.map((t) => t.id)).toEqual(["routines", "camp", "afirmativa", "chores", "preguntas", "arrangements"]);
+    expect(u2?.temas.map((t) => t.id)).toEqual(["routines", "time", "afirmativa", "chores", "preguntas", "arrangements"]);
   });
 });
