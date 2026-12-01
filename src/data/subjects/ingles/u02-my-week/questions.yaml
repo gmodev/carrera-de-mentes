@@ -1,0 +1,736 @@
+# Inglés · Unit 2 · My week (libro, págs. 20-31)
+# 12 preguntas por tema. Todo sale de las fotos del libro (págs. 21-31).
+# Solo en castellano (decisión del usuario): las frases en inglés son el contenido que se pregunta.
+# Se han dejado fuera los ejercicios de audio y vídeo: sus respuestas no están en el libro.
+# Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
+
+# ---------- 1. Daily routines (pág. 21; Review pág. 30) ----------
+- id: ing-u02-001
+  tema: routines
+  tipo: multiple
+  pregunta: "¿Cómo se dice «levantarse» en inglés?"
+  correcta: "get up"
+  incorrectas: ["go up", "have up", "do up"]
+  explicacion: "Levantarse = <b>get up</b>: I get up at 6.45 on Mondays."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-002
+  tema: routines
+  tipo: multiple
+  pregunta: "¿Qué significa «have a shower»?"
+  correcta: "Ducharse"
+  incorrectas: ["Desayunar", "Irse a dormir", "Volver a casa"]
+  explicacion: "<b>have a shower</b> = ducharse. Desayunar es have breakfast."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-003
+  tema: routines
+  tipo: multiple
+  pregunta: "Completa: «I ___ my homework.»"
+  correcta: "do"
+  incorrectas: ["make", "have", "go"]
+  explicacion: "Los deberes se <b>hacen</b> con do: <b>do</b> my homework."
+  fuente: "Libro, p. 21 y Review, p. 30"
+  verificada: true
+
+- id: ing-u02-004
+  tema: routines
+  tipo: multiple
+  pregunta: "Completa: «I ___ breakfast at 7.10.»"
+  correcta: "have"
+  incorrectas: ["do", "get", "make"]
+  explicacion: "Las comidas van con have: <b>have</b> breakfast, have lunch, have dinner."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-005
+  tema: routines
+  tipo: multiple
+  pregunta: "Completa: «I ___ to bed at 10.30.»"
+  correcta: "go"
+  incorrectas: ["get", "have", "do"]
+  explicacion: "Irse a dormir = <b>go</b> to bed. Con go también: go to school, go home."
+  fuente: "Libro, p. 21 y Review, p. 30"
+  verificada: true
+
+- id: ing-u02-006
+  tema: routines
+  tipo: multiple
+  pregunta: "¿Cuál está bien escrita? (volver a casa)"
+  correcta: "go home"
+  incorrectas: ["go to home", "go at home", "have home"]
+  explicacion: "Se dice <b>go home</b>, sin to. En cambio: go <b>to</b> school, go <b>to</b> bed."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-007
+  tema: routines
+  tipo: ordenar
+  pregunta: "Ordena la mañana del lunes de la tabla del libro (6.45, 6.50, 7.10 y 7.40)"
+  elementos:
+    - "get up"
+    - "have a shower"
+    - "have breakfast"
+    - "go to school"
+  explicacion: "6.45 get up · 6.50 have a shower · 7.10 have breakfast · 7.40 go to school."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-008
+  tema: routines
+  tipo: multiple
+  pregunta: "¿Qué significa «have lessons»?"
+  correcta: "Tener clase"
+  incorrectas: ["Hacer los deberes", "Ir al colegio", "Comer al mediodía"]
+  explicacion: "<b>have lessons</b> = tener clase. Hacer los deberes es do my homework."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-009
+  tema: routines
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "«have dinner» significa «comer al mediodía»."
+  explicacion: "Falso: <b>have dinner</b> = cenar. Comer al mediodía es <b>have lunch</b>."
+  fuente: "Libro, p. 21"
+  verificada: true
+
+- id: ing-u02-010
+  tema: routines
+  tipo: multiple
+  pregunta: "Completa: «I get up ___ 6.45 ___ Mondays.»"
+  correcta: "at / on"
+  incorrectas: ["on / at", "in / on", "at / in"]
+  explicacion: "<b>at</b> + hora y <b>on</b> + día: I get up at 6.45 on Mondays."
+  fuente: "Libro, p. 21 (STOP)"
+  verificada: true
+
+- id: ing-u02-011
+  tema: routines
+  tipo: multiple
+  pregunta: "Completa: «I have breakfast at 9.30 ___ the weekend.»"
+  correcta: "at"
+  incorrectas: ["on", "in", "every"]
+  explicacion: "Se dice <b>at the weekend</b>: I have breakfast at 9.30 at the weekend."
+  fuente: "Libro, p. 21 (STOP)"
+  verificada: true
+
+- id: ing-u02-012
+  tema: routines
+  tipo: multiple
+  pregunta: "¿Qué verbo va con todas estas palabras? breakfast · lunch · dinner · a shower · lessons"
+  correcta: "have"
+  incorrectas: ["do", "go", "get"]
+  explicacion: "<b>have</b> breakfast, have lunch, have dinner, have a shower, have lessons."
+  fuente: "Libro, p. 21 y Review, p. 30"
+  verificada: true
+
+# ---------- 2. Reading: BYMT Summer Camp (pág. 22) ----------
+- id: ing-u02-013
+  tema: camp
+  tipo: multiple
+  pregunta: "¿Para quién es el BYMT Summer Camp?"
+  correcta: "Para chicos y chicas de 11 a 17 años"
+  incorrectas: ["Para trabajadores de teatro", "Para profesores de música", "Para niños de 5 a 10 años"]
+  explicacion: "The Summer Camp is for students aged <b>11-17</b>: children and teenagers."
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-014
+  tema: camp
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "En el Summer Camp hay clases normales del colegio."
+  explicacion: "Falso: «It's in a school, but you <b>don't have normal lessons</b>. Instead, you create a musical!»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-015
+  tema: camp
+  tipo: multiple
+  pregunta: "¿Qué crean los alumnos en el Summer Camp?"
+  correcta: "A musical"
+  incorrectas: ["A film", "A video game", "A school magazine"]
+  explicacion: "You create <b>a musical</b>: you sing, act, dance, write lyrics and play music."
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-016
+  tema: camp
+  tipo: numerica
+  respuesta: 7
+  unidad: "días"
+  pregunta: "¿Cuántos días dura el Summer Camp?"
+  explicacion: "«The course is for <b>one week</b>»: siete días (seven days, no seven weeks)."
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-017
+  tema: camp
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "Los alumnos del Summer Camp vuelven a casa a dormir cada noche."
+  explicacion: "Falso: «students don't go home in the evening. <b>There are bedrooms at the school!</b>»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-018
+  tema: camp
+  tipo: multiple
+  pregunta: "¿Quién enseña en el Summer Camp?"
+  correcta: "Professional theatre workers"
+  incorrectas: ["School teachers", "The students' parents", "Music school students"]
+  explicacion: "«<b>Professional theatre workers</b> teach at the Summer Camp. They're friendly and super talented.»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-019
+  tema: camp
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Según el libro, Ed Sheeran fue alumno del British Youth Music Theatre."
+  explicacion: "Verdadero (Did you know?): «<b>Ed Sheeran is a past student</b>.»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-020
+  tema: camp
+  tipo: ordenar
+  pregunta: "Ordena un día en el Summer Camp"
+  elementos:
+    - "get up"
+    - "have breakfast"
+    - "learn how to create a musical"
+    - "have dinner"
+    - "have free time"
+    - "go to bed"
+  explicacion: "Morning: get up, have breakfast. All day: create a musical. Evening: dinner, free time and bed."
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-021
+  tema: camp
+  tipo: multiple
+  pregunta: "¿Qué hacen los alumnos del Summer Camp después de cenar?"
+  correcta: "They have some free time"
+  incorrectas: ["They have lessons", "They go home", "They do their homework"]
+  explicacion: "«After your lessons, you have dinner and then you have <b>some free time</b>. Then you go to bed.»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-022
+  tema: camp
+  tipo: multiple
+  pregunta: "¿Por qué el Summer Camp es un buen sitio para los jóvenes?"
+  correcta: "Practican lo que se les da bien y aprenden cosas nuevas"
+  incorrectas: ["Solo hacen lo que ya saben hacer", "No tienen que levantarse temprano", "Estudian las asignaturas del colegio"]
+  explicacion: "«You practise skills that you're good at, and you <b>learn new ones</b>, too.» Es otro tipo de educación, ¡y divertida!"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-023
+  tema: camp
+  tipo: multiple
+  pregunta: "Reading strategy «Identify the main ideas»: ¿qué hay que hacer?"
+  correcta: "Leer rápido para sacar las ideas principales, sin los detalles"
+  incorrectas: ["Traducir el texto palabra por palabra", "Leer solo el título", "Buscar todas las palabras en el diccionario"]
+  explicacion: "«Read the text quickly to identify the main ideas. You can understand the main ideas <b>without the small details</b>.»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+- id: ing-u02-024
+  tema: camp
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "En el Summer Camp los alumnos cantan, actúan, bailan, escriben letras y tocan música."
+  explicacion: "Verdadero: «You sing, act, dance, write <b>lyrics</b> and play music!»"
+  fuente: "Libro, p. 22"
+  verificada: true
+
+# ---------- 3. Present simple: affirmative and negative (pág. 23; Review pág. 31) ----------
+- id: ing-u02-025
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «Amy ___ a dance lesson every Monday.»"
+  correcta: "has"
+  incorrectas: ["have", "haves", "having"]
+  explicacion: "Con he/she/it, have se convierte en <b>has</b>: Amy has a dance lesson."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-026
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «I ___ at a theatre at the weekend.»"
+  correcta: "work"
+  incorrectas: ["works", "working", "to work"]
+  explicacion: "Con I/you/we/they el verbo va sin -s: I <b>work</b>."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-027
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «Edu ___ at 7 a.m.»"
+  correcta: "doesn't get up"
+  incorrectas: ["don't get up", "doesn't gets up", "not get up"]
+  explicacion: "Edu = he → <b>doesn't</b> + verbo sin -s: Edu doesn't get up."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-028
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «My sister ___ like me.»"
+  correcta: "doesn't sing"
+  incorrectas: ["don't sing", "doesn't sings", "not sings"]
+  explicacion: "My sister = she → <b>doesn't sing</b> (la -s ya va en doesn't)."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-029
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «You ___ to bed at 10 p.m. every night.»"
+  correcta: "go"
+  incorrectas: ["goes", "going", "gos"]
+  explicacion: "Con you el verbo va sin -s: You <b>go</b> to bed."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-030
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Elige: «We ___ musicals.»"
+  correcta: "don't like"
+  incorrectas: ["doesn't like", "don't likes", "not like"]
+  explicacion: "Con we la negativa es <b>don't</b> + verbo: We don't like musicals."
+  fuente: "Libro, p. 23 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-031
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Completa con have: «My dad ___ a shower at 7 a.m.»"
+  correcta: "has"
+  incorrectas: ["have", "haves", "is have"]
+  explicacion: "My dad = he → <b>has</b>."
+  fuente: "Review, p. 31 (ej. 9)"
+  verificada: true
+
+- id: ing-u02-032
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Completa con tidy: «My sister ___ her room every weekend.»"
+  correcta: "tidies"
+  incorrectas: ["tidys", "tidy", "tidyes"]
+  explicacion: "My sister = she → tidy + -s. Como acaba en consonante + y, se escribe <b>tidies</b>."
+  fuente: "Review, p. 31 (ej. 9)"
+  verificada: true
+
+- id: ing-u02-033
+  tema: afirmativa
+  tipo: multiple
+  pregunta: "Completa con not dry: «They ___ the dishes every day.»"
+  correcta: "don't dry"
+  incorrectas: ["doesn't dry", "don't dries", "not dry"]
+  explicacion: "They → <b>don't</b> + verbo: They don't dry the dishes."
+  fuente: "Review, p. 31 (ej. 9)"
+  verificada: true
+
+- id: ing-u02-034
+  tema: afirmativa
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "La frase «He doesn't stops all day» está bien escrita."
+  explicacion: "Falso: después de doesn't el verbo va sin -s: He <b>doesn't stop</b> all day."
+  fuente: "Libro, p. 23"
+  verificada: true
+
+- id: ing-u02-035
+  tema: afirmativa
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Con he, she e it, el verbo en afirmativa lleva -s: «It starts in the summer»."
+  explicacion: "Verdadero: He / She / It <b>starts</b>. Con I / you / we / they, sin -s."
+  fuente: "Libro, p. 23"
+  verificada: true
+
+- id: ing-u02-036
+  tema: afirmativa
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "Grammar in context: los alumnos del Summer Camp vienen de escuelas de música."
+  explicacion: "Falso: «The students <b>don't come</b> from music schools, but they all love musical theatre.»"
+  fuente: "Libro, p. 23"
+  verificada: true
+
+# ---------- 4. Chores (pág. 24) ----------
+- id: ing-u02-037
+  tema: chores
+  tipo: multiple
+  pregunta: "¿Cómo se dice «poner la mesa»?"
+  correcta: "set the table"
+  incorrectas: ["put the table", "make the table", "do the table"]
+  explicacion: "Poner la mesa = <b>set the table</b>."
+  fuente: "Libro, p. 24"
+  verificada: true
+
+- id: ing-u02-038
+  tema: chores
+  tipo: multiple
+  pregunta: "¿Cómo se dice «sacar la basura»?"
+  correcta: "take out the rubbish"
+  incorrectas: ["take in the rubbish", "make the rubbish", "do the rubbish"]
+  explicacion: "Sacar la basura = <b>take out the rubbish</b>."
+  fuente: "Libro, p. 24"
+  verificada: true
+
+- id: ing-u02-039
+  tema: chores
+  tipo: multiple
+  pregunta: "¿Qué significa «hang out the clothes»?"
+  correcta: "Tender la ropa"
+  incorrectas: ["Doblar la ropa", "Comprar ropa", "Ordenar el armario"]
+  explicacion: "<b>hang out the clothes</b> = tender la ropa."
+  fuente: "Libro, p. 24"
+  verificada: true
+
+- id: ing-u02-040
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «We ___ our beds every morning.»"
+  correcta: "make"
+  incorrectas: ["do", "have", "go"]
+  explicacion: "Hacer la cama = <b>make</b> my bed (¡no do!)."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-041
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «My parents cook every day, but I don't ___ with cooking.»"
+  correcta: "help"
+  incorrectas: ["make", "do", "set"]
+  explicacion: "Ayudar a cocinar = <b>help with cooking</b>."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-042
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «Every evening, I ___ the dishes after dinner.»"
+  correcta: "dry"
+  incorrectas: ["set", "take out", "hang out"]
+  explicacion: "Secar los platos = <b>dry the dishes</b>."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-043
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «You don't ___ the table.»"
+  correcta: "set"
+  incorrectas: ["do", "take out", "hang out"]
+  explicacion: "Poner la mesa = <b>set</b> the table."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-044
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «My dad ___ the clothes in the morning.»"
+  correcta: "hangs out"
+  incorrectas: ["hang out", "takes out", "makes"]
+  explicacion: "My dad = he → hang + -s: <b>hangs out</b> the clothes."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-045
+  tema: chores
+  tipo: multiple
+  pregunta: "¿Qué significa «wash up»?"
+  correcta: "Fregar los platos"
+  incorrectas: ["Secar los platos", "Poner la lavadora", "Ducharse"]
+  explicacion: "<b>wash up</b> = fregar los platos. Secarlos es dry the dishes."
+  fuente: "Libro, p. 24"
+  verificada: true
+
+- id: ing-u02-046
+  tema: chores
+  tipo: multiple
+  pregunta: "Completa: «We tidy our room ___ the weekend.»"
+  correcta: "at"
+  incorrectas: ["on", "in", "every"]
+  explicacion: "Se dice <b>at the weekend</b>."
+  fuente: "Libro, p. 24 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-047
+  tema: chores
+  tipo: multiple
+  pregunta: "¿Cuál es correcta?"
+  correcta: "at lunchtime"
+  incorrectas: ["in lunchtime", "on lunchtime", "at the lunchtime"]
+  explicacion: "STOP: <b>at</b> lunchtime / dinnertime; <b>in</b> the morning / afternoon / evening."
+  fuente: "Libro, p. 24 (STOP)"
+  verificada: true
+
+- id: ing-u02-048
+  tema: chores
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Se dice «every evening», sin preposición delante (no «in every evening»)."
+  explicacion: "Verdadero: <b>every</b> morning / afternoon / evening / lunchtime / dinnertime."
+  fuente: "Libro, p. 24 (STOP)"
+  verificada: true
+
+# ---------- 5. Present simple: questions and short answers (pág. 25; Review pág. 31) ----------
+- id: ing-u02-049
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Elige: «___ you get up at 5 a.m.?»"
+  correcta: "Do"
+  incorrectas: ["Does", "Are", "Is"]
+  explicacion: "Con I / you / we / they la pregunta empieza por <b>Do</b>."
+  fuente: "Libro, p. 25 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-050
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Elige: «___ your friend like chores?»"
+  correcta: "Does"
+  incorrectas: ["Do", "Is", "Are"]
+  explicacion: "your friend = he/she → <b>Does</b>."
+  fuente: "Libro, p. 25 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-051
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Elige: «___ your classmates do homework every day?»"
+  correcta: "Do"
+  incorrectas: ["Does", "Are", "Is"]
+  explicacion: "your classmates = they → <b>Do</b>."
+  fuente: "Libro, p. 25 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-052
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Elige: «___ your house need a robot?»"
+  correcta: "Does"
+  incorrectas: ["Do", "Is", "Has"]
+  explicacion: "your house = it → <b>Does</b>."
+  fuente: "Libro, p. 25 (ej. 2)"
+  verificada: true
+
+- id: ing-u02-053
+  tema: preguntas
+  tipo: multiple
+  pregunta: "«Do you make your bed?» Sofia dice que sí. ¿Qué contesta?"
+  correcta: "Yes, I do."
+  incorrectas: ["Yes, I does.", "Yes, I make.", "Yes, you do."]
+  explicacion: "Si te preguntan con you, contestas con I: <b>Yes, I do.</b>"
+  fuente: "Libro, p. 25 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-054
+  tema: preguntas
+  tipo: multiple
+  pregunta: "«Does Jayden hang out the washing?» (✗) ¿Cuál es la respuesta corta?"
+  correcta: "No, he doesn't."
+  incorrectas: ["No, he don't.", "No, he isn't.", "No, he doesn't hang."]
+  explicacion: "Jayden = he → <b>No, he doesn't.</b>"
+  fuente: "Libro, p. 25 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-055
+  tema: preguntas
+  tipo: multiple
+  pregunta: "«Sofia and Jayden, do you take out the rubbish?» Los dos dicen que sí. ¿Qué contestan?"
+  correcta: "Yes, we do."
+  incorrectas: ["Yes, they do.", "Yes, we does.", "Yes, you do."]
+  explicacion: "Les preguntan a ellos (you) y contestan los dos: <b>Yes, we do.</b>"
+  fuente: "Libro, p. 25 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-056
+  tema: preguntas
+  tipo: multiple
+  pregunta: "«Do Sofia and Jayden help with cooking?» (✗ ✗) ¿Cuál es la respuesta corta?"
+  correcta: "No, they don't."
+  incorrectas: ["No, they doesn't.", "No, we don't.", "No, they aren't."]
+  explicacion: "Sofia and Jayden = they → <b>No, they don't.</b>"
+  fuente: "Libro, p. 25 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-057
+  tema: preguntas
+  tipo: multiple
+  pregunta: "¿Qué pregunta está bien escrita?"
+  correcta: "Does Sofia get up at 7 a.m.?"
+  incorrectas: ["Does Sofia gets up at 7 a.m.?", "Do Sofia get up at 7 a.m.?", "Sofia does gets up at 7 a.m.?"]
+  explicacion: "<b>Does</b> + he/she/it + verbo <b>sin -s</b>: Does Sofia get up…?"
+  fuente: "Libro, p. 25 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-058
+  tema: preguntas
+  tipo: ordenar
+  pregunta: "Ordena las palabras para hacer la pregunta"
+  elementos:
+    - "Does"
+    - "Jacob"
+    - "do"
+    - "his homework?"
+  explicacion: "<b>Does Jacob do his homework?</b> — Yes, he does."
+  fuente: "Review, p. 31 (ej. 10)"
+  verificada: true
+
+- id: ing-u02-059
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Sparkle, el robot de limpieza: ¿por qué no tiene tiempo libre?"
+  correcta: "Porque sus humanos lo usan mucho"
+  incorrectas: ["Porque va al colegio", "Porque está estropeado", "Porque hace deporte todos los días"]
+  explicacion: "«Do they use you a lot?» «Yes, they do. <b>I don't have any free time.</b>» Además, a los padres no les gustan las tareas."
+  fuente: "Libro, p. 25"
+  verificada: true
+
+- id: ing-u02-060
+  tema: preguntas
+  tipo: multiple
+  pregunta: "Completa: «___ she go to your school?» «No, she doesn't.»"
+  correcta: "Does"
+  incorrectas: ["Is", "Do", "Are"]
+  explicacion: "La pregunta con un verbo normal (go) y she lleva <b>Does</b>: Does she go…? — No, she doesn't."
+  fuente: "Review, p. 31 (ej. 11)"
+  verificada: true
+
+# ---------- 6. Make arrangements + and / but (págs. 26-28) ----------
+- id: ing-u02-061
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «___ on Wednesday?» «No, I'm not. I do karate on Wednesdays.»"
+  correcta: "Are you free"
+  incorrectas: ["Do you free", "Is you free", "Does you free"]
+  explicacion: "Para preguntar si alguien puede quedar: <b>Are you free</b> on…? — Yes, I'm free / No, I'm not."
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-062
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «___ Monday evening?» «Sorry, I'm busy. I play football on Mondays.»"
+  correcta: "How about"
+  incorrectas: ["How are", "What is", "Do you"]
+  explicacion: "Para proponer un día: <b>How about</b> Monday evening? (o What about…?)"
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-063
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «Great. ___ at 10 o'clock.»"
+  correcta: "Let's meet"
+  incorrectas: ["Let's meeting", "Let meet", "We meeting"]
+  explicacion: "Para fijar la cita: <b>Let's meet</b> at 10 o'clock / outside the cinema."
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-064
+  tema: arrangements
+  tipo: multiple
+  pregunta: "«Do you want to go shopping next week?» ¿Qué contestas para aceptar?"
+  correcta: "That sounds good."
+  incorrectas: ["I'm sorry. I'm busy.", "No, I'm not.", "What do you do on Fridays?"]
+  explicacion: "Para aceptar: <b>That sounds good.</b> / <b>That's a great idea.</b>"
+  fuente: "Libro, p. 27"
+  verificada: true
+
+- id: ing-u02-065
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Global skills (Being kind): ¿cuál es la forma más amable de decir que no?"
+  correcta: "I would love to. But I can't today. I'm really sorry."
+  incorrectas: ["No. I'm busy.", "No.", "OK."]
+  explicacion: "Ser amable es pensar en los sentimientos de los demás: la conversación 2 es la más amable."
+  fuente: "Libro, p. 26 (Global skills)"
+  verificada: true
+
+- id: ing-u02-066
+  tema: arrangements
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "En el diálogo de Farah y Alesha, Alesha juega al fútbol los lunes."
+  explicacion: "Verdadero: «Sorry, I'm busy. <b>I play football on Mondays.</b>» Los miércoles hace karate y los viernes, gimnasia."
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-067
+  tema: arrangements
+  tipo: multiple
+  pregunta: "¿Qué día quedan Farah y Alesha para ir de compras?"
+  correcta: "Saturday morning"
+  incorrectas: ["Monday evening", "Wednesday", "Friday after school"]
+  explicacion: "«Yes, I'm free on <b>Saturday morning</b>.» «Great. Let's meet at 10 o'clock.»"
+  fuente: "Libro, p. 27 (ej. 7)"
+  verificada: true
+
+- id: ing-u02-068
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «I make my bed, ___ I don't tidy my room.»"
+  correcta: "but"
+  incorrectas: ["and", "at", "on"]
+  explicacion: "<b>but</b> sirve para contrastar: hago la cama, pero no ordeno la habitación."
+  fuente: "Libro, p. 28 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-069
+  tema: arrangements
+  tipo: multiple
+  pregunta: "Completa: «We buy food ___ we eat it in the park.»"
+  correcta: "and"
+  incorrectas: ["but", "at", "on"]
+  explicacion: "<b>and</b> sirve para dar más información."
+  fuente: "Libro, p. 28 (ej. 4)"
+  verificada: true
+
+- id: ing-u02-070
+  tema: arrangements
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "«but» se usa para dar más información y «and» para contrastar."
+  explicacion: "Falso, es al revés: <b>and</b> da más información y <b>but</b> contrasta: Dad makes breakfast, but I don't eat a lot."
+  fuente: "Libro, p. 28 (Writing strategy)"
+  verificada: true
+
+- id: ing-u02-071
+  tema: arrangements
+  tipo: multiple
+  pregunta: "¿Qué día es el día perfecto de Reece?"
+  correcta: "Sunday"
+  incorrectas: ["Saturday", "Monday", "Friday"]
+  explicacion: "«What's your perfect day?» «It's a <b>Sunday</b>.»"
+  fuente: "Libro, p. 28 (ej. 1)"
+  verificada: true
+
+- id: ing-u02-072
+  tema: arrangements
+  tipo: ordenar
+  pregunta: "Ordena el día perfecto de Reece"
+  elementos:
+    - "have breakfast"
+    - "play computer games"
+    - "have a shower"
+    - "have lunch with friends"
+    - "go to the skatepark"
+    - "watch a film"
+  explicacion: "Desayuna, juega a videojuegos y se ducha; come con amigos y va al skatepark; ayuda a cocinar y después de cenar ve una peli."
+  fuente: "Libro, p. 28 (ej. 2)"
+  verificada: true

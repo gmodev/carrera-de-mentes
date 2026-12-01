@@ -51,6 +51,8 @@ export const SubjectFile = z
     emoji: z.string().min(1),
     /** Orden en el menú (menor primero). */
     orden: z.number().int().default(100),
+    /** true = la materia va solo en castellano (p. ej. Inglés): no avisa de que falta el valenciano. */
+    solo_castellano: z.boolean().default(false),
     /** Personajes para elegir en esta materia (mínimo 4, uno por jugador). */
     personajes: z.array(Personaje).min(4),
   })

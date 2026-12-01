@@ -8,11 +8,13 @@ import type { Unit } from "../../data/schema";
 import { unitKey } from "../../data/keys";
 import { divisibilidad } from "./divisibilidad";
 import { geosfera } from "./geosfera";
+import { myweek } from "./myweek";
 import type { Presentacion } from "./types";
 
 const PRESENTACIONES: Record<string, Presentacion> = {
   "matematicas/u03-divisibilidad": divisibilidad,
   "biologia/u02-geosfera": geosfera,
+  "ingles/u02-my-week": myweek,
 };
 
 export const presentacionDe = (u: Unit): Presentacion | undefined => PRESENTACIONES[unitKey(u)];

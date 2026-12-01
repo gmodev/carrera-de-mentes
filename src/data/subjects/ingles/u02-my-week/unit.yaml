@@ -1,0 +1,38 @@
+# Unit 2: My week (libro de inglés, págs. 20-31). Los 6 temas son los 6 colores de la ruleta (en este orden).
+# Mismos colores que el resumen impreso.
+id: u02-my-week
+orden: 2
+nombre: "Unit 2: My week"
+titulo: "Carrera de inglés: My week"
+descripcion: Juego de preguntas de Inglés, unidad 2. Gira la ruleta, practica las rutinas, las tareas de casa y el present simple, y reúne los 6 colores.
+temas:
+  - id: routines
+    nombre: Daily routines (rutinas diarias)
+    corto: Routines
+    emoji: "🕖"
+    color: "#FF9F43"
+  - id: camp
+    nombre: "Reading: Summer Camp"
+    corto: Summer Camp
+    emoji: "🎭"
+    color: "#5BA4FF"
+  - id: afirmativa
+    nombre: "Present simple: affirmative and negative"
+    corto: Present +/–
+    emoji: "➕"
+    color: "#B79CFF"
+  - id: chores
+    nombre: Chores (tareas de casa)
+    corto: Chores
+    emoji: "🧹"
+    color: "#FFD23F"
+  - id: preguntas
+    nombre: "Present simple: questions and short answers"
+    corto: Questions
+    emoji: "❓"
+    color: "#4ADE80"
+  - id: arrangements
+    nombre: Make arrangements + and / but
+    corto: Arrangements
+    emoji: "💬"
+    color: "#FF7AB6"

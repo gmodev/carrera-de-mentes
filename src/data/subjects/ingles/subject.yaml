@@ -1,0 +1,15 @@
+# Materia: Inglés (English). Solo en castellano: el valenciano no hace falta en esta materia.
+id: ingles
+nombre: Inglés
+emoji: "🔤"
+orden: 40
+solo_castellano: true
+personajes:
+  - { emoji: "🦊", nombre: "Zorro · Fox" }
+  - { emoji: "🐻", nombre: "Oso · Bear" }
+  - { emoji: "🐱", nombre: "Gato · Cat" }
+  - { emoji: "🐶", nombre: "Perro · Dog" }
+  - { emoji: "🐰", nombre: "Conejo · Rabbit" }
+  - { emoji: "🦁", nombre: "León · Lion" }
+  - { emoji: "🐼", nombre: "Panda · Panda" }
+  - { emoji: "🐵", nombre: "Mono · Monkey" }

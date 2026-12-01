@@ -272,8 +272,8 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
-  // Tienen resumen Matemáticas y Biología (no Historia)
-  await expect(page.locator(".rescard")).toHaveCount(2);
+  // Tienen resumen Matemáticas, Biología e Inglés (no Historia)
+  await expect(page.locator(".rescard")).toHaveCount(3);
   await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(0);
   await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
 
@@ -356,7 +356,7 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   expect(errors).toEqual([]);
 });
 
-for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9]] as const) {
+for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9], ["Unit 2: My week", 9]] as const) {
   test(`el resumen de ${unidad} se ve bien a 400 px, sin scroll horizontal`, async ({ page }) => {
     await page.setViewportSize({ width: 400, height: 800 });
     await page.goto("/");
@@ -439,5 +439,79 @@ test("resumen de Biología: capas, Mohs, densidad, fábrica de rocas, reto y val
   await expect(page.getByRole("button", { name: "Nucli extern" })).toBeVisible();
   await page.getByRole("button", { name: "Nucli extern" }).click();
   await expect(page.locator("#ficha")).toContainText("l'única capa líquida");
+  expect(errors).toEqual([]);
+});
+
+test("resumen de Inglés: rutinas, Summer Camp, máquina de frases, tabla, diálogo y reto", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Ver el resumen de Unit 2: My week" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unit 2: My week");
+  const count = page.locator(".pres-count");
+  const next = () => page.locator("#next").click();
+  await expect(count).toHaveText("1 / 9");
+
+  // 1. Rutinas: «have» descubre sus 5 tarjetas
+  await next();
+  await page.getByRole("button", { name: "have", exact: true }).click();
+  await expect(page.locator(".uso.hl")).toHaveCount(5);
+  await expect(page.locator('[data-r="2"] .ans')).toHaveText("have breakfast");
+  // 2. Summer Camp: duermen en el colegio
+  await next();
+  await page.locator('.cand[data-k="2"] [data-o="a"]').click();
+  await expect(page.locator('.cand[data-k="2"]')).toHaveClass(/\bko\b/);
+  await page.locator('.cand[data-k="2"] [data-o="b"]').click();
+  await expect(page.locator('.cand[data-k="2"] .why')).toContainText("bedrooms at the school");
+  // 3. Máquina de frases
+  await next();
+  await expect(page.locator("#frase")).toHaveText("She gets up at 7 a.m.");
+  await page.getByRole("button", { name: "➖ negativa" }).click();
+  await expect(page.locator("#frase")).toHaveText("She doesn't get up at 7 a.m.");
+  await page.locator('#suj [data-s="6"]').click();
+  await page.locator('#acc [data-a="3"]').click();
+  await expect(page.locator("#frase")).toHaveText("They don't tidy the room.");
+  await page.getByRole("button", { name: "➕ afirmativa" }).click();
+  await page.locator('#suj [data-s="4"]').click();
+  await expect(page.locator("#frase")).toHaveText("My sister tidies the room.");
+  // 4. Tareas y preposiciones
+  await next();
+  await page.locator('[data-t="3"]').click();
+  await expect(page.locator('[data-t="3"] .ans')).toHaveText("poner la mesa");
+  await page.locator('.prep[data-c="1"] [data-p="in"]').click();
+  await expect(page.locator('.prep[data-c="1"]')).toHaveClass(/\bko\b/);
+  await page.locator('.prep[data-c="1"] [data-p="at"]').click();
+  await expect(page.locator('.prep[data-c="1"] .hueco')).toHaveText("at");
+  // 5. Tabla de Sofia y Jayden
+  await next();
+  await page.locator('[data-f="2"][data-q="jayden"]').click();
+  await expect(page.locator("#qout")).toContainText("Does Jayden hang out the washing?");
+  await expect(page.locator("#qout")).toContainText("No, he doesn't.");
+  // 6. Diálogo completo y and/but
+  await next();
+  for (const h of ["How about Monday", "Are you free", "What do you", "What about Saturday", "Let's meet"]) {
+    await page.locator(`#dopts [data-d="${h}"]`).click();
+  }
+  await expect(page.locator("#dopts")).toContainText("¡Quedan el sábado a las 10!");
+  await expect(page.locator("#dlg")).toContainText("Great. Let's meet at 10 o'clock.");
+  await page.locator('.ab[data-k="2"] [data-w="and"]').click();
+  await expect(page.locator('.ab[data-k="2"]')).toHaveClass(/\bok\b/);
+  // Mini-reto: falla la primera y acierta todas
+  await next();
+  const ok = ["a", "b", "b", "a", "a", "b", "b", "a"];
+  for (const [k, a] of ok.entries()) {
+    if (k === 0) {
+      await page.locator('#reto [data-a="b"]').click();
+      await expect(page.locator("#rout")).toContainText("Casi");
+    }
+    await page.locator(`#reto [data-a="${a}"]`).click();
+    await expect(page.locator("#rout")).toContainText("¡Eso es!");
+    await page.getByRole("button", { name: "Siguiente →" }).first().click();
+  }
+  await expect(page.locator(".reto-q")).toContainText("7 de 8 a la primera");
+  await next();
+  await expect(count).toHaveText("9 / 9");
+  await page.getByRole("button", { name: "¡A jugar!" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Carrera de inglés: My week");
   expect(errors).toEqual([]);
 });

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadContent } from "../../src/data/load";
 import { EJEMPLOS_MCD, EJEMPLOS_MCM, PAREJAS_DUELO, RETO, resultado } from "../../src/ui/resumen/datos-divisibilidad";
 import * as G from "../../src/ui/resumen/datos-geosfera";
+import * as W from "../../src/ui/resumen/datos-myweek";
 import { digitChain, factorize, fmtFactors, gcd, gcdFactors, lcm, lcmFactors, TRUCOS } from "../../src/ui/resumen/mates";
 
 const prod = (ps: number[]) => ps.reduce((a, b) => a * b, 1);
@@ -146,5 +147,57 @@ describe("presentación de Biología U2 (La geosfera)", () => {
   it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
     const u2 = loadContent({ quiet: true }).subjects.find((s) => s.id === "biologia")?.units.find((u) => u.id === "u02-geosfera");
     expect(u2?.temas.map((t) => t.id)).toEqual(["capas", "minerales", "propiedades", "tipos", "utiles", "mineria"]);
+  });
+});
+
+describe("presentación de Inglés U2 (My week)", () => {
+  it("la -s de he/she/it con los verbos del libro", () => {
+    const casos: Record<string, string> = {
+      "get up": "gets up", have: "has", go: "goes", do: "does", watch: "watches",
+      "wash up": "washes up", tidy: "tidies", play: "plays", work: "works", "hang out": "hangs out",
+    };
+    for (const [v, f] of Object.entries(casos)) expect(W.terceraPersona(v), v).toBe(f);
+  });
+
+  it("la máquina de frases: afirmativa y negativa", () => {
+    const S = (en: string) => W.SUJETOS.find((s) => s.en === en)!;
+    const A = (v: string) => W.ACCIONES.find((a) => a.verbo === v)!;
+    expect(W.fraseTexto(W.frase(S("She"), A("get up"), false))).toBe("She gets up at 7 a.m.");
+    expect(W.fraseTexto(W.frase(S("She"), A("get up"), true))).toBe("She doesn't get up at 7 a.m.");
+    expect(W.fraseTexto(W.frase(S("My sister"), A("tidy"), false))).toBe("My sister tidies the room.");
+    expect(W.fraseTexto(W.frase(S("They"), A("have"), true))).toBe("They don't have a shower.");
+    expect(W.fraseTexto(W.frase(S("I"), A("watch"), false))).toBe("I watch a film.");
+  });
+
+  it("preguntas y respuestas cortas de la tabla de Sofia y Jayden (ej. 4)", () => {
+    const fila = (txt: string) => W.TABLA.find((f) => f.he.startsWith(txt))!;
+    expect(W.preguntaCorta(fila("get up"), "sofia")).toEqual({ pregunta: "Does Sofia get up at 7 a.m.?", respuesta: "No, she doesn't." });
+    expect(W.preguntaCorta(fila("hang out"), "jayden")).toEqual({ pregunta: "Does Jayden hang out the washing?", respuesta: "No, he doesn't." });
+    expect(W.preguntaCorta(fila("do his"), "sofia")).toEqual({ pregunta: "Does Sofia do her homework in the kitchen?", respuesta: "Yes, she does." });
+    expect(W.preguntaCorta(fila("help"), "ambos")).toEqual({ pregunta: "Do Sofia and Jayden help with cooking?", respuesta: "No, they don't." });
+    expect(W.preguntaCorta(fila("make"), "ambos")?.respuesta).toBe("Yes, they do.");
+    // Si no coinciden, no hay respuesta corta para los dos
+    expect(W.preguntaCorta(fila("hang out"), "ambos")).toBeNull();
+  });
+
+  it("el diálogo tiene los 5 huecos del ejercicio 7 y cada hueco está entre sus opciones una sola vez", () => {
+    const huecos = W.DIALOGO.filter((l) => l.hueco);
+    expect(huecos.map((l) => l.hueco)).toEqual(["How about Monday", "Are you free", "What do you", "What about Saturday", "Let's meet"]);
+    for (const l of huecos) expect(l.otras, l.hueco).not.toContain(l.hueco);
+  });
+
+  it("and/but, el reto y las tarjetas", () => {
+    expect(W.ANDBUT.map((x) => x.ok)).toEqual(["but", "but", "and", "but", "and"]);
+    expect(W.RETO).toHaveLength(8);
+    expect(W.RUTINAS).toHaveLength(10);
+    expect(W.TAREAS).toHaveLength(8);
+    for (const c of W.CUANDO) expect(W.PREPOS).toContain(c.ok);
+  });
+
+  it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
+    const ing = loadContent({ quiet: true }).subjects.find((s) => s.id === "ingles");
+    expect(ing?.solo_castellano).toBe(true);
+    const u2 = ing?.units.find((u) => u.id === "u02-my-week");
+    expect(u2?.temas.map((t) => t.id)).toEqual(["routines", "camp", "afirmativa", "chores", "preguntas", "arrangements"]);
   });
 });

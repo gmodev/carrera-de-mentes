@@ -116,7 +116,11 @@ export function parseContent(files: Record<string, string>): ParseResult {
     const s = check(SubjectFile, raw, file, errors);
     if (!s) continue;
     if (s.id !== folder) errors.push(`${file}: el id «${s.id}» debe coincidir con la carpeta «${folder}»`);
-    warnMissingVa(s, `${file}`, warnings);
+    // Las materias marcadas «solo_castellano» (p. ej. Inglés) no necesitan valenciano.
+    const checkVa = (value: unknown, where: string) => {
+      if (!s.solo_castellano) warnMissingVa(value, where, warnings);
+    };
+    checkVa(s, file);
 
     const units: Unit[] = [];
     for (const [urel, uf] of byRel) {
@@ -126,7 +130,7 @@ export function parseContent(files: Record<string, string>): ParseResult {
       const u = check(UnitFile, uf.raw, uf.file, errors);
       if (!u) continue;
       if (u.id !== ufolder) errors.push(`${uf.file}: el id «${u.id}» debe coincidir con la carpeta «${ufolder}»`);
-      warnMissingVa(u, uf.file, warnings);
+      checkVa(u, uf.file);
 
       const temaIds = u.temas.map((t) => t.id);
       if (new Set(temaIds).size !== temaIds.length) errors.push(`${uf.file}: hay ids de tema repetidos`);
@@ -147,7 +151,7 @@ export function parseContent(files: Record<string, string>): ParseResult {
             const all = [q.correcta, ...q.incorrectas].map((t) => t.es.toLowerCase());
             if (new Set(all).size !== all.length) errors.push(`${where}: hay respuestas repetidas`);
           }
-          warnMissingVa(q, where, warnings);
+          checkVa(q, where);
         }
         for (const t of temaIds) {
           if (preguntas.length && !preguntas.some((q) => q.tema === t)) {
