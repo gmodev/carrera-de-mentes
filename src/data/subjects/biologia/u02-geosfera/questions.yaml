@@ -859,3 +859,209 @@
   explicacion: { es: "Era una mina de lignito. El paisaje quedó destruido y, al cerrar, se recuperó con praderas, bosques y charcas.", va: "Era una mina de lignit. El paisatge va quedar destruït i, en tancar, es va recuperar amb praderies, boscos i tolls." }
   fuente: "Libro, p. 49"
   verificada: true
+
+# ---------- Ficha de repaso del cole «Activitats Tema 2. La geosfera» ----------
+# verificada: false = la ficha usa un término que NO sale en el libro (fragilidad, tenacidad,
+# inorgánico, estructura cristalina, composición definida, homogénea/heterogénea, diagénesis,
+# meteorización, gabro, sienita). Las demás se comprueban con el libro.
+
+- id: bio-u02-073
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "El vidrio de una ventana es un mineral.", va: "El vidre d'una finestra és un mineral." }
+  explicacion: { es: "No: el vidrio lo fabrica el ser humano. Los minerales son cuerpos sólidos, puros y de origen natural.", va: "No: el vidre el fabrica l'ésser humà. Els minerals són cossos sòlids, purs i d'origen natural." }
+  fuente: "Ficha de repaso del cole, ej. 2.3 (libro, p. 38)"
+  verificada: true
+
+- id: bio-u02-074
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Un diamante artificial fabricado por el ser humano no es un mineral.", va: "Un diamant artificial fabricat per l'ésser humà no és un mineral." }
+  explicacion: { es: "Verdadero: para ser un mineral tiene que tener origen natural, y este lo ha fabricado el ser humano.", va: "Vertader: per a ser un mineral ha de tindre origen natural, i aquest l'ha fabricat l'ésser humà." }
+  fuente: "Ficha de repaso del cole, ej. 2.3 (libro, p. 38)"
+  verificada: true
+
+- id: bio-u02-075
+  tema: minerales
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "Un mismo mineral puede estar formado por sustancias diferentes.", va: "Un mateix mineral pot estar format per substàncies diferents." }
+  explicacion: { es: "No: cada mineral tiene una composición química definida, siempre las mismas sustancias y en la misma proporción.", va: "No: cada mineral té una composició química definida, sempre les mateixes substàncies i en la mateixa proporció." }
+  fuente: "Ficha de repaso del cole, ej. 2.1 y 2.3"
+  verificada: false
+
+- id: bio-u02-076
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "Que un mineral sea «inorgánico» quiere decir que…", va: "Que un mineral siga «inorgànic» vol dir que…" }
+  correcta: { es: "No lo producen los seres vivos", va: "No el produeixen els éssers vius" }
+  incorrectas:
+    - { es: "No lo fabrica el ser humano", va: "No el fabrica l'ésser humà" }
+    - { es: "No puede ser líquido ni gas", va: "No pot ser líquid ni gas" }
+    - { es: "Sus partículas forman figuras", va: "Les seues partícules formen figures" }
+  explicacion: { es: "Inorgánico: no lo producen los seres vivos. «No lo fabrica el ser humano» es tener origen natural.", va: "Inorgànic: no el produeixen els éssers vius. «No el fabrica l'ésser humà» és tindre origen natural." }
+  fuente: "Ficha de repaso del cole, ej. 2.1"
+  verificada: false
+
+- id: bio-u02-077
+  tema: minerales
+  tipo: multiple
+  pregunta: { es: "Que un mineral tenga «estructura cristalina» quiere decir que…", va: "Que un mineral tinga «estructura cristal·lina» vol dir que…" }
+  correcta: { es: "Sus partículas se ordenan formando figuras", va: "Les seues partícules s'ordenen formant figures" }
+  incorrectas:
+    - { es: "No lo producen los seres vivos", va: "No el produeixen els éssers vius" }
+    - { es: "Es transparente como el vidrio", va: "És transparent com el vidre" }
+    - { es: "Está formado por sustancias diferentes", va: "Està format per substàncies diferents" }
+  explicacion: { es: "En la estructura cristalina, las partículas del mineral se ordenan formando figuras geométricas.", va: "En l'estructura cristal·lina, les partícules del mineral s'ordenen formant figures geomètriques." }
+  fuente: "Ficha de repaso del cole, ej. 2.1"
+  verificada: false
+
+- id: bio-u02-078
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama la propiedad de un mineral que se rompe fácilmente?", va: "Com s'anomena la propietat d'un mineral que es trenca fàcilment?" }
+  correcta: { es: Fragilidad, va: Fragilitat }
+  incorrectas:
+    - { es: Tenacidad, va: Tenacitat }
+    - { es: Dureza, va: Duresa }
+    - { es: Brillo, va: Lluïssor }
+  explicacion: { es: "Fragilidad: se rompe fácilmente. Lo contrario es la tenacidad (no se rompe con facilidad).", va: "Fragilitat: es trenca fàcilment. El contrari és la tenacitat (no es trenca amb facilitat)." }
+  fuente: "Ficha de repaso del cole, ej. 3.2"
+  verificada: false
+
+- id: bio-u02-079
+  tema: propiedades
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama la propiedad de un mineral que no se rompe con facilidad?", va: "Com s'anomena la propietat d'un mineral que no es trenca amb facilitat?" }
+  correcta: { es: Tenacidad, va: Tenacitat }
+  incorrectas:
+    - { es: Fragilidad, va: Fragilitat }
+    - { es: Hábito, va: Hàbit }
+    - { es: Exfoliación, va: Exfoliació }
+  explicacion: { es: "Tenacidad: no se rompe con facilidad. No hay que confundirla con la dureza, que es la resistencia a ser rayado.", va: "Tenacitat: no es trenca amb facilitat. No s'ha de confondre amb la duresa, que és la resistència a ser ratllat." }
+  fuente: "Ficha de repaso del cole, ej. 3.2"
+  verificada: false
+
+- id: bio-u02-080
+  tema: tipos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "El conglomerado es una roca homogénea.", va: "El conglomerat és una roca homogènia." }
+  explicacion: { es: "No: es heterogénea. A simple vista se ven trozos de rocas distintas unidos entre sí.", va: "No: és heterogènia. A simple vista s'hi veuen fragments de roques diferents units entre si." }
+  fuente: "Ficha de repaso del cole, ej. 4.1"
+  verificada: false
+
+- id: bio-u02-081
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama el proceso por el que una roca sedimentaria se convierte en una roca metamórfica?", va: "Com s'anomena el procés pel qual una roca sedimentària es converteix en una roca metamòrfica?" }
+  correcta: { es: Metamorfismo, va: Metamorfisme }
+  incorrectas:
+    - { es: Diagénesis, va: Diagènesi }
+    - { es: Fusión, va: Fusió }
+    - { es: Meteorización, va: Meteorització }
+  explicacion: { es: "Metamorfismo: la roca se transforma por las altas temperaturas, las presiones elevadas o los fluidos calientes del interior.", va: "Metamorfisme: la roca es transforma per les altes temperatures, les pressions elevades o els fluids calents de l'interior." }
+  fuente: "Ficha de repaso del cole, ej. 6.1 (libro, p. 42)"
+  verificada: true
+
+- id: bio-u02-082
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama el proceso por el que un sedimento se convierte en una roca sedimentaria?", va: "Com s'anomena el procés pel qual un sediment es converteix en una roca sedimentària?" }
+  correcta: { es: Diagénesis, va: Diagènesi }
+  incorrectas:
+    - { es: Metamorfismo, va: Metamorfisme }
+    - { es: Fusión, va: Fusió }
+    - { es: Meteorización, va: Meteorització }
+  explicacion: { es: "Diagénesis: los sedimentos se compactan y se cementan a gran profundidad y se convierten en roca.", va: "Diagènesi: els sediments es compacten i es cimenten a grans profunditats i es transformen en roca." }
+  fuente: "Ficha de repaso del cole, ej. 6.1"
+  verificada: false
+
+- id: bio-u02-083
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama el proceso por el que una roca metamórfica se convierte en una roca parcialmente fundida?", va: "Com s'anomena el procés pel qual una roca metamòrfica es converteix en una roca parcialment fosa?" }
+  correcta: { es: Fusión, va: Fusió }
+  incorrectas:
+    - { es: Metamorfismo, va: Metamorfisme }
+    - { es: Diagénesis, va: Diagènesi }
+    - { es: Meteorización, va: Meteorització }
+  explicacion: { es: "Fusión: si la temperatura aumenta mucho, la roca se funde y se transforma en magma.", va: "Fusió: si la temperatura augmenta molt, la roca es fon i es transforma en magma." }
+  fuente: "Ficha de repaso del cole, ej. 6.1 (libro, p. 42)"
+  verificada: true
+
+- id: bio-u02-084
+  tema: tipos
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama el proceso por el que una roca ígnea se convierte en sedimento?", va: "Com s'anomena el procés pel qual una roca ígnia es converteix en sediment?" }
+  correcta: { es: Meteorización, va: Meteorització }
+  incorrectas:
+    - { es: Diagénesis, va: Diagènesi }
+    - { es: Metamorfismo, va: Metamorfisme }
+    - { es: Fusión, va: Fusió }
+  explicacion: { es: "Meteorización: en la superficie, el agua, el viento y el hielo desgastan las rocas y forman sedimentos.", va: "Meteorització: a la superfície, l'aigua, el vent i el gel desgasten les roques i formen sediments." }
+  fuente: "Ficha de repaso del cole, ej. 6.1"
+  verificada: false
+
+- id: bio-u02-085
+  tema: tipos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "La meteorización ocurre en el interior de la corteza.", va: "La meteorització ocorre en l'interior de l'escorça." }
+  explicacion: { es: "No: ocurre en la superficie. En el interior ocurren el metamorfismo, la fusión y la diagénesis.", va: "No: ocorre en la superfície. En l'interior ocorren el metamorfisme, la fusió i la diagènesi." }
+  fuente: "Ficha de repaso del cole, ej. 6.2"
+  verificada: false
+
+- id: bio-u02-086
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué tipo de roca es el gabro?", va: "Quin tipus de roca és el gabre?" }
+  correcta: { es: Magmática, va: Magmàtica }
+  incorrectas:
+    - { es: Sedimentaria, va: Sedimentària }
+    - { es: Metamórfica, va: Metamòrfica }
+    - { es: "No es una roca, es un mineral", va: "No és una roca, és un mineral" }
+  explicacion: { es: "El gabro es una roca magmática (plutónica), como el granito.", va: "El gabre és una roca magmàtica (plutònica), com el granit." }
+  fuente: "Ficha de repaso del cole, ej. 5.2"
+  verificada: false
+
+- id: bio-u02-087
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Qué tipo de roca es la sienita?", va: "Quin tipus de roca és la sienita?" }
+  correcta: { es: Magmática, va: Magmàtica }
+  incorrectas:
+    - { es: Sedimentaria, va: Sedimentària }
+    - { es: Metamórfica, va: Metamòrfica }
+    - { es: "No es una roca, es un mineral", va: "No és una roca, és un mineral" }
+  explicacion: { es: "La sienita es una roca magmática (plutónica), como el granito.", va: "La sienita és una roca magmàtica (plutònica), com el granit." }
+  fuente: "Ficha de repaso del cole, ej. 5.2"
+  verificada: false
+
+- id: bio-u02-088
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estas rocas es metamórfica?", va: "Quina d'aquestes roques és metamòrfica?" }
+  correcta: { es: Cuarcita, va: Quarsita }
+  incorrectas:
+    - { es: Gres, va: Gres }
+    - { es: Basalto, va: Basalt }
+    - { es: Arcilla, va: Argila }
+  explicacion: { es: "La cuarcita es metamórfica: se origina a partir del gres. El gres y la arcilla son sedimentarias, y el basalto, magmática.", va: "La quarsita és metamòrfica: s'origina a partir dels gresos. El gres i l'argila són sedimentàries, i el basalt, magmàtica." }
+  fuente: "Ficha de repaso del cole, ej. 5.2 (libro, pp. 44-45)"
+  verificada: true
+
+- id: bio-u02-089
+  tema: utiles
+  tipo: multiple
+  pregunta: { es: "¿Cuál de estas rocas es sedimentaria?", va: "Quina d'aquestes roques és sedimentària?" }
+  correcta: { es: Gres, va: Gres }
+  incorrectas:
+    - { es: Granito, va: Granit }
+    - { es: Obsidiana, va: Obsidiana }
+    - { es: Mármol, va: Marbre }
+  explicacion: { es: "El gres es una roca sedimentaria. El granito y la obsidiana son magmáticas, y el mármol, metamórfica.", va: "El gres és una roca sedimentària. El granit i l'obsidiana són magmàtiques, i el marbre, metamòrfica." }
+  fuente: "Ficha de repaso del cole, ej. 5.2 (libro, pp. 44-45)"
+  verificada: true
