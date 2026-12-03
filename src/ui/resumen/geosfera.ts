@@ -2,14 +2,15 @@
  * Presentación de Biología, unidad 2 (La geosfera): una diapositiva por color con
  * algo para tocar (el corte de la Tierra, el laboratorio de Mohs, la fábrica de
  * rocas…) y un mini-reto: ¿qué tipo de roca es? Va en castellano y en valenciano
- * (sigue el idioma elegido en el juego). Todo sale del libro, págs. 36-52.
+ * (sigue el idioma elegido en el juego). Todo sale del libro, págs. 36-52, salvo
+ * lo marcado con ⚠️, que viene de la ficha de repaso del cole y no sale en el libro.
  */
 import type { Tema } from "../../data/schema";
 import { confetti } from "../confetti";
 import { $, $$ } from "../util";
 import {
   CANDIDATOS, CAPAS, CARBONES, EXPLOTACIONES, HERRAMIENTAS, L, MEDIDAS, MOHS, MUESTRAS, OBJETOS, PROCESOS,
-  R, RETO_ROCAS, TIPOS, USOS, densidad, durezaMohs, masParecidos, radioA, rayar, type TipoRoca,
+  PROCESOS_FICHA, R, RETO_ROCAS, TIPOS, USOS, densidad, durezaMohs, masParecidos, radioA, rayar, type TipoRoca,
 } from "./datos-geosfera";
 import { burst, shake, wait } from "./fx";
 import type { Presentacion, Slide } from "./types";
@@ -26,6 +27,9 @@ export const geosfera: Presentacion = (app, subject, unit) => {
     `<p class="kicker">Color ${i} ${S("de", "de")} ${n} · ${S("Libro", "Llibre")}, ${pag}</p>
      <h2><span class="dot" style="background:${th.color}">${th.emoji}</span>${tx(th.nombre)}</h2>`;
   const tipo = (k: TipoRoca) => `<span class="tchip" style="--tc:${TIPOS[k].color}">${TIPOS[k].emoji} ${t(TIPOS[k].nombre)}</span>`;
+  /** Recuadro con lo que viene de la ficha de repaso del cole y no sale en el libro. */
+  const cole = (es: string, va: string) =>
+    `<div class="clave cole">⚠️ <b>${S("Ficha del cole", "Fitxa de l'escola")}</b> <span class="muted">(${S("no sale en el libro", "no apareix al llibre")})</span>: ${S(es, va)}</div>`;
 
   const portada: Slide = {
     html: `<div class="cover">
@@ -104,7 +108,11 @@ export const geosfera: Presentacion = (app, subject, unit) => {
         <div class="box"><h3>🏠 ${S("¿De qué mineral sale?", "De quin mineral ix?")}</h3>
           <div class="row tabs" id="objs">${OBJETOS.map((o, k) => `<button type="button" class="btn small ghost" data-o="${k}" aria-pressed="false">${o.emoji} ${t(o.nombre)}</button>`).join("")}</div>
           <p class="out" id="oout" aria-live="polite"></p></div>
-      </div>`,
+      </div>
+      ${cole(
+        "un mineral también es <b>inorgánico</b> (no lo producen los seres vivos), tiene <b>estructura cristalina</b> (sus partículas se ordenan formando figuras) y <b>composición química definida</b> (siempre las mismas sustancias y en la misma proporción).",
+        "un mineral també és <b>inorgànic</b> (no el produeixen els éssers vius), té <b>estructura cristal·lina</b> (les seues partícules s'ordenen formant figures) i <b>composició química definida</b> (sempre les mateixes substàncies i en la mateixa proporció).",
+      )}`,
     mount(el, { app }) {
       $$<HTMLButtonElement>(".cand [data-v]", el).forEach((b) =>
         b.addEventListener("click", () => {
@@ -140,7 +148,11 @@ export const geosfera: Presentacion = (app, subject, unit) => {
           <div class="row tabs" id="samples">${MUESTRAS.map((m) => `<button type="button" class="btn small ghost" data-s="${m.id}" aria-pressed="false">🪨 ${S("Muestra", "Mostra")} ${m.id}</button>`).join("")}</div>
           <div class="dout" id="dout" aria-live="polite"><span class="muted">${S("¿Cuál es la pirita? (ej. 39)", "Quina és la pirita? (act. 39)")}</span></div></div>
       </div>
-      <div class="clave">🎨 ${S("El color puede engañar, la <b>raya</b> no: la hematites cambia de color, pero su raya <b>siempre es roja</b>.", "El color pot enganyar, la <b>ratlla</b> no: l'hematites canvia de color, però la ratlla <b>sempre és roja</b>.")}</div>`,
+      <div class="clave">🎨 ${S("El color puede engañar, la <b>raya</b> no: la hematites cambia de color, pero su raya <b>siempre es roja</b>.", "El color pot enganyar, la <b>ratlla</b> no: l'hematites canvia de color, però la ratlla <b>sempre és roja</b>.")}</div>
+      ${cole(
+        "<b>fragilidad</b> = se rompe fácilmente; <b>tenacidad</b> = no se rompe con facilidad. ¡No las confundas con la <b>dureza</b>, que es la resistencia a ser rayado!",
+        "<b>fragilitat</b> = es trenca fàcilment; <b>tenacitat</b> = no es trenca amb facilitat. No les confongues amb la <b>duresa</b>, que és la resistència a ser ratllat!",
+      )}`,
     mount(el, { app, signal }) {
       let m = -1, h = -1;
       const judge = () => {
@@ -202,8 +214,22 @@ export const geosfera: Presentacion = (app, subject, unit) => {
       <p class="idea">${S("Las <b>rocas</b> son mezclas de minerales. Según cómo se forman, hay <b>3 tipos</b>. Elige un camino:", "Les <b>roques</b> són mescles de minerals. Segons com es formen, n'hi ha <b>3 tipus</b>. Tria un camí:")}</p>
       <div class="row tabs" id="procs">${PROCESOS.map((p, k) => `<button type="button" class="btn small ghost" data-p="${k}" aria-pressed="false">${t(p.boton)}</button>`).join("")}</div>
       <div class="steps" id="steps" aria-live="polite"></div>
-      <div class="clave">🔁 ${S("Ciclo de las rocas: si una roca se calienta muchísimo, se <b>funde</b> y vuelve a ser <b>magma</b>.", "Cicle de les roques: si una roca s'escalfa moltíssim, es <b>fon</b> i torna a ser <b>magma</b>.")}</div>`,
+      <div class="clave">🔁 ${S("Ciclo de las rocas: si una roca se calienta muchísimo, se <b>funde</b> y vuelve a ser <b>magma</b>.", "Cicle de les roques: si una roca s'escalfa moltíssim, es <b>fon</b> i torna a ser <b>magma</b>.")}</div>
+      <div class="box"><h3>📍 ${S("¿Dónde ocurre? ¿En la superficie o en el interior de la corteza?", "On ocorre? En la superfície o en l'interior de l'escorça?")}</h3>
+        <p class="small">⚠️ ${S("Ficha del cole: los nombres <b>meteorización</b> y <b>diagénesis</b> no salen en el libro.", "Fitxa de l'escola: els noms <b>meteorització</b> i <b>diagènesi</b> no apareixen al llibre.")}</p>
+        <div class="cands">${PROCESOS_FICHA.map((p, k) => `<div class="cand" data-f="${k}"><span class="em" aria-hidden="true">${p.emoji}</span><b>${t(p.nombre)}${p.libro ? "" : " ⚠️"}</b><span class="small">${t(p.cambio)}</span>
+          <span class="row"><button type="button" class="btn small ghost" data-f="${k}" data-w="superficie">☀️ ${S("Superficie", "Superfície")}</button><button type="button" class="btn small ghost" data-f="${k}" data-w="interior">⬇️ Interior</button></span>
+          <span class="why" aria-live="polite"></span></div>`).join("")}</div></div>`,
     mount(el, { app, signal }) {
+      $$<HTMLButtonElement>("[data-w]", el).forEach((b) =>
+        b.addEventListener("click", () => {
+          const k = +b.dataset.f!, p = PROCESOS_FICHA[k], ok = b.dataset.w === p.donde, card = $(`.cand[data-f="${k}"]`, el);
+          card.className = "cand " + (ok ? "ok" : "ko");
+          $(".why", card).innerHTML = `${ok ? "✅" : "❌"} ${p.donde === "superficie" ? S("En la superficie.", "En la superfície.") : S("En el interior.", "En l'interior.")} ${t(p.porque)}`;
+          if (ok) (app.snd.right(), burst(b, [p.emoji, "✨"]));
+          else (app.snd.wrong(), shake(card));
+        }),
+      );
       let run = 0;
       $$<HTMLButtonElement>("[data-p]", el).forEach((b) =>
         b.addEventListener("click", async () => {
@@ -236,7 +262,11 @@ export const geosfera: Presentacion = (app, subject, unit) => {
           <div><button type="button" class="btn small" id="years">⏳ ${S("Pasan millones de años", "Passen milions d'anys")}</button></div>
           <p class="out small" id="cout" aria-live="polite"></p>
           <p class="small">🛢️ ${S("El <b>petróleo</b> es la <b>única roca líquida</b>: viene de microorganismos del fondo del mar.", "El <b>petroli</b> és l'<b>única roca líquida</b>: ve de microorganismes del fons del mar.")}</p></div>
-      </div>`,
+      </div>
+      ${cole(
+        "el <b>gabro</b> y la <b>sienita</b> son rocas <b>magmáticas plutónicas</b>, como el granito. Y el <b>conglomerado</b> es una roca <b>heterogénea</b>: se ven trozos de rocas distintas.",
+        "el <b>gabre</b> i la <b>sienita</b> són roques <b>magmàtiques plutòniques</b>, com el granit. I el <b>conglomerat</b> és una roca <b>heterogènia</b>: s'hi veuen fragments de roques diferents.",
+      )}`,
     mount(el, { app }) {
       const seen = new Set<number>();
       $$<HTMLButtonElement>("[data-u]", el).forEach((b) =>
