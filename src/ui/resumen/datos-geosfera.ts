@@ -1,6 +1,7 @@
 /**
  * Datos de la presentación de Biología, unidad 2 (La geosfera). Todo sale del
- * libro (págs. 36-52). Los textos van en castellano y valenciano.
+ * libro (págs. 36-52), salvo lo que se indica de la ficha de repaso del cole.
+ * Los textos van en castellano y valenciano.
  */
 import type { Texto } from "../../data/schema";
 
@@ -81,6 +82,9 @@ export const CANDIDATOS: Candidato[] = [
   { emoji: "🪨", nombre: { es: "Granito", va: "Granit" }, mineral: false, porque: { es: "Es una roca: una mezcla de minerales (cuarzo, feldespato y mica).", va: "És una roca: una mescla de minerals (quars, feldspat i mica)." } },
   { emoji: "🥇", nombre: { es: "Oro nativo", va: "Or natiu" }, mineral: true, porque: { es: "Mineral de un solo elemento.", va: "Mineral d'un sol element." } },
   { emoji: "🧂", nombre: { es: "Halita", va: "Halita" }, mineral: true, porque: { es: "Es un mineral con brillo vítreo.", va: "És un mineral amb lluïssor vítria." } },
+  // De la ficha de repaso del cole (ej. 2.3); se comprueba con el libro (origen natural, p. 38)
+  { emoji: "🪟", nombre: { es: "Vidrio de una ventana", va: "Vidre d'una finestra" }, mineral: false, porque: { es: "Lo fabrica el ser humano: no tiene origen natural.", va: "El fabrica l'ésser humà: no té origen natural." } },
+  { emoji: "🏭", nombre: { es: "Diamante artificial", va: "Diamant artificial" }, mineral: false, porque: { es: "Lo ha fabricado el ser humano: no tiene origen natural.", va: "L'ha fabricat l'ésser humà: no té origen natural." } },
 ];
 
 export interface Objeto {
@@ -223,6 +227,26 @@ export const PROCESOS: Proceso[] = [
     ],
     resultado: { es: "Roca <b>metamórfica</b>: arcilla → <b>pizarra</b>, caliza → <b>mármol</b>, gres → <b>cuarcita</b>", va: "Roca <b>metamòrfica</b>: argila → <b>pissarra</b>, calcària → <b>marbre</b>, gres → <b>quarsita</b>" },
   },
+];
+
+/* ---------- 4b. Ficha de repaso del cole: ¿dónde ocurre cada proceso? (ej. 6.1 y 6.2) ----------
+ * `libro: false` = el nombre del proceso NO sale en el libro (en la presentación lleva ⚠️). */
+export type Donde = "superficie" | "interior";
+
+export interface ProcesoFicha {
+  emoji: string;
+  nombre: T;
+  cambio: T;
+  donde: Donde;
+  porque: T;
+  libro: boolean;
+}
+
+export const PROCESOS_FICHA: ProcesoFicha[] = [
+  { emoji: "🌧️", nombre: { es: "Meteorización", va: "Meteorització" }, cambio: { es: "roca → sedimento", va: "roca → sediment" }, donde: "superficie", porque: { es: "El agua, el viento y el hielo desgastan las rocas.", va: "L'aigua, el vent i el gel desgasten les roques." }, libro: false },
+  { emoji: "🗜️", nombre: { es: "Diagénesis", va: "Diagènesi" }, cambio: { es: "sedimento → roca sedimentaria", va: "sediment → roca sedimentària" }, donde: "interior", porque: { es: "Los sedimentos se compactan y se cementan a gran profundidad.", va: "Els sediments es compacten i es cimenten a grans profunditats." }, libro: false },
+  { emoji: "🔥", nombre: { es: "Metamorfismo", va: "Metamorfisme" }, cambio: { es: "roca → roca metamórfica", va: "roca → roca metamòrfica" }, donde: "interior", porque: { es: "Altas temperaturas y presiones elevadas transforman la roca.", va: "Altes temperatures i pressions elevades transformen la roca." }, libro: true },
+  { emoji: "🌋", nombre: { es: "Fusión", va: "Fusió" }, cambio: { es: "roca → roca fundida (magma)", va: "roca → roca fosa (magma)" }, donde: "interior", porque: { es: "Si la temperatura sube muchísimo, la roca se funde.", va: "Si la temperatura augmenta moltíssim, la roca es fon." }, libro: true },
 ];
 
 /* ---------- 5. Rocas útiles y carbón (págs. 44-47) ---------- */

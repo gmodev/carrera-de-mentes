@@ -399,6 +399,9 @@ test("resumen de Biología: capas, Mohs, densidad, fábrica de rocas, reto y val
   await page.locator('.cand[data-k="1"] [data-v="1"]').click();
   await expect(page.locator('.cand[data-k="1"]')).toHaveClass(/\bko\b/);
   await expect(page.locator('.cand[data-k="1"] .why')).toContainText("los minerales son sólidos");
+  // Ficha del cole: el vidrio de una ventana no es un mineral
+  await page.locator('.cand[data-k="6"] [data-v="0"]').click();
+  await expect(page.locator('.cand[data-k="6"] .why')).toContainText("no tiene origen natural");
   await page.getByRole("button", { name: "🔌 Cables" }).click();
   await expect(page.locator("#oout")).toContainText("cuprita");
   // 3. Mohs: la uña raya el yeso pero no la calcita; densidad de la muestra A = pirita
@@ -415,6 +418,12 @@ test("resumen de Biología: capas, Mohs, densidad, fábrica de rocas, reto y val
   await next();
   await page.getByRole("button", { name: /Lava que sale de un volcán/ }).click();
   await expect(page.locator(".step.res")).toContainText("volcánica");
+  // Ficha del cole: la meteorización ocurre en la superficie, no en el interior
+  await page.locator('[data-f="0"][data-w="interior"]').click();
+  await expect(page.locator('.cand[data-f="0"]')).toHaveClass(/\bko\b/);
+  await page.locator('[data-f="0"][data-w="superficie"]').click();
+  await expect(page.locator('.cand[data-f="0"]')).toHaveClass(/\bok\b/);
+  await expect(page.locator('.cand[data-f="0"] .why')).toContainText("En la superficie");
   // 5. Rocas útiles y carbón
   await next();
   await page.locator('[data-u="0"]').click();

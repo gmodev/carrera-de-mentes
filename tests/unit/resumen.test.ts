@@ -127,6 +127,7 @@ describe("presentación de Biología U2 (La geosfera)", () => {
       ...G.FICHAS.map((f) => f.nombre),
       ...Object.values(G.TIPOS).map((x) => x.nombre),
       ...G.PROCESOS.flatMap((p) => [p.boton, p.resultado, ...p.pasos.map(([, x]) => x)]),
+      ...G.PROCESOS_FICHA.flatMap((p) => [p.nombre, p.cambio, p.porque]),
       ...G.USOS.flatMap((u) => [u.que, u.roca]),
       ...G.CARBONES.flatMap((c) => [c.nombre, c.nota]),
       ...G.EXPLOTACIONES.flatMap((e) => [e.nombre, e.que, e.ejemplo]),
@@ -142,6 +143,14 @@ describe("presentación de Biología U2 (La geosfera)", () => {
       expect(G.PROCESOS.some((p) => p.tipo === k), k).toBe(true);
     }
     expect(G.CANDIDATOS.some((c) => c.mineral) && G.CANDIDATOS.some((c) => !c.mineral)).toBe(true);
+  });
+
+  it("ficha del cole: solo la meteorización ocurre en la superficie; diagénesis y meteorización no salen en el libro", () => {
+    expect(G.PROCESOS_FICHA.map((p) => p.nombre.es)).toEqual(["Meteorización", "Diagénesis", "Metamorfismo", "Fusión"]);
+    expect(G.PROCESOS_FICHA.filter((p) => p.donde === "superficie").map((p) => p.nombre.es)).toEqual(["Meteorización"]);
+    expect(G.PROCESOS_FICHA.filter((p) => !p.libro).map((p) => p.nombre.es)).toEqual(["Meteorización", "Diagénesis"]);
+    // el vidrio y el diamante artificial no son minerales: no tienen origen natural
+    for (const n of ["Vidrio de una ventana", "Diamante artificial"]) expect(G.CANDIDATOS.find((c) => c.nombre.es === n)?.mineral, n).toBe(false);
   });
 
   it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
