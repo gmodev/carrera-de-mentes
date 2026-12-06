@@ -1,0 +1,40 @@
+# Unidad 9: El nacimiento de la escritura. Las primeras civilizaciones (libro, págs. 192-223; libro en valenciano).
+# Los 6 temas son los 6 colores de la ruleta (en este orden). Mismos colores que el resumen impreso.
+id: u09-primeras-civilizaciones
+orden: 9
+nombre: { es: "Unidad 9: Las primeras civilizaciones", va: "Unitat 9: Les primeres civilitzacions" }
+titulo: { es: Carrera de las Civilizaciones, va: Carrera de les Civilitzacions }
+descripcion:
+  es: Juego de preguntas de Historia, unidad 9. Gira la ruleta, viaja a Mesopotamia y al Egipto de los faraones y reúne los 6 colores.
+  va: Joc de preguntes d'Història, unitat 9. Gira la ruleta, viatja a Mesopotàmia i a l'Egipte dels faraons i reuneix els 6 colors.
+temas:
+  - id: escritura
+    nombre: { es: La escritura y las civilizaciones fluviales, va: L'escriptura i les civilitzacions fluvials }
+    corto: { es: Escritura, va: Escriptura }
+    emoji: "✍️"
+    color: "#FF9F43"
+  - id: mesopotamia
+    nombre: { es: La historia de Mesopotamia, va: La història de Mesopotàmia }
+    corto: { es: Mesopotamia, va: Mesopotàmia }
+    emoji: "🏛️"
+    color: "#5BA4FF"
+  - id: vida
+    nombre: { es: La vida y el arte en Mesopotamia, va: La vida i l'art a Mesopotàmia }
+    corto: { es: Vida, va: Vida }
+    emoji: "🧱"
+    color: "#B79CFF"
+  - id: nilo
+    nombre: { es: "Egipto: el Nilo y el faraón", va: "Egipte: el Nil i el faraó" }
+    corto: { es: Nilo, va: Nil }
+    emoji: "🌊"
+    color: "#F2C200"
+  - id: sociedad
+    nombre: { es: El pueblo egipcio y sus formas de vida, va: El poble egipci i les formes de vida }
+    corto: { es: Sociedad, va: Societat }
+    emoji: "🏘️"
+    color: "#3CC46F"
+  - id: dioses
+    nombre: { es: "Dioses, más allá y arte egipcio", va: "Déus, més enllà i art egipci" }
+    corto: { es: Dioses, va: Déus }
+    emoji: "⚱️"
+    color: "#FF7AB6"

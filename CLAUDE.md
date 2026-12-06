@@ -24,7 +24,7 @@ Todo el detalle técnico está en README.md: léelo antes de nada.
 - Al terminar: npm test y npm run build tienen que pasar.
 
 ## Materias
-- Historia: u08 Prehistoria (85 preguntas).
+- Historia: u08 Prehistoria (85 preguntas) y u09 Las primeras civilizaciones (72 preguntas).
 - Matemáticas: u03 Divisibilidad (72 preguntas).
 - Biología: u02 La geosfera (89 preguntas).
 - Inglés: u02 My week (72 preguntas). Solo en castellano (`solo_castellano: true`).
