@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { loadContent } from "../../src/data/load";
 import { EJEMPLOS_MCD, EJEMPLOS_MCM, PAREJAS_DUELO, RETO, resultado } from "../../src/ui/resumen/datos-divisibilidad";
+import * as C from "../../src/ui/resumen/datos-civilizaciones";
 import * as G from "../../src/ui/resumen/datos-geosfera";
 import * as W from "../../src/ui/resumen/datos-myweek";
 import { digitChain, factorize, fmtFactors, gcd, gcdFactors, lcm, lcmFactors, TRUCOS } from "../../src/ui/resumen/mates";
@@ -217,5 +218,60 @@ describe("presentación de Inglés U2 (My week)", () => {
     expect(ing?.solo_castellano).toBe(true);
     const u2 = ing?.units.find((u) => u.id === "u02-my-week");
     expect(u2?.temas.map((t) => t.id)).toEqual(["routines", "time", "afirmativa", "chores", "preguntas", "arrangements"]);
+  });
+});
+
+describe("presentación de Historia U9 (Las primeras civilizaciones)", () => {
+  it("las etapas van seguidas: Mesopotamia 3000-539 aC y Egipto 3100-31 aC (libro, pp. 197 y 203)", () => {
+    for (const [etapas, inicio, fin] of [[C.ETAPAS_MESO, 3000, 539], [C.ETAPAS_EGIPTO, 3100, 31]] as const) {
+      expect(etapas[0].desde).toBe(inicio);
+      expect(etapas.at(-1)!.hasta).toBe(fin);
+      for (let k = 1; k < etapas.length; k++) expect(etapas[k].desde).toBe(etapas[k - 1].hasta);
+      for (const e of etapas) expect(C.anchoEtapa(e)).toBeGreaterThan(0);
+    }
+    expect(C.ETAPAS_MESO.map((e) => e.nombre.es)).toEqual(["Período sumerio", "Imperio acadio", "Imperio babilónico", "Imperio asirio", "Imperio neobabilónico"]);
+  });
+
+  it("las escrituras van de la más antigua a la más reciente y el alfabeto fenicio tiene 22 consonantes", () => {
+    const anyos = C.ESCRITURAS.map((e) => e.anyo);
+    expect([...anyos].sort((a, b) => b - a)).toEqual(anyos);
+    expect(C.ESCRITURAS.find((e) => e.quien.es === "Fenicios")?.como.es).toContain("22 consonantes");
+    expect(C.CIVILIZACIONES.map((c) => c.rio.es)).toEqual(["Tigris y Éufrates", "Nilo", "Indo (y Ganges)", "Huang He y Yangtsé"]);
+  });
+
+  it("el templo acaba en el santuario, la pirámide social en los esclavos y el reto está equilibrado", () => {
+    expect(C.TEMPLO.map((p) => p.nombre.es)).toEqual(["Avenida de esfinges", "Pilono y obeliscos", "Patio con columnas", "Sala cubierta", "Santuario"]);
+    expect(C.PIRAMIDE.map((p) => p.nombre.es).at(-1)).toBe("Esclavos");
+    expect(C.RETO_CIV.filter((r) => r.civ === "meso")).toHaveLength(6);
+    expect(C.RETO_CIV.filter((r) => r.civ === "egipto")).toHaveLength(6);
+    expect(C.AFIRMACIONES.some((a) => a.verdad) && C.AFIRMACIONES.some((a) => !a.verdad)).toBe(true);
+    expect(C.MOMIA).toHaveLength(4);
+    expect(C.TUMBAS.map((x) => x.nombre.es)).toEqual(["Mastaba", "Pirámide", "Hipogeo"]);
+  });
+
+  it("todo está en castellano y en valenciano", () => {
+    const textos: { es: string; va: string }[] = [
+      ...C.ESCRITURAS.flatMap((e) => [e.quien, e.cuando, e.como]),
+      ...C.CIVILIZACIONES.flatMap((c) => [c.nombre, c.rio, c.continente, c.dato]),
+      ...[...C.ETAPAS_MESO, ...C.ETAPAS_EGIPTO].flatMap((e) => [e.nombre, e.que]),
+      ...C.LEYES.flatMap((l) => [l.delito, l.castigo]),
+      ...C.GRUPOS_MESO.flatMap((g) => [g.nombre, g.que]),
+      ...[...C.ARTE_MESO, ...C.BABILONIA, ...C.AYUDANTES].flatMap((x) => [x.nombre, x.que]),
+      ...C.NILO.map(([, x]) => x),
+      ...C.ATRIBUTOS.flatMap((a) => [a.nombre, a.significa]),
+      ...C.AFIRMACIONES.flatMap((a) => [a.frase, a.porque]),
+      ...C.PIRAMIDE.map((p) => p.nombre),
+      ...C.DIOSES.flatMap((d) => [d.aspecto, d.que]),
+      ...C.MOMIA.map(([, x]) => x),
+      ...C.TUMBAS.flatMap((x) => [x.nombre, x.quien, x.como]),
+      ...C.TEMPLO.flatMap((p) => [p.nombre, p.que]),
+      ...C.RETO_CIV.flatMap((r) => [r.cosa, r.pista]),
+    ];
+    for (const x of textos) expect(x.es && x.va, JSON.stringify(x)).toBeTruthy();
+  });
+
+  it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
+    const u9 = loadContent({ quiet: true }).subjects.find((s) => s.id === "historia")?.units.find((u) => u.id === "u09-primeras-civilizaciones");
+    expect(u9?.temas.map((t) => t.id)).toEqual(["escritura", "mesopotamia", "vida", "nilo", "sociedad", "dioses"]);
   });
 });

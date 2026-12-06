@@ -39,7 +39,7 @@ src/
   i18n/      textos de interfaz: es.json y va.json
   audio/     música y efectos de 8 bits con Web Audio
   ui/        pantallas: menú, preparación, partida, progreso y resumen
-  ui/resumen/  presentaciones «📖 Antes de jugar» (Matemáticas U3, Biología U2 e Inglés U2)
+  ui/resumen/  presentaciones «📖 Antes de jugar» (Matemáticas U3, Biología U2, Inglés U2 e Historia U9)
   pwa/       generación del service worker
   pages/index.astro   la página (carga y valida el contenido al compilar)
 tests/unit   Vitest
@@ -133,11 +133,12 @@ No hay que tocar código: el juego descubre las carpetas solo.
 
 Una unidad puede tener, además, una presentación de repaso: en el menú sale una tarjeta rosa al lado de la unidad («Resumen: U3 · Divisibilidad») que abre diapositivas con Anterior/Siguiente, los puntos de abajo, las flechas del teclado o deslizando el dedo (Escape cierra). La última diapositiva lleva a preparar la partida.
 
-Hoy la tienen tres unidades:
+Hoy la tienen cuatro unidades:
 
 - **Matemáticas, unidad 3**: una diapositiva por color con un ejemplo del libro para tocar (el listón, los trucos de las tablas con «Pon tu número», la criba, los taxis y autobuses para el mín.c.m., el patio y las garrafas para el máx.c.d.), el duelo **mín.c.m. 🆚 máx.c.d.** y un mini-reto de 8 problemas del libro. El texto está solo en castellano. Los trucos del 4, 6 y 25 no están en el libro y salen marcados como «extra».
 - **Biología, unidad 2 (La geosfera)**: el corte de la Tierra con el «viaje al centro», «¿es un mineral?» y de qué mineral sale cada cosa, el laboratorio de dureza de Mohs y el detective de densidad (ejercicio 39), la fábrica de rocas (cómo se forma cada tipo), de qué roca está hecho cada objeto y el carbón de turba a antracita, la minería (As Pontes y las medidas) y un mini-reto de 9 rocas. Está en castellano y en valenciano: sigue el idioma elegido en el juego.
 - **Inglés, unidad 2 (My week)**: tarjetas de las rutinas (do / get / go / have), los días de la semana y las preposiciones de tiempo (in / at / on / every), la máquina de frases del present simple (afirmativa y negativa, con la -s de he/she/it), las tareas de casa, la tabla de Sofia y Jayden (preguntas y respuestas cortas), el diálogo para quedar y and / but, y un mini-reto de Do / Does y don't / doesn't. Solo en castellano y sin comprensión de textos (solo gramática, rutinas y vocabulario).
+- **Historia, unidad 9 (Las primeras civilizaciones)**: cada diapositiva empieza con poco y las cosas van apareciendo al tocar. Las primeras escrituras y los ríos de cada civilización, la línea del tiempo de Mesopotamia con «viaje en el tiempo» y «¿qué castigo le toca?» con leyes de Hammurabi, quién es quién en la sociedad mesopotámica y el arte y Babilonia, el año del Nilo y las etapas de Egipto, los atributos del faraón, verdadero o falso de la vida egipcia y la pirámide social piso a piso, los dioses y el templo recorrido en orden, la momificación paso a paso y las tumbas, y un mini-reto «¿Mesopotamia o Egipto?». En castellano y en valenciano.
 
 A diferencia de las preguntas, las presentaciones **no son solo YAML**: cada una tiene ejemplos interactivos hechos a medida.
 
@@ -145,6 +146,7 @@ A diferencia de las preguntas, las presentaciones **no son solo YAML**: cada una
 - `src/ui/resumen/datos-divisibilidad.ts`: los ejemplos y problemas (las soluciones se calculan, no se escriben a mano).
 - `src/ui/resumen/mates.ts`: mcd, mcm, factorización y trucos de las tablas (funciones puras, probadas en `tests/unit/resumen.test.ts`).
 - `src/ui/resumen/geosfera.ts` y `datos-geosfera.ts`: las diapositivas de Biología U2 y sus datos (es/va), también probados en `tests/unit/resumen.test.ts`.
+- `src/ui/resumen/civilizaciones.ts` y `datos-civilizaciones.ts`: las diapositivas de Historia U9 y sus datos (es/va), también probados en `tests/unit/resumen.test.ts`.
 - `src/ui/resumen/index.ts`: el registro. Para añadir la presentación de otra unidad, se escribe su módulo y se añade aquí con su clave (`materia/unidad`).
 
 ## Progreso y modo Repaso
