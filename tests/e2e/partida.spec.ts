@@ -281,8 +281,8 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
-  // Tienen resumen Matemáticas, Biología, Inglés e Historia (solo la unidad 9)
-  await expect(page.locator(".rescard")).toHaveCount(4);
+  // Tienen resumen Matemáticas, Biología, Inglés, Historia (solo la unidad 9) y Tecnología
+  await expect(page.locator(".rescard")).toHaveCount(5);
   await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(1);
   await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
 
@@ -365,7 +365,7 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   expect(errors).toEqual([]);
 });
 
-for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9], ["Unit 2: My week", 9], ["Unidad 9: Las primeras civilizaciones", 11]] as const) {
+for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9], ["Unit 2: My week", 9], ["Unidad 9: Las primeras civilizaciones", 11], ["Unidad 4: Los materiales tecnológicos", 10]] as const) {
   test(`el resumen de ${unidad} se ve bien a 400 px, sin scroll horizontal`, async ({ page }) => {
     await page.setViewportSize({ width: 400, height: 800 });
     await page.goto("/");
@@ -619,5 +619,83 @@ test("resumen de Historia U9: escrituras, etapas, Hammurabi, Nilo, faraón, pir�
   await page.locator(".pips button").nth(1).click();
   await page.getByRole("button", { name: "🐊 Egipte" }).click();
   await expect(page.locator("#cout")).toContainText("Nil");
+  expect(errors).toEqual([]);
+});
+
+test("resumen de Tecnología U4: cadena, grupos, propiedades, madera, derivados, metales, carbono y reto", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Ver el resumen de Unidad 4: Los materiales tecnológicos" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unidad 4: Los materiales tecnológicos");
+  const count = page.locator(".pres-count");
+  const next = () => page.locator("#next").click();
+  await expect(count).toHaveText("1 / 10");
+
+  // 1. La cadena sale paso a paso y los grupos con su ficha
+  await next();
+  await expect(page.locator("#cadena li")).toHaveCount(0);
+  for (let k = 0; k < 4; k++) await page.locator("#cpaso").click();
+  await expect(page.locator("#cadena li")).toHaveCount(4);
+  await expect(page.locator("#cadena li.warn")).toContainText("papel");
+  await expect(page.locator("#cpaso")).toBeDisabled();
+  await page.getByRole("button", { name: "🥤 Plásticos" }).click();
+  await expect(page.locator("#gout")).toContainText("caucho, látex");
+  // 2a. Si quiero construir… y las parejas mecánicas
+  await next();
+  await page.locator('#construir [data-k="1"]').click();
+  await expect(page.locator('#construir [data-k="1"]')).toContainText("ligero");
+  await page.getByRole("button", { name: "🏌️ Tenaz o frágil" }).click();
+  await expect(page.locator("#pout")).toContainText("palo de golf");
+  // 2b. Sensoriales y físicas
+  await next();
+  await page.getByRole("button", { name: "🔊 Sonido" }).click();
+  await expect(page.locator("#fout")).toContainText("el corcho");
+  // 3. La madera: 7 pasos, uno a uno
+  await next();
+  for (let k = 0; k < 7; k++) await page.locator("#mpaso").click();
+  await expect(page.locator("#msteps li")).toHaveCount(7);
+  await expect(page.locator("#mpaso")).toBeDisabled();
+  await page.getByRole("button", { name: "🌳 Duras" }).click();
+  await expect(page.locator("#tout")).toContainText("hoja caduca");
+  // 4. Derivados y verdadero o falso
+  await next();
+  await page.getByRole("button", { name: "🍾 Corcho" }).click();
+  await expect(page.locator("#dout")).toContainText("alcornoque");
+  await page.locator('#vf [data-v="1"]').click();
+  await expect(page.locator("#vfc")).toHaveClass(/\bok\b/);
+  // 5. No férricos
+  await next();
+  await page.getByRole("button", { name: "🪣 Cinc" }).click();
+  await expect(page.locator("#nout")).toContainText("blanco azulado");
+  await page.locator('#mineral [data-k="1"]').click();
+  await expect(page.locator('#mineral [data-k="1"]')).toContainText("útil");
+  // 6. La barra del carbono: hierro, acero, fundición
+  await next();
+  const barra = page.locator("#carbono");
+  await barra.fill("0.05");
+  await expect(page.locator("#fout")).toContainText("Hierro");
+  await barra.fill("1");
+  await expect(page.locator("#fout")).toContainText("Acero");
+  await expect(page.locator("#cval")).toHaveText("1\u00a0%");
+  await barra.fill("4");
+  await expect(page.locator("#fout")).toContainText("Fundición");
+  // Mini-reto: falla la primera y acierta todas
+  await next();
+  const resp = ["1", "0", "1", "0", "1", "0", "1", "0", "0", "1", "1", "0"];
+  for (const [k, v] of resp.entries()) {
+    if (k === 0) {
+      await page.locator('[data-a="0"]').click();
+      await expect(page.locator("#rout")).toContainText("Casi");
+    }
+    await page.locator(`[data-a="${v}"]`).click();
+    await expect(page.locator("#rout")).toContainText("¡Eso es!");
+    await page.getByRole("button", { name: "Siguiente →" }).first().click();
+  }
+  await expect(page.locator(".reto-q")).toContainText("11 de 12 a la primera");
+  await next();
+  await expect(count).toHaveText("10 / 10");
+  await page.getByRole("button", { name: "¡A jugar!" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Carrera de los materiales");
   expect(errors).toEqual([]);
 });

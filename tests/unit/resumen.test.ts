@@ -3,6 +3,7 @@ import { loadContent } from "../../src/data/load";
 import { EJEMPLOS_MCD, EJEMPLOS_MCM, PAREJAS_DUELO, RETO, resultado } from "../../src/ui/resumen/datos-divisibilidad";
 import * as C from "../../src/ui/resumen/datos-civilizaciones";
 import * as G from "../../src/ui/resumen/datos-geosfera";
+import * as M from "../../src/ui/resumen/datos-materiales";
 import * as W from "../../src/ui/resumen/datos-myweek";
 import { digitChain, factorize, fmtFactors, gcd, gcdFactors, lcm, lcmFactors, TRUCOS } from "../../src/ui/resumen/mates";
 
@@ -273,5 +274,57 @@ describe("presentación de Historia U9 (Las primeras civilizaciones)", () => {
   it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
     const u9 = loadContent({ quiet: true }).subjects.find((s) => s.id === "historia")?.units.find((u) => u.id === "u09-primeras-civilizaciones");
     expect(u9?.temas.map((t) => t.id)).toEqual(["escritura", "mesopotamia", "vida", "nilo", "sociedad", "dioses"]);
+  });
+});
+
+describe("presentación de Tecnología U4 (Los materiales tecnológicos)", () => {
+  it("la cadena del libro (tronco → madera → mesita) y los 5 grupos de materiales (pp. 116-117)", () => {
+    expect(M.CADENA.map(([, x]) => x).join(" ")).toMatch(/tronco[\s\S]*madera[\s\S]*mesita de noche/);
+    expect(M.GRUPOS.map((g) => g.nombre)).toEqual(["Maderas", "Metales", "Plásticos", "Textiles", "Construcción"]);
+  });
+
+  it("propiedades: 4 parejas mecánicas y conductores/aislantes del libro (p. 119)", () => {
+    expect(M.PAREJAS.map((p) => [p.a.nombre, p.b.nombre])).toEqual([["Duro", "Blando"], ["Tenaz", "Frágil"], ["Elástico", "Plástico"], ["Maleable", "Dúctil"]]);
+    expect(M.FISICAS.map((f) => [f.conductor, f.aislante])).toEqual([["el cobre", "los plásticos"], ["los metales (se calientan fácilmente)", "la madera"], ["el cristal", "el corcho"]]);
+  });
+
+  it("la madera: 7 pasos, de la tala a los acabados; blandas de hoja perenne y duras de hoja caduca (p. 120)", () => {
+    expect(M.PASOS_MADERA).toHaveLength(7);
+    expect(M.PASOS_MADERA[0][1]).toBe("Tala");
+    expect(M.PASOS_MADERA[4][1]).toBe("Secado");
+    expect(M.TIPOS_MADERA.map((m) => m.hoja)).toEqual(["hoja perenne", "hoja caduca"]);
+  });
+
+  it("derivados de la madera y verdadero o falso con las dos respuestas (p. 121)", () => {
+    expect(M.DERIVADOS.map((d) => d.nombre)).toEqual(["Contrachapado", "Aglomerado", "Papel", "Cartón", "Corcho"]);
+    expect(M.AFIRMACIONES.some((a) => a.verdad) && M.AFIRMACIONES.some((a) => !a.verdad)).toBe(true);
+  });
+
+  it("los no férricos por su color (actividad 17): cobre rojizo, aluminio blanco, cinc blanco azulado, estaño plateado", () => {
+    const color = Object.fromEntries(M.NO_FERRICOS.map((m) => [m.nombre, m.color]));
+    expect(color).toEqual({ Cobre: "rojizo", Estaño: "plateado", Aluminio: "blanco", Cinc: "blanco azulado" });
+  });
+
+  it("férricos según el carbono: hierro < 0,1 %, acero 0,1-2 %, fundición 2-6,67 % (p. 123)", () => {
+    expect(M.ferricoDe(0)?.nombre).toBe("Hierro");
+    expect(M.ferricoDe(0.05)?.nombre).toBe("Hierro");
+    expect(M.ferricoDe(0.1)?.nombre).toBe("Acero");
+    expect(M.ferricoDe(1.95)?.nombre).toBe("Acero");
+    expect(M.ferricoDe(2)?.nombre).toBe("Acero");
+    expect(M.ferricoDe(2.05)?.nombre).toBe("Fundición");
+    expect(M.ferricoDe(6.65)?.nombre).toBe("Fundición");
+    expect(M.ferricoDe(7)).toBeUndefined();
+    for (let k = 1; k < M.FERRICOS.length; k++) expect(M.FERRICOS[k].desde).toBe(M.FERRICOS[k - 1].hasta);
+  });
+
+  it("el mini-reto tiene 6 naturales y 6 transformados, sin repetir", () => {
+    expect(M.RETO.filter((r) => r.natural)).toHaveLength(6);
+    expect(M.RETO.filter((r) => !r.natural)).toHaveLength(6);
+    expect(new Set(M.RETO.map((r) => r.cosa)).size).toBe(M.RETO.length);
+  });
+
+  it("la presentación es de una unidad que existe y tiene los temas que usa", () => {
+    const u4 = loadContent({ quiet: true }).subjects.find((s) => s.id === "tecnologia")?.units.find((u) => u.id === "u04-materiales");
+    expect(u4?.temas.map((t) => t.id)).toEqual(["materiales", "propiedades", "madera", "derivados", "nofericos", "fericos"]);
   });
 });

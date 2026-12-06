@@ -69,6 +69,22 @@ describe("contenido real", () => {
       expect(q.fuente, q.id).toMatch(/^Libro, pp?\. \d/);
     }
   });
+
+  it("Tecnología, unidad 4: solo castellano, 10 preguntas por color, de los cuatro tipos, todas del libro", () => {
+    const tec = content.subjects.find((s) => s.id === "tecnologia")!;
+    expect(tec.solo_castellano).toBe(true);
+    const u4 = tec.units.find((u) => u.id === "u04-materiales")!;
+    expect(u4.temas.map((t) => t.id)).toEqual(["materiales", "propiedades", "madera", "derivados", "nofericos", "fericos"]);
+    for (const t of u4.temas) expect(u4.preguntas.filter((q) => q.tema === t.id)).toHaveLength(10);
+    expect(u4.preguntas.map((q) => q.id)).toEqual(
+      Array.from({ length: 60 }, (_, i) => "tec-u04-" + String(i + 1).padStart(3, "0")),
+    );
+    expect(new Set(u4.preguntas.map((q) => q.tipo))).toEqual(new Set(["multiple", "verdadero_falso", "numerica", "ordenar"]));
+    for (const q of u4.preguntas) {
+      expect(q.verificada, q.id).toBe(true);
+      expect(q.fuente, q.id).toMatch(/^Libro, pp?\. 1(1[6-9]|2[0-3])$/);
+    }
+  });
 });
 
 /* ---------- Validación con contenido inventado ---------- */

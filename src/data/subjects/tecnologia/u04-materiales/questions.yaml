@@ -1,0 +1,641 @@
+# Tecnología · Unidad 4 · Los materiales tecnológicos y su impacto ambiental (libro, págs. 116-123)
+# 10 preguntas por tema. Todo sale de las fotos del libro (págs. 116-123).
+# Solo en castellano (el libro está en castellano).
+# Las actividades de «busca información» (5 y 19) se han dejado fuera: sus respuestas no están en el libro.
+# Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
+
+# ---------- 1. Materias primas y materiales (págs. 116-117) ----------
+- id: tec-u04-001
+  tema: materiales
+  tipo: multiple
+  pregunta: "¿Qué es una materia prima?"
+  correcta: "Lo que se obtiene directamente de la naturaleza"
+  incorrectas:
+    - "Un material que se obtiene tratando otro material"
+    - "Un objeto ya construido"
+    - "Un material fabricado a partir del petróleo"
+  explicacion: "Las materias primas se obtienen directamente de la naturaleza: la lana (de las ovejas), la madera (del tronco de los árboles) o el mármol (un mineral)."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+- id: tec-u04-002
+  tema: materiales
+  tipo: multiple
+  pregunta: "El plástico que se obtiene a partir del petróleo es un material…"
+  correcta: "Transformado"
+  incorrectas: ["Natural", "Textil", "Biodegradable"]
+  explicacion: "Tratando los materiales naturales se obtienen los <b>materiales transformados</b>: del petróleo, el plástico; de la madera, el papel."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+- id: tec-u04-003
+  tema: materiales
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Los materiales de uso técnico pueden ser tanto naturales como transformados."
+  explicacion: "Sí. Son los materiales que se usan para construir objetos, y pueden ser naturales (madera, lana…) o transformados (papel, plástico…)."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+- id: tec-u04-004
+  tema: materiales
+  tipo: ordenar
+  pregunta: "Ordena el ejemplo del libro: de la materia prima al producto"
+  elementos: ["Tronco de árbol", "Madera", "Mesita de noche"]
+  explicacion: "Materia prima (tronco de árbol) → material (madera) → producto (mesita de noche)."
+  fuente: "Libro, p. 117"
+  verificada: true
+
+- id: tec-u04-005
+  tema: materiales
+  tipo: multiple
+  pregunta: "¿Cuál de estos es un plástico natural?"
+  correcta: "El caucho"
+  incorrectas: ["El PVC", "La melamina", "La silicona"]
+  explicacion: "Plásticos naturales: caucho y látex. El PVC, la melamina, la silicona y el nailon son transformados del petróleo."
+  fuente: "Libro, p. 117"
+  verificada: true
+
+- id: tec-u04-006
+  tema: materiales
+  tipo: multiple
+  pregunta: "¿A qué grupo de materiales pertenece la licra?"
+  correcta: "Materiales textiles"
+  incorrectas: ["Maderas", "Metales", "Materiales de construcción"]
+  explicacion: "La licra es un material textil transformado, como el nailon, el rayón o el poliéster. Textiles naturales: lana, seda, algodón, cáñamo, lino."
+  fuente: "Libro, p. 117"
+  verificada: true
+
+- id: tec-u04-007
+  tema: materiales
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "El latón, el bronce y el acero son metales puros."
+  explicacion: "No: son <b>aleaciones</b>. Metales son el hierro, la plata, el aluminio, el oro o el cobre."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+- id: tec-u04-008
+  tema: materiales
+  tipo: multiple
+  pregunta: "¿Cuál de estos es un material de construcción natural?"
+  correcta: "La pizarra"
+  incorrectas: ["El hormigón", "El cemento", "El ladrillo"]
+  explicacion: "Naturales: mármol, pizarra, arcilla, yeso. Transformados: vidrio, cemento, hormigón, ladrillos, azulejos."
+  fuente: "Libro, p. 117"
+  verificada: true
+
+- id: tec-u04-009
+  tema: materiales
+  tipo: numerica
+  respuesta: 5
+  pregunta: "¿En cuántos grupos clasifica el libro los materiales de uso técnico?"
+  explicacion: "Cinco: maderas, metales, plásticos, materiales textiles y materiales de construcción."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+- id: tec-u04-010
+  tema: materiales
+  tipo: multiple
+  pregunta: "¿Qué se hace con la lana para convertirla de materia prima en material natural?"
+  correcta: "Se esquila a las ovejas y se lava la lana"
+  incorrectas:
+    - "Se mezcla con petróleo"
+    - "Se funde en un horno"
+    - "Se prensa con cola"
+  explicacion: "Las materias primas se acondicionan para obtener materiales naturales: se esquila a las ovejas y se lava la lana; se limpian y cortan los troncos."
+  fuente: "Libro, p. 116"
+  verificada: true
+
+# ---------- 2. Las propiedades de los materiales (págs. 118-119) ----------
+- id: tec-u04-011
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Si quiero construir un avión o un helicóptero, ¿qué material buscaré?"
+  correcta: "Uno ligero"
+  incorrectas: ["Uno agradable a la vista", "Uno transparente", "Uno blando"]
+  explicacion: "Avión o helicóptero → <b>ligero</b>. Presa, puente o cama → resistente. Escultura → agradable a la vista. Juguete → no tóxico."
+  fuente: "Libro, p. 118"
+  verificada: true
+
+- id: tec-u04-012
+  tema: propiedades
+  tipo: multiple
+  pregunta: "El color, el tacto, la textura, el brillo y la transparencia son propiedades…"
+  correcta: "Sensoriales"
+  incorrectas: ["Mecánicas", "Físicas", "Químicas"]
+  explicacion: "Las propiedades <b>sensoriales</b> tienen relación con nuestros sentidos."
+  fuente: "Libro, p. 118"
+  verificada: true
+
+- id: tec-u04-013
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Un material que se raya fácilmente, como la plastilina, es…"
+  correcta: "Blando"
+  incorrectas: ["Frágil", "Plástico", "Dúctil"]
+  explicacion: "<b>Blando</b>: se raya fácilmente (plastilina). Lo contrario es <b>duro</b>: difícil de rayar (diamante)."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-014
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Un material que aguanta fácilmente los golpes, como un palo de golf, es…"
+  correcta: "Tenaz"
+  incorrectas: ["Duro", "Elástico", "Maleable"]
+  explicacion: "<b>Tenaz</b>: aguanta los golpes. Lo contrario es <b>frágil</b>: no resiste los golpes (diamante, cristal)."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-015
+  tema: propiedades
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "El diamante es un material duro, pero también frágil."
+  explicacion: "Sí: es difícil de rayar (duro), pero no resiste los golpes (frágil). El libro lo pone como ejemplo de las dos cosas."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-016
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Un material que se puede extender fácilmente formando hilos, como el nailon, es…"
+  correcta: "Dúctil"
+  incorrectas: ["Maleable", "Elástico", "Tenaz"]
+  explicacion: "<b>Dúctil</b> = hilos (nailon). <b>Maleable</b> = láminas (oro)."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-017
+  tema: propiedades
+  tipo: multiple
+  pregunta: "¿Qué material pone el libro como ejemplo de material maleable (se extiende en láminas)?"
+  correcta: "El oro"
+  incorrectas: ["La plastilina", "La goma", "El corcho"]
+  explicacion: "Maleable: se puede extender fácilmente en láminas, como el oro."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-018
+  tema: propiedades
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "Una goma es un material plástico, porque se queda deformada después de estirarla."
+  explicacion: "No: la goma es <b>elástica</b>, recupera su forma. Plástico es el que sigue deformado, como la arcilla."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-019
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Según el libro, ¿qué material es un buen aislante sonoro?"
+  correcta: "El corcho"
+  incorrectas: ["El cristal", "El cobre", "El aluminio"]
+  explicacion: "Los aislantes sonoros evitan que el sonido se propague, como el corcho. El cristal, en cambio, es conductor sonoro."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+- id: tec-u04-020
+  tema: propiedades
+  tipo: multiple
+  pregunta: "Las propiedades físicas tienen que ver con la respuesta de los materiales ante…"
+  correcta: "La electricidad, el magnetismo y la temperatura"
+  incorrectas:
+    - "Las fuerzas que actúan sobre ellos"
+    - "Nuestros sentidos"
+    - "La toxicidad y el reciclado"
+  explicacion: "Físicas: electricidad, magnetismo, temperatura. Las mecánicas son ante las fuerzas; las sensoriales, con los sentidos; toxicidad y reciclado son propiedades ecológicas."
+  fuente: "Libro, p. 119"
+  verificada: true
+
+# ---------- 3. La madera (pág. 120) ----------
+- id: tec-u04-021
+  tema: madera
+  tipo: multiple
+  pregunta: "¿Qué es la madera?"
+  correcta: "La parte sólida y rígida que está bajo la corteza de los troncos"
+  incorrectas:
+    - "La corteza de los árboles"
+    - "Una pasta de fibras vegetales"
+    - "Virutas mezcladas con cola"
+  explicacion: "La madera es la parte sólida y rígida que se encuentra bajo la corteza de los troncos de los árboles."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-022
+  tema: madera
+  tipo: ordenar
+  pregunta: "Ordena estos pasos de la obtención de la madera"
+  elementos:
+    - "Tala"
+    - "Transporte al aserradero"
+    - "Aserrado según el uso final"
+    - "Secado"
+    - "Limpieza, cepillado y lijado"
+    - "Tratamientos y acabados"
+  explicacion: "1 Tala · 2 Quitar corteza y ramas · 3 Transporte al aserradero · 4 Aserrado · 5 Secado · 6 Limpieza, cepillado y lijado · 7 Tratamientos y acabados."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-023
+  tema: madera
+  tipo: numerica
+  respuesta: 7
+  pregunta: "¿Cuántos pasos tiene la obtención de la madera en el esquema del libro?"
+  explicacion: "Siete: tala, quitar corteza y ramas, transporte al aserradero, aserrado, secado, limpieza (cepillado y lijado) y tratamientos y acabados."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-024
+  tema: madera
+  tipo: multiple
+  pregunta: "¿Qué es la carcoma?"
+  correcta: "Un insecto que se alimenta de la madera"
+  incorrectas:
+    - "Un barniz que protege la madera"
+    - "Una máquina del aserradero"
+    - "Un tipo de madera dura"
+  explicacion: "La carcoma es un insecto que se alimenta de la madera y la destruye si no se protege con productos químicos."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-025
+  tema: madera
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "La madera es buena conductora de la electricidad."
+  explicacion: "No: es <b>aislante</b> del calor y de la electricidad. Eso sí, es conductora del sonido."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-026
+  tema: madera
+  tipo: multiple
+  pregunta: "¿Cuál de estas es una madera blanda?"
+  correcta: "El pino"
+  incorrectas: ["El roble", "El haya", "El castaño"]
+  explicacion: "Blandas (hoja perenne): pino, abeto, chopo. Duras (hoja caduca): roble, haya, castaño."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-027
+  tema: madera
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Las maderas duras son más caras y difíciles de trabajar, pero sus acabados son de mayor calidad."
+  explicacion: "Sí. Proceden de árboles de hoja caduca, como el roble, el haya o el castaño."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-028
+  tema: madera
+  tipo: multiple
+  pregunta: "¿Por qué la madera se hincha y se curva en ambientes húmedos?"
+  correcta: "Porque es porosa y absorbe agua"
+  incorrectas:
+    - "Porque es conductora del sonido"
+    - "Porque es tenaz"
+    - "Porque es aislante del calor"
+  explicacion: "Ser porosa la hace ligera, pero con humedad absorbe agua y puede hincharse y curvarse (y si está demasiado seca, se contrae)."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-029
+  tema: madera
+  tipo: multiple
+  pregunta: "La madera arde fácilmente. ¿Qué se usa para protegerla de un incendio?"
+  correcta: "Barnices y pinturas especiales que la hacen ignífuga"
+  incorrectas:
+    - "Una capa de cinc"
+    - "Mojarla con agua antes de usarla"
+    - "Mezclarla con virutas y cola"
+  explicacion: "En el mercado hay barnices y pinturas especiales que hacen que la madera sea impermeable o ignífuga."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+- id: tec-u04-030
+  tema: madera
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Las maderas blandas, como el pino o el abeto, son baratas y muy fáciles de trabajar."
+  explicacion: "Sí: además son de calidad uniforme. Proceden de árboles de hoja perenne."
+  fuente: "Libro, p. 120"
+  verificada: true
+
+# ---------- 4. Derivados de la madera (pág. 121) ----------
+- id: tec-u04-031
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Qué derivado de la madera está formado por un número impar de chapas finas con las vetas en sentidos alternados?"
+  correcta: "El contrachapado"
+  incorrectas: ["El aglomerado", "El cartón", "El corcho"]
+  explicacion: "El contrachapado tiene chapas finas en número impar, con las vetas alternadas y pegadas con cola. Es resistente y muy uniforme."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-032
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Cómo se obtiene el aglomerado?"
+  correcta: "Con virutas mezcladas con cola y prensadas"
+  incorrectas:
+    - "Con chapas finas pegadas con cola"
+    - "Con la corteza del alcornoque"
+    - "Con capas de papel comprimidas en húmedo"
+  explicacion: "Aglomerado: virutas + cola, prensadas. Puede ir recubierto de una lámina de plástico, como las mesas de los institutos."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-033
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿De dónde se obtiene el corcho?"
+  correcta: "De la corteza del alcornoque"
+  incorrectas: ["Del tronco del pino", "Del petróleo", "De las virutas del aserradero"]
+  explicacion: "El corcho se obtiene de la corteza del alcornoque."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-034
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Cómo se fabrica el cartón?"
+  correcta: "Con capas de papel comprimidas en húmedo"
+  incorrectas:
+    - "Con virutas mezcladas con cola"
+    - "Con chapas finas de madera"
+    - "Con la corteza del alcornoque"
+  explicacion: "El cartón es un conjunto de capas de papel al que se da grosor y consistencia comprimiéndolas en húmedo."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-035
+  tema: derivados
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "El papel es un material muy resistente que no se rompe con facilidad."
+  explicacion: "Al revés: es muy poco resistente y se rompe con facilidad, pero es fácil de cortar, pegar y doblar."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-036
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Qué propiedades tiene el corcho?"
+  correcta: "Es ligero, impermeable y muy buen aislante"
+  incorrectas:
+    - "Es pesado y buen conductor del sonido"
+    - "Es duro, frágil y conductor de la electricidad"
+    - "Es transparente y conductor del calor"
+  explicacion: "El corcho es ligero, impermeable y muy buen aislante de la electricidad, el calor y el sonido."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-037
+  tema: derivados
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "La madera es biodegradable: se descompone en condiciones ambientales normales."
+  explicacion: "Sí. Por eso se considera un material respetuoso con el medio ambiente."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-038
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Qué produce la tala indiscriminada de árboles?"
+  correcta: "Deforestación y erosión de los suelos"
+  incorrectas: ["La carcoma", "La oxidación de los metales", "Que el papel sea más resistente"]
+  explicacion: "La tala indiscriminada produce deforestación, erosión de los suelos y desequilibrios en los ecosistemas."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-039
+  tema: derivados
+  tipo: multiple
+  pregunta: "¿Por qué en el taller se trabaja mucho con derivados de la madera?"
+  correcta: "Porque son más económicos y versátiles"
+  incorrectas:
+    - "Porque son conductores de la electricidad"
+    - "Porque no se pueden cortar"
+    - "Porque son más pesados"
+  explicacion: "Los derivados de la madera son más económicos y más versátiles para nuestros proyectos."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+- id: tec-u04-040
+  tema: derivados
+  tipo: multiple
+  pregunta: "Según el libro, ¿cómo podemos reutilizar el papel?"
+  correcta: "Usándolo por las dos caras"
+  incorrectas:
+    - "Quemándolo como combustible"
+    - "Usando siempre hojas nuevas"
+    - "Recubriéndolo con una capa de cinc"
+  explicacion: "Si ya está usado por una cara, la otra sirve de borrador, para prácticas, para imprimir cosas poco importantes o para dibujar."
+  fuente: "Libro, p. 121"
+  verificada: true
+
+# ---------- 5. Los metales no férricos (pág. 122) ----------
+- id: tec-u04-041
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Qué metal es rojizo, muy buen conductor y está en el interior de los cables?"
+  correcta: "El cobre"
+  incorrectas: ["El estaño", "El aluminio", "El cinc"]
+  explicacion: "El cobre es rojizo y brillante. Se usa en cables, conducciones de agua y gas y bobinados de motores."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-042
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Qué metal se usa en bobinas como material de aporte en la soldadura blanda?"
+  correcta: "El estaño"
+  incorrectas: ["El cobre", "El aluminio", "El titanio"]
+  explicacion: "El estaño es plateado, brillante, muy dúctil y maleable, y muy resistente a la corrosión. En caliente se vuelve líquido."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-043
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Qué metal se usa para envases de alimentos porque es muy ligero y no tóxico?"
+  correcta: "El aluminio"
+  incorrectas: ["El cinc", "El estaño", "El hierro"]
+  explicacion: "El aluminio es blanco, brillante, barato, fácil de reciclar, muy ligero, buen conductor y no tóxico."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-044
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿De qué color es el cinc?"
+  correcta: "Blanco azulado"
+  incorrectas: ["Rojizo", "Plateado", "Dorado"]
+  explicacion: "Cobre: rojizo · estaño: plateado · aluminio: blanco · cinc: blanco azulado."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-045
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Cómo se llama la parte del mineral que es útil para obtener el metal?"
+  correcta: "Mena"
+  incorrectas: ["Ganga", "Aleación", "Viruta"]
+  explicacion: "La parte útil es la <b>mena</b>; el resto del mineral es la <b>ganga</b>."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-046
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Qué es una aleación?"
+  correcta: "Una mezcla de dos o más metales, o de un metal y otros componentes no metálicos"
+  incorrectas:
+    - "La parte del mineral que no sirve"
+    - "Un metal en estado puro"
+    - "Una capa de plástico que recubre la madera"
+  explicacion: "Los metales no suelen aparecer puros, sino aleados. Una aleación puede llevar fósforo, carbono, silicio…"
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-047
+  tema: nofericos
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: "Los metales no férricos tienen sobre todo hierro en su composición."
+  explicacion: "No: los <b>no férricos</b> no contienen hierro. Los que tienen sobre todo hierro son los <b>férricos</b>."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-048
+  tema: nofericos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Los metales se dilatan y se contraen con la temperatura."
+  explicacion: "Sí. Además son duros, buenos conductores del calor, la electricidad y el sonido, se oxidan fácilmente y son fríos al tacto."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-049
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Qué metal se usa en cirugía para sustituir huesos, porque no produce rechazo?"
+  correcta: "El titanio"
+  incorrectas: ["El níquel", "El cinc", "El estaño"]
+  explicacion: "El titanio se emplea en cirugía. El oro y la plata, en joyería; el níquel, en aleaciones para acuñar monedas."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+- id: tec-u04-050
+  tema: nofericos
+  tipo: multiple
+  pregunta: "¿Para qué se usa sobre todo el cinc?"
+  correcta: "Para recubrir otros metales y protegerlos"
+  incorrectas: ["Para hacer cables", "Para hacer joyas", "Para la soldadura blanda"]
+  explicacion: "El cinc es muy resistente a la corrosión y a la oxidación, así que recubre otros metales (sobre todo el hierro y el acero) para protegerlos."
+  fuente: "Libro, p. 122"
+  verificada: true
+
+# ---------- 6. Los metales férricos y el medio ambiente (pág. 123) ----------
+- id: tec-u04-051
+  tema: fericos
+  tipo: multiple
+  pregunta: "¿Según qué se clasifican los metales férricos en hierro, acero y fundiciones?"
+  correcta: "Según el porcentaje de carbono que contienen"
+  incorrectas: ["Según su color", "Según su peso", "Según el mineral del que salen"]
+  explicacion: "Hierro: menos del 0,1 % de carbono · acero: entre el 0,1 % y el 2 % · fundición: entre el 2 % y el 6,67 %."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-052
+  tema: fericos
+  tipo: ordenar
+  pregunta: "Ordena estos metales férricos de menos a más carbono"
+  elementos: ["Hierro", "Acero", "Fundición"]
+  explicacion: "Hierro (menos del 0,1 %) → acero (0,1-2 %) → fundición (2-6,67 %)."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-053
+  tema: fericos
+  tipo: numerica
+  respuesta: 2
+  unidad: "%"
+  pregunta: "¿Qué porcentaje de carbono tiene, como máximo, el acero?"
+  explicacion: "El acero tiene entre el 0,1 % y el 2 % de carbono. Por encima del 2 % ya es fundición."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-054
+  tema: fericos
+  tipo: numerica
+  respuesta: 0.1
+  unidad: "%"
+  pregunta: "El hierro contiene un porcentaje de carbono menor del… ¿cuánto?"
+  explicacion: "El hierro tiene menos del 0,1 % de carbono. Es blando, dúctil y maleable, y se oxida fácilmente."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-055
+  tema: fericos
+  tipo: multiple
+  pregunta: "¿Qué metal férrico encontrarás en el taller en los tornillos y las tuercas?"
+  correcta: "El acero"
+  incorrectas: ["El hierro puro", "La fundición", "El estaño"]
+  explicacion: "El acero es duro, muy resistente y económico, por eso se usa mucho en la industria."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-056
+  tema: fericos
+  tipo: multiple
+  pregunta: "Las tapas de alcantarilla y las farolas se hacen de…"
+  correcta: "Fundición"
+  incorrectas: ["Hierro puro", "Aluminio", "Estaño"]
+  explicacion: "Las fundiciones son duras pero frágiles. Se usan en motores, estructuras de máquinas herramienta, tapas de alcantarilla y farolas."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-057
+  tema: fericos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "El hierro tiene pocas aplicaciones; una muy útil es fabricar imanes, por su carácter magnético."
+  explicacion: "Sí. Como tiene tan poco carbono, el hierro resulta muy frágil y tiene pocas aplicaciones, salvo los imanes."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-058
+  tema: fericos
+  tipo: multiple
+  pregunta: "¿Qué gas, responsable del efecto invernadero, se libera en gran cantidad al obtener el acero?"
+  correcta: "CO<sub>2</sub>"
+  incorrectas: ["Oxígeno", "Nitrógeno", "Helio"]
+  explicacion: "En la obtención del acero se libera mucho CO<sub>2</sub>, gas responsable del efecto invernadero."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-059
+  tema: fericos
+  tipo: multiple
+  pregunta: "¿Por qué es fácil recuperar los metales férricos de la basura?"
+  correcta: "Porque son magnéticos y se separan con imanes"
+  incorrectas:
+    - "Porque flotan en el agua"
+    - "Porque son de color rojizo"
+    - "Porque son biodegradables"
+  explicacion: "Los metales férricos son magnéticos: se localizan entre la basura con imanes, por lo que son fáciles de recuperar."
+  fuente: "Libro, p. 123"
+  verificada: true
+
+- id: tec-u04-060
+  tema: fericos
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: "Reciclar productos metálicos ahorra energía en comparación con fabricarlos a partir de los minerales."
+  explicacion: "Sí. Además, la minería y la transformación de minerales contaminan el aire y el agua y destruyen hábitats."
+  fuente: "Libro, p. 123"
+  verificada: true

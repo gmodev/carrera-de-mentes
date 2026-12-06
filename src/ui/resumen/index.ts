@@ -9,6 +9,7 @@ import { unitKey } from "../../data/keys";
 import { civilizaciones } from "./civilizaciones";
 import { divisibilidad } from "./divisibilidad";
 import { geosfera } from "./geosfera";
+import { materiales } from "./materiales";
 import { myweek } from "./myweek";
 import type { Presentacion } from "./types";
 
@@ -17,6 +18,7 @@ const PRESENTACIONES: Record<string, Presentacion> = {
   "biologia/u02-geosfera": geosfera,
   "ingles/u02-my-week": myweek,
   "historia/u09-primeras-civilizaciones": civilizaciones,
+  "tecnologia/u04-materiales": materiales,
 };
 
 export const presentacionDe = (u: Unit): Presentacion | undefined => PRESENTACIONES[unitKey(u)];
