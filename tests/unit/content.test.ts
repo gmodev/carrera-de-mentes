@@ -55,6 +55,20 @@ describe("contenido real", () => {
   it("incluye preguntas de los cuatro tipos", () => {
     expect(new Set(u8.preguntas.map((q) => q.tipo))).toEqual(new Set(["multiple", "verdadero_falso", "numerica", "ordenar"]));
   });
+
+  it("Historia, unidad 9: 12 preguntas por color, de los cuatro tipos, todas del libro", () => {
+    const u9 = historia.units.find((u) => u.id === "u09-primeras-civilizaciones")!;
+    expect(u9.temas.map((t) => t.id)).toEqual(["escritura", "mesopotamia", "vida", "nilo", "sociedad", "dioses"]);
+    for (const t of u9.temas) expect(u9.preguntas.filter((q) => q.tema === t.id)).toHaveLength(12);
+    expect(u9.preguntas.map((q) => q.id)).toEqual(
+      Array.from({ length: 72 }, (_, i) => "hist-u09-" + String(i + 1).padStart(3, "0")),
+    );
+    expect(new Set(u9.preguntas.map((q) => q.tipo))).toEqual(new Set(["multiple", "verdadero_falso", "numerica", "ordenar"]));
+    for (const q of u9.preguntas) {
+      expect(q.verificada, q.id).toBe(true);
+      expect(q.fuente, q.id).toMatch(/^Libro, pp?\. \d/);
+    }
+  });
 });
 
 /* ---------- Validación con contenido inventado ---------- */

@@ -1,0 +1,881 @@
+# Historia · Unidad 9 · El nacimiento de la escritura. Las primeras civilizaciones (libro, págs. 192-223; libro en valenciano)
+# 12 preguntas por tema. Todo sale de las fotos del libro.
+# Se han dejado fuera las actividades de «busca información» (sus respuestas no están en el libro)
+# y la fecha de la invasión extranjera del Imperio Nuevo (la pág. 203 dice «100 aC» en el texto y «1100 aC» en la línea del tiempo).
+# Esquema: src/data/schema.ts · Cómo añadir preguntas: README.md
+
+# ---------- 1. La escritura y las civilizaciones fluviales (págs. 192-195 y 216-217) ----------
+- id: hist-u09-001
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Dónde se inventó la escritura, hace más de 5.000 años?", va: "On es va inventar l'escriptura, fa més de 5.000 anys?" }
+  correcta: { es: "En Mesopotamia", va: "A Mesopotàmia" }
+  incorrectas:
+    - { es: "En China", va: "A la Xina" }
+    - { es: "En la India", va: "A l'Índia" }
+    - { es: "En Grecia", va: "A Grècia" }
+  explicacion: { es: "La escritura se inventó en Mesopotamia hace más de 5.000 años.", va: "L'escriptura es va inventar a Mesopotàmia fa més de 5.000 anys." }
+  fuente: "Libro, p. 194"
+  verificada: true
+
+- id: hist-u09-002
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Por qué se inventó la escritura?", va: "Per què es va inventar l'escriptura?" }
+  correcta: { es: "Para registrar mucha información, como los impuestos", va: "Per a registrar molta informació, com els impostos" }
+  incorrectas:
+    - { es: "Para escribir cuentos a los niños", va: "Per a escriure contes als xiquets" }
+    - { es: "Para decorar las paredes de las cuevas", va: "Per a decorar les parets de les coves" }
+    - { es: "Para hablar con pueblos lejanos", va: "Per a parlar amb pobles llunyans" }
+  explicacion: { es: "Cuando las ciudades crecieron, hubo que registrar mucha información, como los impuestos (impostos). Por eso se inventó la escritura.", va: "Quan les ciutats van créixer, va caldre registrar molta informació, com els impostos. Per això es va inventar l'escriptura." }
+  fuente: "Libro, p. 194"
+  verificada: true
+
+- id: hist-u09-003
+  tema: escritura
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "La invención de la escritura se toma como el comienzo de la historia.", va: "La invenció de l'escriptura es pren com a començament de la història." }
+  explicacion: { es: "Fue un hecho tan importante que con él empieza la historia.", va: "Va ser un fet tan transcendent que es pren com a començament de la història." }
+  fuente: "Libro, p. 194"
+  verificada: true
+
+- id: hist-u09-004
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llama la escritura de los sumerios, con signos en forma de cuña?", va: "Com es diu l'escriptura dels sumeris, amb signes en forma de falca?" }
+  correcta: { es: "Cuneiforme", va: "Cuneïforme" }
+  incorrectas:
+    - { es: "Jeroglífica", va: "Jeroglífica" }
+    - { es: "Alfabética", va: "Alfabètica" }
+    - { es: "Ideogramas", va: "Ideogrames" }
+  explicacion: { es: "Los pictogramas sumerios se volvieron signos en forma de cuña (falca): la escritura cuneiforme (cuneïforme).", va: "Els pictogrames sumeris es van convertir en signes en forma de falca: l'escriptura cuneïforme." }
+  fuente: "Libro, p. 194"
+  verificada: true
+
+- id: hist-u09-005
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Sobre qué escribían los sumerios?", va: "Sobre què escrivien els sumeris?" }
+  correcta: { es: "Sobre tablillas de barro", va: "Sobre tauletes de fang" }
+  incorrectas:
+    - { es: "Sobre hojas de papiro", va: "Sobre fulls de papir" }
+    - { es: "Sobre caparazones de tortuga", va: "Sobre closques de tortugues" }
+    - { es: "Sobre hojas de papel", va: "Sobre fulls de paper" }
+  explicacion: { es: "Grababan con una caña sobre tablillas de barro (tauletes de fang). El papiro era de Egipto.", va: "Gravaven amb una canya sobre tauletes de fang. El papir era d'Egipte." }
+  fuente: "Libro, p. 194"
+  verificada: true
+
+- id: hist-u09-006
+  tema: escritura
+  tipo: numerica
+  respuesta: 22
+  unidad: { es: "consonantes", va: "consonants" }
+  pregunta: { es: "¿Cuántas consonantes tenía el alfabeto de los fenicios?", va: "Quantes consonants tenia l'alfabet dels fenicis?" }
+  explicacion: { es: "Hacia el 1200 aC, los fenicios crearon un alfabeto de 22 consonantes. De él viene el que usamos hoy.", va: "Al voltant del 1200 aC, els fenicis van crear un alfabet de 22 consonants. La seua evolució va originar el que fem servir hui." }
+  fuente: "Libro, p. 195"
+  verificada: true
+
+- id: hist-u09-007
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Junto a qué río nació la civilización de la India?", va: "Prop de quin riu va nàixer la civilització de l'Índia?" }
+  correcta: { es: "El Indo", va: "L'Indus" }
+  incorrectas:
+    - { es: "El Nilo", va: "El Nil" }
+    - { es: "El Éufrates", va: "L'Eufrates" }
+    - { es: "El Huang He", va: "El Huang He" }
+  explicacion: { es: "Nació hacia el 2500 aC en el valle del Indo, con ciudades como Harappa y Mohenjo-daro.", va: "Va sorgir cap al 2500 aC a la vall de l'Indus, amb ciutats com Harappa i Mohenjo-daro." }
+  fuente: "Libro, pp. 194 y 217"
+  verificada: true
+
+- id: hist-u09-008
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "En la India, ¿cómo se llamaban los grupos sociales que no se mezclaban entre sí?", va: "A l'Índia, com es deien els grups socials que no es mesclaven entre si?" }
+  correcta: { es: "Castas", va: "Castes" }
+  incorrectas:
+    - { es: "Dinastías", va: "Dinasties" }
+    - { es: "Ciudades estado", va: "Ciutats estat" }
+    - { es: "Provincias", va: "Províncies" }
+  explicacion: { es: "Había cuatro castas (brahmanes, kshatriya, vaishya y shudra) y los intocables, sin casta.", va: "Hi havia quatre castes (bramans, kshatriya, vaishya i shudra) i els intocables, sense casta." }
+  fuente: "Libro, p. 217"
+  verificada: true
+
+- id: hist-u09-009
+  tema: escritura
+  tipo: ordenar
+  pregunta: { es: "Ordena estas escrituras de la más antigua a la más reciente", va: "Ordena aquestes escriptures de la més antiga a la més recent" }
+  elementos:
+    - { es: "Cuneiforme sumeria (hacia 3200 aC)", va: "Cuneïforme sumèria (cap al 3200 aC)" }
+    - { es: "Ideogramas chinos (hacia 1300 aC)", va: "Ideogrames xinesos (cap al 1300 aC)" }
+    - { es: "Alfabeto fenicio (hacia 1200 aC)", va: "Alfabet fenici (al voltant del 1200 aC)" }
+  explicacion: { es: "Cuneiforme hacia el 3200 aC, ideogramas chinos hacia el 1300 aC y alfabeto fenicio hacia el 1200 aC.", va: "Cuneïforme cap al 3200 aC, ideogrames xinesos cap al 1300 aC i alfabet fenici al voltant del 1200 aC." }
+  fuente: "Libro, pp. 194-195"
+  verificada: true
+
+- id: hist-u09-010
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Cuál NO es uno de los tres rasgos de las civilizaciones fluviales?", va: "Quin NO és un dels tres trets de les civilitzacions fluvials?" }
+  correcta: { es: "Una sociedad igualitaria", va: "Una societat igualitària" }
+  incorrectas:
+    - { es: "Un poder político fuerte", va: "Un poder polític fort" }
+    - { es: "Una sociedad muy jerarquizada", va: "Una societat molt jerarquitzada" }
+    - { es: "La construcción de grandes obras", va: "La construcció de grans obres arquitectòniques" }
+  explicacion: { es: "Eran sociedades muy jerarquizadas: una minoría privilegiada y la mayoría sometida.", va: "Eren societats molt jerarquitzades: una minoria privilegiada i la majoria sotmesa." }
+  fuente: "Libro, p. 195"
+  verificada: true
+
+- id: hist-u09-011
+  tema: escritura
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "En China, los textos más antiguos se grabaron sobre huesos de animales y caparazones de tortuga.", va: "A la Xina, els textos més antics es van gravar sobre ossos d'animals i closques de tortugues." }
+  explicacion: { es: "Usaban ideogramas: unos 10.000 signos.", va: "Utilitzaven ideogrames: uns 10.000 signes." }
+  fuente: "Libro, p. 195"
+  verificada: true
+
+- id: hist-u09-012
+  tema: escritura
+  tipo: multiple
+  pregunta: { es: "¿Quién se proclamó emperador y unificó toda China en el año 221 aC?", va: "Qui es va proclamar emperador i va unificar tota la Xina l'any 221 aC?" }
+  correcta: { es: "Qin Shi Huang", va: "Qin Shi Huang" }
+  incorrectas:
+    - { es: "Confucio", va: "Confuci" }
+    - { es: "Sargón", va: "Sargon" }
+    - { es: "Hammurabi", va: "Hammurabi" }
+  explicacion: { es: "Qin Shi Huang, fundador de la dinastía Qin. Confucio (Confuci) fue un pensador.", va: "Qin Shi Huang, fundador de la dinastia Qin. Confuci va ser un pensador." }
+  fuente: "Libro, p. 216"
+  verificada: true
+
+# ---------- 2. La historia de Mesopotamia (págs. 196-197 y 220) ----------
+- id: hist-u09-013
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Qué significa «Mesopotamia»?", va: "Què significa «Mesopotàmia»?" }
+  correcta: { es: "Tierra entre ríos", va: "Terra entre rius" }
+  incorrectas:
+    - { es: "Tierra del sol", va: "Terra del sol" }
+    - { es: "País de los faraones", va: "País dels faraons" }
+    - { es: "Ciudad de los dioses", va: "Ciutat dels déus" }
+  explicacion: { es: "Se llama así porque estaba entre dos ríos: el Tigris y el Éufrates.", va: "Rep aquest nom perquè s'estenia entre dos rius: el Tigris i l'Eufrates." }
+  fuente: "Libro, p. 196"
+  verificada: true
+
+- id: hist-u09-014
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Entre qué dos ríos estaba Mesopotamia?", va: "Entre quins dos rius estava Mesopotàmia?" }
+  correcta: { es: "El Tigris y el Éufrates", va: "El Tigris i l'Eufrates" }
+  incorrectas:
+    - { es: "El Nilo y el Jordán", va: "El Nil i el Jordà" }
+    - { es: "El Indo y el Ganges", va: "L'Indus i el Ganges" }
+    - { es: "El Huang He y el Yangtsé", va: "El Huang He i el Iang-Tse" }
+  explicacion: { es: "Mesopotamia estaba entre el Tigris y el Éufrates (Eufrates), en el Próximo Oriente.", va: "Mesopotàmia s'estenia entre el Tigris i l'Eufrates, al Pròxim Orient." }
+  fuente: "Libro, p. 196"
+  verificada: true
+
+- id: hist-u09-015
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llamaba la región del sur de Mesopotamia, donde vivían los sumerios y los acadios?", va: "Com es deia la regió del sud de Mesopotàmia, on vivien els sumeris i els accadis?" }
+  correcta: { es: "Caldea", va: "Caldea" }
+  incorrectas:
+    - { es: "Asiria", va: "Assíria" }
+    - { es: "Nubia", va: "Núbia" }
+    - { es: "Punt", va: "Punt" }
+  explicacion: { es: "Al sur estaba Caldea; al norte, Asiria (Assíria).", va: "Al sud hi havia Caldea; al nord, Assíria." }
+  fuente: "Libro, p. 196"
+  verificada: true
+
+- id: hist-u09-016
+  tema: mesopotamia
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "Asiria estaba en el sur de Mesopotamia.", va: "Assíria estava al sud de Mesopotàmia." }
+  explicacion: { es: "Asiria estaba en el norte (la habitaban los asirios). El sur era Caldea.", va: "Assíria estava al nord (habitada pels assiris). El sud era Caldea." }
+  fuente: "Libro, p. 196"
+  verificada: true
+
+- id: hist-u09-017
+  tema: mesopotamia
+  tipo: ordenar
+  pregunta: { es: "Ordena las etapas de la historia de Mesopotamia", va: "Ordena les etapes de la història de Mesopotàmia" }
+  elementos:
+    - { es: "Período sumerio", va: "Període sumeri" }
+    - { es: "Imperio acadio", va: "Imperi accadi" }
+    - { es: "Imperio babilónico", va: "Imperi babilònic" }
+    - { es: "Imperio asirio", va: "Imperi assiri" }
+    - { es: "Imperio neobabilónico", va: "Imperi neobabilònic" }
+  explicacion: { es: "Sumerio (3000 aC), acadio (2300 aC), babilónico (1800 aC), asirio (1356 aC) y neobabilónico (612-539 aC).", va: "Sumeri (3000 aC), accadi (2300 aC), babilònic (1800 aC), assiri (1356 aC) i neobabilònic (612-539 aC)." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+- id: hist-u09-018
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Qué rey de los acadios invadió las ciudades sumerias hacia el 2300 aC?", va: "Quin rei dels accadis va envair les ciutats sumèries cap al 2300 aC?" }
+  correcta: { es: "Sargón", va: "Sargon" }
+  incorrectas:
+    - { es: "Hammurabi", va: "Hammurabi" }
+    - { es: "Nabucodonosor II", va: "Nabucodonosor II" }
+    - { es: "Asurnasirpal II", va: "Assurnasirpal II" }
+  explicacion: { es: "Sargón (Sargon) fundó el imperio acadio.", va: "Sargon va fundar l'imperi accadi." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+- id: hist-u09-019
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Qué rey de Babilonia promulgó uno de los primeros códigos de leyes de la historia?", va: "Quin rei de Babilònia va promulgar un dels primers codis legals de la història?" }
+  correcta: { es: "Hammurabi", va: "Hammurabi" }
+  incorrectas:
+    - { es: "Sargón", va: "Sargon" }
+    - { es: "Gilgamesh", va: "Gilgamesh" }
+    - { es: "Menes", va: "Menes" }
+  explicacion: { es: "Hammurabi fundó el imperio babilónico hacia el 1800 aC y mandó grabar sus leyes en una estela.", va: "Hammurabi va fundar l'imperi babilònic cap al 1800 aC i va gravar les seues lleis en una estela." }
+  fuente: "Libro, pp. 197 y 220"
+  verificada: true
+
+- id: hist-u09-020
+  tema: mesopotamia
+  tipo: numerica
+  respuesta: 282
+  unidad: { es: "leyes", va: "lleis" }
+  pregunta: { es: "¿Cuántas leyes mandó grabar Hammurabi en una estela de basalto?", va: "Quantes lleis va gravar Hammurabi en una estela de basalt?" }
+  explicacion: { es: "282 leyes, en escritura cuneiforme. Los castigos eran iguales al delito y las penas, muy duras.", va: "282 normes o lleis, en escriptura cuneïforme. Els càstigs eren iguals al delicte i les penes, de gran duresa." }
+  fuente: "Libro, p. 220"
+  verificada: true
+
+- id: hist-u09-021
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Qué ciudad se considera la primera ciudad de la historia?", va: "Quina ciutat es considera la primera ciutat de la història?" }
+  correcta: { es: "Uruk", va: "Uruk" }
+  incorrectas:
+    - { es: "Babilonia", va: "Babilònia" }
+    - { es: "Menfis", va: "Memfis" }
+    - { es: "Tebas", va: "Tebes" }
+  explicacion: { es: "Uruk era una ciudad sumeria, en el actual Irak, junto al Éufrates.", va: "Uruk era una ciutat sumèria, a l'actual Iraq, prop de l'Eufrates." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+- id: hist-u09-022
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Por qué Uruk se considera la primera ciudad de la historia?", va: "Per què Uruk es considera la primera ciutat de la història?" }
+  correcta: { es: "Porque allí se encontraron los primeros documentos escritos", va: "Perquè s'hi van trobar els primers documents escrits" }
+  incorrectas:
+    - { es: "Porque era la ciudad más grande del mundo", va: "Perquè era la ciutat més gran del món" }
+    - { es: "Porque la fundó Hammurabi", va: "Perquè la va fundar Hammurabi" }
+    - { es: "Porque allí estaban los jardines colgantes", va: "Perquè allí hi havia els jardins penjats" }
+  explicacion: { es: "Los primeros documentos escritos conocidos se encontraron en Uruk.", va: "Els primers documents escrits coneguts es van trobar a Uruk." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+- id: hist-u09-023
+  tema: mesopotamia
+  tipo: multiple
+  pregunta: { es: "¿Quiénes invadieron Asiria y Caldea después del imperio neobabilónico?", va: "Qui va envair Assíria i Caldea després de l'imperi neobabilònic?" }
+  correcta: { es: "Los persas", va: "Els perses" }
+  incorrectas:
+    - { es: "Los egipcios", va: "Els egipcis" }
+    - { es: "Los romanos", va: "Els romans" }
+    - { es: "Los fenicios", va: "Els fenicis" }
+  explicacion: { es: "Tras Nabucodonosor II, los persas invadieron Asiria y Caldea.", va: "Després de Nabucodonosor II, els perses van envair Assíria i Caldea." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+- id: hist-u09-024
+  tema: mesopotamia
+  tipo: numerica
+  respuesta: 2300
+  unidad: { es: "aC", va: "aC" }
+  pregunta: { es: "¿Hacia qué año antes de Cristo fundaron los acadios su imperio?", va: "Cap a quin any abans de Crist van fundar els accadis el seu imperi?" }
+  explicacion: { es: "Hacia el 2300 aC, los acadios de Sargón invadieron las ciudades estado sumerias.", va: "Cap al 2300 aC, els accadis de Sargon van envair les ciutats estat sumèries." }
+  fuente: "Libro, p. 197"
+  verificada: true
+
+# ---------- 3. La vida y el arte en Mesopotamia (págs. 198-201) ----------
+- id: hist-u09-025
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "En Mesopotamia, el rey era también…", va: "A Mesopotàmia, el rei era també…" }
+  correcta: { es: "el sumo sacerdote", va: "el summe sacerdot" }
+  incorrectas:
+    - { es: "el jefe de los escribas", va: "el cap dels escribes" }
+    - { es: "un dios con cabeza de halcón", va: "un déu amb cap de falcó" }
+    - { es: "el comerciante más rico", va: "el comerciant més ric" }
+  explicacion: { es: "El rey era también el sumo sacerdote (summe sacerdot) y vivía en el palacio.", va: "El rei era també el summe sacerdot i residia al palau." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-026
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "¿Quiénes sabían leer, escribir y contar y registraban los impuestos?", va: "Qui sabia llegir, escriure i comptar i registrava els impostos?" }
+  correcta: { es: "Los escribas", va: "Els escribes" }
+  incorrectas:
+    - { es: "Los campesinos", va: "Els camperols" }
+    - { es: "Los artesanos", va: "Els artesans" }
+    - { es: "Los esclavos", va: "Els esclaus" }
+  explicacion: { es: "Los escribas (escribes) eran funcionarios: controlaban los productos y registraban los impuestos.", va: "Els escribes eren funcionaris: controlaven la qualitat dels productes i registraven els impostos." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-027
+  tema: vida
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "En Mesopotamia, las mujeres que trabajaban cobraban lo mismo que los hombres.", va: "A Mesopotàmia, les dones que treballaven cobraven el mateix que els homes." }
+  explicacion: { es: "Cobraban la mitad del salario de un hombre y necesitaban el permiso del padre o del esposo.", va: "Cobraven la meitat del salari d'un home i necessitaven el permís del pare o de l'espòs." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-028
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "Los campesinos labraban tierras del rey o de los templos. ¿Qué daban a cambio?", va: "Els camperols llauraven terres del rei o dels temples. Què lliuraven a canvi?" }
+  correcta: { es: "Una parte de la cosecha", va: "Una part de la collita" }
+  incorrectas:
+    - { es: "Monedas de oro", va: "Monedes d'or" }
+    - { es: "Tablillas escritas", va: "Tauletes escrites" }
+    - { es: "Nada, las tierras eran suyas", va: "Res, les terres eren seues" }
+  explicacion: { es: "Las tierras eran del rey o de los templos; los campesinos (camperols) entregaban parte de la cosecha.", va: "Les terres pertanyien al rei o als temples; els camperols en lliuraven una part de la collita." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-029
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "En Mesopotamia, Ishtar era la diosa…", va: "A Mesopotàmia, Ishtar era la deessa…" }
+  correcta: { es: "de la guerra y el amor", va: "de la guerra i l'amor" }
+  incorrectas:
+    - { es: "del cielo", va: "del cel" }
+    - { es: "del viento", va: "del vent" }
+    - { es: "de los muertos", va: "dels morts" }
+  explicacion: { es: "Anu era el dios del cielo; Ishtar, la diosa de la guerra y el amor; Enlil, el dios del viento.", va: "Anu era el déu del cel; Ishtar, la deessa de la guerra i l'amor; Enlil, el déu del vent." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-030
+  tema: vida
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Cada ciudad estado mesopotámica tenía un dios protector, y el templo era su casa.", va: "Cada ciutat estat mesopotàmica tenia una divinitat protectora, i el temple era la seua llar." }
+  explicacion: { es: "Eran politeístas (politeistes). En el templo se hacían las ceremonias en honor del dios.", va: "Eren politeistes. Al temple s'organitzaven les cerimònies en honor de la divinitat." }
+  fuente: "Libro, p. 198"
+  verificada: true
+
+- id: hist-u09-031
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "¿Qué dos elementos de la arquitectura inventaron los mesopotámicos?", va: "Quins dos elements arquitectònics van inventar els mesopotàmics?" }
+  correcta: { es: "El arco y la bóveda", va: "L'arc i la volta" }
+  incorrectas:
+    - { es: "La pirámide y el obelisco", va: "La piràmide i l'obelisc" }
+    - { es: "El pilono y la esfinge", va: "El piló i l'esfinx" }
+    - { es: "La columna y la mastaba", va: "La columna i la mastaba" }
+  explicacion: { es: "El arco (arc) y la bóveda (volta) fueron inventados por esta civilización.", va: "L'arc i la volta són dos elements arquitectònics inventats per aquesta civilització." }
+  fuente: "Libro, p. 199"
+  verificada: true
+
+- id: hist-u09-032
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "¿Por qué quedan pocos restos de los edificios mesopotámicos?", va: "Per què es conserven poques restes dels edificis mesopotàmics?" }
+  correcta: { es: "Porque se construían con adobe y ladrillo", va: "Perquè es construïen amb atovó i rajola" }
+  incorrectas:
+    - { es: "Porque eran de madera y se quemaron", va: "Perquè eren de fusta i es van cremar" }
+    - { es: "Porque eran muy pequeños", va: "Perquè eren molt menuts" }
+    - { es: "Porque se los llevó el Nilo", va: "Perquè se'ls va endur el Nil" }
+  explicacion: { es: "Construían con adobe (atovó) y ladrillo (rajola), materiales que se conservan mal.", va: "Construïen amb atovó i rajola, per això se'n conserven poques restes." }
+  fuente: "Libro, p. 199"
+  verificada: true
+
+- id: hist-u09-033
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "¿Qué era un zigurat?", va: "Què era un zigurat?" }
+  correcta: { es: "Una enorme torre escalonada junto a los templos", va: "Una enorme torre escalonada prop dels temples" }
+  incorrectas:
+    - { es: "La tumba de un faraón", va: "La tomba d'un faraó" }
+    - { es: "Un mercado junto al río", va: "Un mercat prop del riu" }
+    - { es: "Una tablilla de barro con leyes", va: "Una tauleta de fang amb lleis" }
+  explicacion: { es: "Seguramente se usaba como observatorio astronómico, lugar de culto o centro de adivinación.", va: "Probablement s'utilitzava com a observatori astronòmic, lloc de culte o centre d'endevinació." }
+  fuente: "Libro, p. 199"
+  verificada: true
+
+- id: hist-u09-034
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "¿Por qué los edificios mesopotámicos se levantaban sobre plataformas o terrazas?", va: "Per què els edificis mesopotàmics s'alçaven sobre plataformes o terrasses?" }
+  correcta: { es: "Para protegerlos de las inundaciones", va: "Per a protegir-los de les inundacions" }
+  incorrectas:
+    - { es: "Para verlos desde el mar", va: "Per a veure'ls des de la mar" }
+    - { es: "Para que no entraran los animales", va: "Perquè no entraren els animals" }
+    - { es: "Para enterrar debajo a los reyes", va: "Per a enterrar-hi davall els reis" }
+  explicacion: { es: "Las plataformas o terrazas protegían los edificios de las inundaciones.", va: "Les plataformes o terrasses protegien els edificis de les inundacions." }
+  fuente: "Libro, p. 199"
+  verificada: true
+
+- id: hist-u09-035
+  tema: vida
+  tipo: multiple
+  pregunta: { es: "La puerta más famosa de Babilonia, cubierta de ladrillos vidriados azules, estaba dedicada a…", va: "La porta més famosa de Babilònia, coberta amb rajoles vidriades blaves, estava consagrada a…" }
+  correcta: { es: "la diosa Ishtar", va: "la deessa Ishtar" }
+  incorrectas:
+    - { es: "el dios Ra", va: "el déu Ra" }
+    - { es: "el rey Hammurabi", va: "el rei Hammurabi" }
+    - { es: "la diosa Isis", va: "la deessa Isis" }
+  explicacion: { es: "Es la puerta de Ishtar. Babilonia vivió su esplendor con Nabucodonosor II (604-562 aC).", va: "És la porta d'Ishtar. Babilònia va assolir l'esplendor amb Nabucodonosor II (604-562 aC)." }
+  fuente: "Libro, p. 200"
+  verificada: true
+
+- id: hist-u09-036
+  tema: vida
+  tipo: numerica
+  respuesta: 60
+  unidad: { es: "m", va: "m" }
+  pregunta: { es: "¿Cuántos metros de altura se cree que llegó a tener el zigurat Etemenanki de Babilonia?", va: "Quants metres d'alçària es pensa que va arribar a tindre el zigurat Etemenanki de Babilònia?" }
+  explicacion: { es: "Unos 60 metros. Arriba había un templo dedicado al dios Marduk.", va: "Uns 60 metres. A la part superior hi havia un temple dedicat al déu Marduk." }
+  fuente: "Libro, p. 200"
+  verificada: true
+
+# ---------- 4. Egipto: el Nilo y el faraón (págs. 202-205) ----------
+- id: hist-u09-037
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿Por qué se dice que Egipto es «un don del Nilo»?", va: "Per què es diu que Egipte és «un do del Nil»?" }
+  correcta: { es: "Porque sus crecidas dejaban un barro que fertilizaba la tierra", va: "Perquè les crescudes deixaven un fang que fertilitzava el sòl" }
+  incorrectas:
+    - { es: "Porque el Nilo llevaba oro", va: "Perquè el Nil portava or" }
+    - { es: "Porque el río separaba Egipto de Mesopotamia", va: "Perquè el riu separava Egipte de Mesopotàmia" }
+    - { es: "Porque los faraones vivían en barcos", va: "Perquè els faraons vivien en vaixells" }
+  explicacion: { es: "En medio del desierto, el Nilo daba agua, tierra fértil y era la vía de comunicación más importante.", va: "Enmig del desert, el Nil donava aigua, terra fèrtil i era la via de comunicació més important." }
+  fuente: "Libro, p. 202"
+  verificada: true
+
+- id: hist-u09-038
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿Qué eran las «tierras negras»?", va: "Què eren les «terres negres»?" }
+  correcta: { es: "La franja fértil a orillas del Nilo", va: "La franja fèrtil a la vora del Nil" }
+  incorrectas:
+    - { es: "El desierto", va: "El desert" }
+    - { es: "Las minas de carbón", va: "Les mines de carbó" }
+    - { es: "Las tierras de los templos", va: "Les terres dels temples" }
+  explicacion: { es: "El barro oscuro de la crecida fertilizaba esa franja: las tierras negras (terres negres). El desierto eran las tierras rojas.", va: "El fang fosc de la crescuda fertilitzava aquesta franja: les terres negres. El desert eren les terres roges." }
+  fuente: "Libro, p. 202"
+  verificada: true
+
+- id: hist-u09-039
+  tema: nilo
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "El Nilo atraviesa Egipto de norte a sur.", va: "El Nil travessa Egipte de nord a sud." }
+  explicacion: { es: "Lo atraviesa de sur a norte, hasta el delta y el mar Mediterráneo.", va: "El travessa de sud a nord, fins al delta i la mar Mediterrània." }
+  fuente: "Libro, p. 202"
+  verificada: true
+
+- id: hist-u09-040
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "Según la leyenda, ¿quién unificó el Alto y el Bajo Egipto y fue el primer faraón?", va: "Segons la llegenda, qui va unificar l'Alt i el Baix Egipte i va ser el primer faraó?" }
+  correcta: { es: "Menes", va: "Menes" }
+  incorrectas:
+    - { es: "Keops", va: "Kheops" }
+    - { es: "Ramsés II", va: "Ramsés II" }
+    - { es: "Tutankamón", va: "Tutankamon" }
+  explicacion: { es: "El rey Menes los unificó hacia el 3100 aC.", va: "El rei Menes els va unificar cap al 3100 aC." }
+  fuente: "Libro, p. 203"
+  verificada: true
+
+- id: hist-u09-041
+  tema: nilo
+  tipo: ordenar
+  pregunta: { es: "Ordena las etapas de la historia de Egipto", va: "Ordena les etapes de la història d'Egipte" }
+  elementos:
+    - { es: "Imperio Antiguo", va: "Imperi Antic" }
+    - { es: "Imperio Medio", va: "Imperi Mitjà" }
+    - { es: "Imperio Nuevo", va: "Imperi Nou" }
+  explicacion: { es: "Antiguo (3100-2050 aC), Medio (2050-1580 aC) y Nuevo (1580-31 aC).", va: "Antic (3100-2050 aC), Mitjà (2050-1580 aC) i Nou (1580-31 aC)." }
+  fuente: "Libro, p. 203"
+  verificada: true
+
+- id: hist-u09-042
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿Qué faraones mandaron construir las pirámides de Guiza?", va: "Quins faraons van manar edificar les piràmides de Gizeh?" }
+  correcta: { es: "Keops, Kefrén y Micerino", va: "Kheops, Kefren i Micerí" }
+  incorrectas:
+    - { es: "Ramsés II, Tutankamón y Akhenatón", va: "Ramsés II, Tutankamon i Akhenaton" }
+    - { es: "Menes, Mentuhotep II y Amenofis III", va: "Menes, Mentuhotep II i Amenofis III" }
+    - { es: "Hammurabi, Sargón y Nabucodonosor II", va: "Hammurabi, Sargon i Nabucodonosor II" }
+  explicacion: { es: "Keops, Kefrén y Micerino (Kheops, Kefren, Micerí) reinaron en el Imperio Antiguo.", va: "Kheops, Kefren i Micerí van regnar en l'Imperi Antic." }
+  fuente: "Libro, p. 203"
+  verificada: true
+
+- id: hist-u09-043
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿En qué etapa reinaron Hatshepsut, Tutankamón y Ramsés II?", va: "En quina etapa van regnar Hatxepsut, Tutankamon i Ramsés II?" }
+  correcta: { es: "En el Imperio Nuevo", va: "En l'Imperi Nou" }
+  incorrectas:
+    - { es: "En el Imperio Antiguo", va: "En l'Imperi Antic" }
+    - { es: "En el Imperio Medio", va: "En l'Imperi Mitjà" }
+    - { es: "En el imperio acadio", va: "En l'imperi accadi" }
+  explicacion: { es: "El Imperio Nuevo (1580-31 aC) fue una etapa de esplendor.", va: "L'Imperi Nou (1580-31 aC) va ser una etapa d'esplendor." }
+  fuente: "Libro, p. 203"
+  verificada: true
+
+- id: hist-u09-044
+  tema: nilo
+  tipo: numerica
+  respuesta: 3100
+  unidad: { es: "aC", va: "aC" }
+  pregunta: { es: "¿Hacia qué año antes de Cristo unificó Menes Egipto?", va: "Cap a quin any abans de Crist va unificar Menes Egipte?" }
+  explicacion: { es: "Hacia el 3100 aC empezó el Imperio Antiguo.", va: "Cap al 3100 aC va començar l'Imperi Antic." }
+  fuente: "Libro, p. 203"
+  verificada: true
+
+- id: hist-u09-045
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿Qué simbolizaba el látigo que lleva el faraón?", va: "Què simbolitzava el flagell que porta el faraó?" }
+  correcta: { es: "El poder para castigar a los enemigos", va: "El poder per a castigar els enemics" }
+  incorrectas:
+    - { es: "La autoridad y la protección del pueblo", va: "L'autoritat i la protecció del poble" }
+    - { es: "Que era un dios", va: "Que era un déu" }
+    - { es: "La protección del Bajo Egipto", va: "La protecció del Baix Egipte" }
+  explicacion: { es: "Látigo (flagell): castigar a los enemigos. Cayado de pastor: autoridad y protección. Barba postiza: divinidad.", va: "Flagell: castigar els enemics. Crossa de pastor: autoritat i protecció. Barba postissa: divinitat." }
+  fuente: "Libro, p. 204"
+  verificada: true
+
+- id: hist-u09-046
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "El faraón tenía todos los poderes. Además, la población creía que…", va: "El faraó exercia tots els poders. A més, la població pensava que…" }
+  correcta: { es: "era un dios con poderes mágicos, como provocar la crecida del Nilo", va: "era un déu amb poders màgics, com provocar la crescuda del Nil" }
+  incorrectas:
+    - { es: "lo elegía el pueblo cada año", va: "l'elegia el poble cada any" }
+    - { es: "no podía tener tierras", va: "no podia tindre terres" }
+    - { es: "obedecía a los escribas", va: "obeïa els escribes" }
+  explicacion: { es: "Era considerado un dios y hacía de intermediario entre las personas y los dioses.", va: "Era considerat un déu i intercedia entre les persones i les divinitats." }
+  fuente: "Libro, p. 204"
+  verificada: true
+
+- id: hist-u09-047
+  tema: nilo
+  tipo: multiple
+  pregunta: { es: "¿Quiénes gobernaban las provincias de Egipto y cobraban allí los impuestos?", va: "Qui governava les províncies d'Egipte i hi recaptava els impostos?" }
+  correcta: { es: "Los nobles", va: "Els nobles" }
+  incorrectas:
+    - { es: "Los escribas", va: "Els escribes" }
+    - { es: "Los sacerdotes", va: "Els sacerdots" }
+    - { es: "Los soldados", va: "Els soldats" }
+  explicacion: { es: "Los nobles eran familia del faraón o de su corte y tenían grandes tierras y riquezas.", va: "Els nobles eren membres de la família del faraó o de la seua cort i posseïen extenses terres i riqueses." }
+  fuente: "Libro, p. 205"
+  verificada: true
+
+- id: hist-u09-048
+  tema: nilo
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "Hatshepsut fue una reina que gobernó Egipto con plenos poderes, como faraona.", va: "Hatxepsut va ser una reina que va governar Egipte amb plens poders, com a faraona." }
+  explicacion: { es: "Hatshepsut (Hatxepsut) gobernó en el Imperio Nuevo y organizó una expedición al país de Punt.", va: "Hatxepsut va governar en l'Imperi Nou i va organitzar una expedició al país de Punt." }
+  fuente: "Libro, p. 205"
+  verificada: true
+
+# ---------- 5. El pueblo egipcio y sus formas de vida (págs. 206-209) ----------
+- id: hist-u09-049
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿A qué se dedicaba la mayor parte de la población egipcia?", va: "A què es dedicava la major part de la societat egípcia?" }
+  correcta: { es: "A cultivar la tierra", va: "A conrear la terra" }
+  incorrectas:
+    - { es: "Al comercio", va: "Al comerç" }
+    - { es: "A la artesanía", va: "A l'artesania" }
+    - { es: "Al ejército", va: "A l'exèrcit" }
+  explicacion: { es: "Era una sociedad sobre todo campesina: cultivaban las tierras del faraón, los nobles y los templos.", va: "Era una societat majoritàriament camperola: conreaven les terres del faraó, els nobles i els temples." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-050
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿Qué hacían muchos campesinos durante la crecida del Nilo, con los campos inundados?", va: "Què feien molts camperols durant la crescuda del Nil, amb els camps inundats?" }
+  correcta: { es: "Trabajaban en la construcción de pirámides, templos y palacios", va: "Treballaven en la construcció de piràmides, temples i palaus" }
+  incorrectas:
+    - { es: "Se iban a vivir a Mesopotamia", va: "Se n'anaven a viure a Mesopotàmia" }
+    - { es: "Se hacían escribas", va: "Es feien escribes" }
+    - { es: "No hacían nada hasta la cosecha", va: "No feien res fins a la collita" }
+  explicacion: { es: "El faraón los reclutaba para construir pirámides, templos y palacios.", va: "El faraó reclutava els camperols per a participar en la construcció de les piràmides, els temples i els palaus." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-051
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "Los comerciantes egipcios no usaban moneda. ¿Qué practicaban?", va: "Els comerciants egipcis no utilitzaven moneda. Què practicaven?" }
+  correcta: { es: "El trueque", va: "La barata" }
+  incorrectas:
+    - { es: "El préstamo", va: "El préstec" }
+    - { es: "La subasta", va: "La subhasta" }
+    - { es: "El ahorro", va: "L'estalvi" }
+  explicacion: { es: "El trueque (barata) es cambiar unas cosas por otras, sin usar dinero.", va: "La barata és canviar unes coses per altres, sense utilitzar diners." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-052
+  tema: sociedad
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "En el antiguo Egipto había muchísimas personas esclavas.", va: "A l'antic Egipte hi havia moltíssimes persones esclaves." }
+  explicacion: { es: "Según el libro, las personas esclavas no fueron muy numerosas. Casi todas eran del faraón.", va: "Segons el llibre, les persones esclaves no van ser molt nombroses. La majoria pertanyien al faraó." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-053
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "En Egipto, ¿quiénes solían convertirse en esclavos?", va: "A Egipte, qui se solia convertir en esclau?" }
+  correcta: { es: "Los prisioneros de guerra", va: "Els presoners de guerra" }
+  incorrectas:
+    - { es: "Los hijos de los nobles", va: "Els fills dels nobles" }
+    - { es: "Los escribas que se equivocaban", va: "Els escribes que s'equivocaven" }
+    - { es: "Los comerciantes extranjeros", va: "Els comerciants estrangers" }
+  explicacion: { es: "Trabajaban en el servicio doméstico, las obras públicas o las minas de oro y cobre.", va: "Treballaven en el servei domèstic, les obres públiques o les mines d'or i coure." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-054
+  tema: sociedad
+  tipo: ordenar
+  pregunta: { es: "Ordena la pirámide social egipcia, de arriba abajo", va: "Ordena la piràmide social egípcia, de dalt a baix" }
+  elementos:
+    - { es: "Faraón", va: "Faraó" }
+    - { es: "Nobles, sacerdotes, escribas y altos jefes del ejército", va: "Nobles, sacerdots, escribes i alts caps de l'exèrcit" }
+    - { es: "Artesanos, comerciantes, soldados, campesinos y sirvientes", va: "Artesans, comerciants, soldats, camperols i servents" }
+    - { es: "Esclavos", va: "Esclaus" }
+  explicacion: { es: "Arriba el faraón; abajo, los esclavos.", va: "A dalt, el faraó; a baix, els esclaus." }
+  fuente: "Libro, p. 207"
+  verificada: true
+
+- id: hist-u09-055
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿Qué podían hacer las mujeres egipcias, a diferencia de otras mujeres del mundo antiguo?", va: "Què podien fer les dones egípcies, a diferència d'altres dones del món antic?" }
+  correcta: { es: "Elegir esposo y tener y heredar propiedades", va: "Triar espòs i posseir i heretar propietats" }
+  incorrectas:
+    - { es: "Mandar siempre el ejército", va: "Manar sempre l'exèrcit" }
+    - { es: "No pagar nunca impuestos", va: "No pagar mai impostos" }
+    - { es: "Ser todas sacerdotisas", va: "Ser totes sacerdotesses" }
+  explicacion: { es: "También podían comprar y vender, ir a juicio y conservar sus bienes si se divorciaban.", va: "També podien comprar i vendre béns, emprendre accions legals i conservar els béns en cas de divorci." }
+  fuente: "Libro, p. 207"
+  verificada: true
+
+- id: hist-u09-056
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿Qué cultivaban los campesinos egipcios?", va: "Què conreaven els camperols egipcis?" }
+  correcta: { es: "Lino, trigo, cebada, frutas y hortalizas", va: "Lli, blat, ordi, fruites i hortalisses" }
+  incorrectas:
+    - { es: "Arroz y maíz", va: "Arròs i dacsa" }
+    - { es: "Café y cacao", va: "Café i cacau" }
+    - { es: "Patatas y tomates", va: "Creïlles i tomaques" }
+  explicacion: { es: "También criaban vacas, asnos y ocas.", va: "També criaven bestiar: vaques, ases, oques…" }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+- id: hist-u09-057
+  tema: sociedad
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "Las calles de las ciudades egipcias estaban limpias porque tenían alcantarillado.", va: "Els carrers de les ciutats egípcies estaven nets perquè tenien clavegueram." }
+  explicacion: { es: "Eran estrechas, tortuosas y muy sucias: no había alcantarillado y la basura se tiraba a la calle.", va: "Eren estrets, tortuosos i molt bruts: no hi havia clavegueram i les deixalles es llançaven al carrer." }
+  fuente: "Libro, p. 208"
+  verificada: true
+
+- id: hist-u09-058
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "En las casas de dos plantas de las ciudades egipcias, ¿qué había en la planta baja?", va: "En les cases de dues plantes de les ciutats egípcies, què hi havia a la planta baixa?" }
+  correcta: { es: "Los talleres artesanales", va: "Els tallers artesanals" }
+  incorrectas:
+    - { es: "Los dormitorios", va: "Els dormitoris" }
+    - { es: "Un templo", va: "Un temple" }
+    - { es: "La tumba de la familia", va: "La tomba de la família" }
+  explicacion: { es: "Abajo, los talleres; arriba, los dormitorios. En la azotea (terrat) se cocinaba y se tejía.", va: "A baix, els tallers artesanals; a dalt, els dormitoris. Al terrat es cuinava i es teixia." }
+  fuente: "Libro, p. 208"
+  verificada: true
+
+- id: hist-u09-059
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿De dónde sacaban el agua las casas egipcias?", va: "D'on obtenien l'aigua les cases egípcies?" }
+  correcta: { es: "Del Nilo o de pozos", va: "Del Nil o de pous" }
+  incorrectas:
+    - { es: "Del grifo, con agua corriente", va: "De l'aixeta, amb aigua corrent" }
+    - { es: "Del mar Rojo", va: "De la mar Roja" }
+    - { es: "De la lluvia de cada día", va: "De la pluja de cada dia" }
+  explicacion: { es: "En las casas no había agua corriente.", va: "A les cases no hi havia aigua corrent." }
+  fuente: "Libro, p. 208"
+  verificada: true
+
+- id: hist-u09-060
+  tema: sociedad
+  tipo: multiple
+  pregunta: { es: "¿Cómo eran las casas de los campesinos egipcios?", va: "Com eren les cases dels camperols egipcis?" }
+  correcta: { es: "Pequeñas, de adobe, en pueblos cerca del Nilo", va: "Xicotetes, d'atovó, en poblats pròxims al Nil" }
+  incorrectas:
+    - { es: "Grandes palacios de piedra", va: "Grans palaus de pedra" }
+    - { es: "Cabañas de madera en el desierto", va: "Cabanes de fusta al desert" }
+    - { es: "Cuevas excavadas en la roca", va: "Coves excavades a la roca" }
+  explicacion: { es: "Vivían en casas pequeñas de adobe (atovó) cerca del río.", va: "Vivien en cases xicotetes d'atovó, en poblats pròxims al riu Nil." }
+  fuente: "Libro, p. 206"
+  verificada: true
+
+# ---------- 6. Dioses, más allá y arte egipcio (págs. 210-215 y 221) ----------
+- id: hist-u09-061
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "¿Quién era el dios principal de los egipcios?", va: "Qui era el déu principal dels egipcis?" }
+  correcta: { es: "El Sol: Ra, Amón o Atón", va: "El Sol: Ra, Amon o Aton" }
+  incorrectas:
+    - { es: "Osiris", va: "Osiris" }
+    - { es: "Anubis", va: "Anubis" }
+    - { es: "Ishtar", va: "Ishtar" }
+  explicacion: { es: "Ra tenía cuerpo humano y cabeza de halcón, con el disco solar encima.", va: "Ra tenia cos humà i cap de falcó, amb el disc solar damunt." }
+  fuente: "Libro, p. 210"
+  verificada: true
+
+- id: hist-u09-062
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "Osiris era el dios…", va: "Osiris era el déu…" }
+  correcta: { es: "de los muertos y del más allá", va: "dels morts i del més enllà" }
+  incorrectas:
+    - { es: "del cielo", va: "del cel" }
+    - { es: "de la guerra", va: "de la guerra" }
+    - { es: "del viento", va: "del vent" }
+  explicacion: { es: "Isis protegía a las mujeres y la infancia, y Horus era el dios del cielo.", va: "Isis protegia les dones i la infantesa, i Horus era el déu del cel." }
+  fuente: "Libro, p. 210"
+  verificada: true
+
+- id: hist-u09-063
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "¿Qué dios, con cabeza de chacal, estaba relacionado con la momificación?", va: "Quin déu, amb cap de xacal, estava relacionat amb la momificació?" }
+  correcta: { es: "Anubis", va: "Anubis" }
+  incorrectas:
+    - { es: "Horus", va: "Horus" }
+    - { es: "Ra", va: "Ra" }
+    - { es: "Marduk", va: "Marduk" }
+  explicacion: { es: "Anubis se representaba con cabeza de chacal (xacal).", va: "Anubis es representava amb cap de xacal." }
+  fuente: "Libro, p. 212"
+  verificada: true
+
+- id: hist-u09-064
+  tema: dioses
+  tipo: verdadero_falso
+  respuesta: false
+  pregunta: { es: "En el santuario del templo egipcio podía entrar cualquier persona.", va: "Al santuari del temple egipci hi podia entrar qualsevol persona." }
+  explicacion: { es: "Solo podían entrar el faraón y los sacerdotes más importantes. Allí estaba la estatua del dios.", va: "Només hi podien entrar el faraó i els sacerdots més importants. Allí es guardava l'estàtua de la divinitat." }
+  fuente: "Libro, p. 211"
+  verificada: true
+
+- id: hist-u09-065
+  tema: dioses
+  tipo: ordenar
+  pregunta: { es: "Ordena las partes del templo egipcio, desde la entrada hasta el fondo", va: "Ordena les parts del temple egipci, des de l'entrada fins al fons" }
+  elementos:
+    - { es: "Avenida de esfinges", va: "Avinguda d'esfinxs" }
+    - { es: "Pilono (muro de entrada) con obeliscos", va: "Piló (mur d'accés) amb obeliscos" }
+    - { es: "Patio con columnas", va: "Pati amb columnes" }
+    - { es: "Sala cubierta", va: "Sala coberta" }
+    - { es: "Santuario", va: "Santuari" }
+  explicacion: { es: "Avenida de esfinges, pilono (piló), patio descubierto, sala cubierta y santuario con la estatua del dios.", va: "Avinguda d'esfinxs, piló, pati descobert, sala coberta i santuari amb l'estàtua de la divinitat." }
+  fuente: "Libro, p. 211"
+  verificada: true
+
+- id: hist-u09-066
+  tema: dioses
+  tipo: numerica
+  respuesta: 40
+  unidad: { es: "días", va: "dies" }
+  pregunta: { es: "En la momificación, ¿cuántos días dejaban secar el cuerpo en natrón?", va: "En la momificació, quants dies deixaven assecar el cos en natró?" }
+  explicacion: { es: "Cuarenta días. Antes sacaban los órganos, menos el corazón.", va: "Quaranta dies. Abans extreien els òrgans, excepte el cor." }
+  fuente: "Libro, p. 212"
+  verificada: true
+
+- id: hist-u09-067
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llamaban los vasos donde se guardaban algunos órganos del difunto?", va: "Com es deien els atifells on es col·locaven alguns òrgans del difunt?" }
+  correcta: { es: "Canopos", va: "Canopis" }
+  incorrectas:
+    - { es: "Sarcófagos", va: "Sarcòfags" }
+    - { es: "Ushebti", va: "Ushebti" }
+    - { es: "Amuletos", va: "Amulets" }
+  explicacion: { es: "Los vasos canopos (canopis). El cuerpo iba en el sarcófago y los ushebti eran estatuillas.", va: "Els canopis. El cos anava al sarcòfag i els ushebti eren estatuetes." }
+  fuente: "Libro, p. 212"
+  verificada: true
+
+- id: hist-u09-068
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "¿Qué tumbas eran las de los faraones del Imperio Antiguo?", va: "Quines tombes eren les dels faraons de l'Imperi Antic?" }
+  correcta: { es: "Las pirámides", va: "Les piràmides" }
+  incorrectas:
+    - { es: "Las mastabas", va: "Les mastabes" }
+    - { es: "Los hipogeos", va: "Els hipogeus" }
+    - { es: "Los zigurats", va: "Els zigurats" }
+  explicacion: { es: "Las mastabas eran de altos funcionarios; los hipogeos, excavados en la roca.", va: "Les mastabes eren dels alts funcionaris; els hipogeus, excavats a la roca." }
+  fuente: "Libro, p. 213"
+  verificada: true
+
+- id: hist-u09-069
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "¿Cómo se llaman las tumbas excavadas en la roca, con la entrada escondida para evitar saqueos?", va: "Com es diuen les tombes excavades a la roca, amb l'exterior dissimulat per a evitar els saquejos?" }
+  correcta: { es: "Hipogeos", va: "Hipogeus" }
+  incorrectas:
+    - { es: "Mastabas", va: "Mastabes" }
+    - { es: "Pirámides", va: "Piràmides" }
+    - { es: "Obeliscos", va: "Obeliscos" }
+  explicacion: { es: "Los hipogeos (hipogeus) del Valle de los Reyes y de las Reinas, como el de Tutankamón.", va: "Els hipogeus de la Vall dels Reis i la Vall de les Reines, com el de Tutankamon." }
+  fuente: "Libro, p. 213"
+  verificada: true
+
+- id: hist-u09-070
+  tema: dioses
+  tipo: numerica
+  respuesta: 1922
+  pregunta: { es: "¿En qué año descubrió Howard Carter la tumba de Tutankamón?", va: "En quin any va descobrir Howard Carter la tomba de Tutankamon?" }
+  explicacion: { es: "En 1922. Tenía los sellos intactos y el ajuar completo de un faraón.", va: "L'any 1922. Tenia els segells intactes i l'aixovar complet d'un faraó." }
+  fuente: "Libro, p. 221"
+  verificada: true
+
+- id: hist-u09-071
+  tema: dioses
+  tipo: multiple
+  pregunta: { es: "En la pintura egipcia, la cara se pintaba de perfil. ¿Y el ojo?", va: "En la pintura egípcia, la cara es dibuixava de perfil. I l'ull?" }
+  correcta: { es: "De frente", va: "De front" }
+  incorrectas:
+    - { es: "De perfil", va: "De perfil" }
+    - { es: "Cerrado", va: "Tancat" }
+    - { es: "No se pintaba", va: "No es dibuixava" }
+  explicacion: { es: "Cada parte en su forma más reconocible: piernas y cara de perfil; torso y ojo de frente.", va: "Cada part en la forma més reconeixible: cames i cara de perfil; tors i ull de front." }
+  fuente: "Libro, p. 215"
+  verificada: true
+
+- id: hist-u09-072
+  tema: dioses
+  tipo: verdadero_falso
+  respuesta: true
+  pregunta: { es: "En la pintura egipcia, los personajes más importantes se pintaban más grandes.", va: "En la pintura egípcia, els personatges més importants es dibuixaven de mida més gran." }
+  explicacion: { es: "Es el principio jerárquico: los más importantes, más grandes y delante del resto.", va: "És el principi jeràrquic: els més importants són de mida més gran i se situen davant de la resta." }
+  fuente: "Libro, p. 215"
+  verificada: true
