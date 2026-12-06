@@ -1,0 +1,38 @@
+# Unidad 4: Los materiales tecnológicos y su impacto ambiental (libro, págs. 116-123).
+# Los 6 temas son los 6 colores de la ruleta (en este orden). Mismos colores que el resumen impreso.
+id: u04-materiales
+orden: 4
+nombre: "Unidad 4: Los materiales tecnológicos"
+titulo: Carrera de los materiales
+descripcion: Juego de preguntas de Tecnología, unidad 4. Gira la ruleta, demuestra lo que sabes de materiales, madera y metales, y reúne los 6 colores.
+temas:
+  - id: materiales
+    nombre: Materias primas y materiales
+    corto: Materiales
+    emoji: "🧱"
+    color: "#FF9F43"
+  - id: propiedades
+    nombre: Las propiedades de los materiales
+    corto: Propiedades
+    emoji: "🔍"
+    color: "#5BA4FF"
+  - id: madera
+    nombre: La madera
+    corto: Madera
+    emoji: "🌳"
+    color: "#B79CFF"
+  - id: derivados
+    nombre: Derivados de la madera
+    corto: Derivados
+    emoji: "📦"
+    color: "#FFD23F"
+  - id: nofericos
+    nombre: Los metales no férricos
+    corto: No férricos
+    emoji: "🥫"
+    color: "#4ADE80"
+  - id: fericos
+    nombre: Los metales férricos y el medio ambiente
+    corto: Férricos
+    emoji: "🧲"
+    color: "#FF7AB6"

@@ -1,0 +1,15 @@
+# Materia: Tecnología (Tecnología y Digitalización). El libro está en castellano: solo castellano.
+id: tecnologia
+nombre: Tecnología
+emoji: "🔧"
+orden: 50
+solo_castellano: true
+personajes:
+  - { emoji: "🤖", nombre: Robot }
+  - { emoji: "🦫", nombre: Castor }
+  - { emoji: "🐝", nombre: Abeja }
+  - { emoji: "🦉", nombre: Búho }
+  - { emoji: "🐙", nombre: Pulpo }
+  - { emoji: "🦊", nombre: Zorro }
+  - { emoji: "🐢", nombre: Tortuga }
+  - { emoji: "🐧", nombre: Pingüino }

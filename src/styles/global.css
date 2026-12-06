@@ -642,6 +642,10 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
 /* Historia U9: reto de 2 respuestas, líneas del tiempo y pirámide social */
 .reto-a.duo button { border-color: var(--tc); background: color-mix(in srgb, var(--tc) 15%, transparent); }
 .ficha.small-ficha { min-height: 92px; }
+.pres input[type="range"] { width: 100%; accent-color: var(--fc); cursor: pointer; }
+.usos.dos { grid-template-columns: repeat(2, 1fr); }
+.grow.compact li { padding: 3px 10px; font-size: 14px; }
+.grow.compact li .em { font-size: 19px; }
 .tline { display: flex; border-radius: 12px; overflow: hidden; border: 2px solid var(--line); }
 .tline button { flex: var(--w) 1 0; min-width: 0; padding: 8px 4px; border: 0; border-right: 2px solid var(--bg); background: var(--c); color: var(--ink); font: inherit; font-size: 14px; font-weight: 800; line-height: 1.15; cursor: pointer; overflow-wrap: anywhere; }
 .tline button:last-child { border-right: 0; }

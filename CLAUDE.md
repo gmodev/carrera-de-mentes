@@ -28,3 +28,4 @@ Todo el detalle técnico está en README.md: léelo antes de nada.
 - Matemáticas: u03 Divisibilidad (72 preguntas).
 - Biología: u02 La geosfera (89 preguntas).
 - Inglés: u02 My week (72 preguntas). Solo en castellano (`solo_castellano: true`).
+- Tecnología: u04 Los materiales tecnológicos (60 preguntas). Solo en castellano (`solo_castellano: true`): el libro está en castellano.
