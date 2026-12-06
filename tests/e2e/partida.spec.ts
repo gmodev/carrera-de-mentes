@@ -281,9 +281,9 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
-  // Tienen resumen Matemáticas, Biología e Inglés (no Historia)
-  await expect(page.locator(".rescard")).toHaveCount(3);
-  await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(0);
+  // Tienen resumen Matemáticas, Biología, Inglés e Historia (solo la unidad 9)
+  await expect(page.locator(".rescard")).toHaveCount(4);
+  await expect(page.locator(".subject").filter({ hasText: "Historia" }).locator(".rescard")).toHaveCount(1);
   await page.getByRole("button", { name: "Ver el resumen de Unidad 3: Divisibilidad" }).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unidad 3: Divisibilidad");
@@ -365,7 +365,7 @@ test("resumen de Matemáticas: tarjeta en el menú, presentación con ejemplos y
   expect(errors).toEqual([]);
 });
 
-for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9], ["Unit 2: My week", 9]] as const) {
+for (const [unidad, n] of [["Unidad 3: Divisibilidad", 10], ["Unidad 2: La geosfera", 9], ["Unit 2: My week", 9], ["Unidad 9: Las primeras civilizaciones", 11]] as const) {
   test(`el resumen de ${unidad} se ve bien a 400 px, sin scroll horizontal`, async ({ page }) => {
     await page.setViewportSize({ width: 400, height: 800 });
     await page.goto("/");
@@ -532,5 +532,92 @@ test("resumen de Inglés: rutinas, días y preposiciones, máquina de frases, ta
   await expect(count).toHaveText("9 / 9");
   await page.getByRole("button", { name: "¡A jugar!" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Carrera de inglés: My week");
+  expect(errors).toEqual([]);
+});
+
+test("resumen de Historia U9: escrituras, etapas, Hammurabi, Nilo, faraón, pirámide, templo, momia, reto y valenciano", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Ver el resumen de Unidad 9: Las primeras civilizaciones" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Resumen · Unidad 9: Las primeras civilizaciones");
+  const count = page.locator(".pres-count");
+  const next = () => page.locator("#next").click();
+  await expect(count).toHaveText("1 / 11");
+
+  // 1. Escrituras y civilizaciones fluviales: al principio solo hay botones
+  await next();
+  await expect(page.locator("#eout")).toContainText("Toca un pueblo");
+  await page.getByRole("button", { name: "🔤 Fenicios" }).click();
+  await expect(page.locator("#eout")).toContainText("22 consonantes");
+  await page.getByRole("button", { name: "🐊 Egipto" }).click();
+  await expect(page.locator("#cout")).toContainText("Nilo");
+  // 2. Etapas de Mesopotamia y leyes de Hammurabi
+  await next();
+  await page.locator('#tmeso [data-k="2"]').click();
+  await expect(page.locator("#mout")).toContainText("Hammurabi");
+  await page.getByRole("button", { name: /¿Qué castigo le toca\?/ }).click();
+  await expect(page.locator("#lout")).toContainText("Se le corta la mano");
+  // 3. Quién es quién y Babilonia (se cambia de pestaña)
+  await next();
+  await page.getByRole("button", { name: "✍️ Escribas" }).click();
+  await expect(page.locator("#gout")).toContainText("minoría privilegiada");
+  await expect(page.locator("#babilonia")).toBeHidden();
+  await page.getByRole("button", { name: "✨ Babilonia" }).click();
+  await page.locator('#babs [data-k="0"]').click();
+  await expect(page.locator('#babs [data-k="0"]')).toContainText("ladrillos vidriados azules");
+  // 4a. El año del Nilo (los pasos salen uno a uno) y las etapas de Egipto
+  await next();
+  await expect(page.locator("#nsteps li")).toHaveCount(0);
+  await page.getByRole("button", { name: /Llega la crecida/ }).click();
+  await expect(page.locator("#nsteps li.warn")).toContainText("hambre");
+  await page.locator('#tegi [data-k="0"]').click();
+  await expect(page.locator("#egout")).toContainText("pirámides de Guiza");
+  // 4b. Atributos del faraón
+  await next();
+  await page.getByRole("button", { name: "🪢 Látigo" }).click();
+  await expect(page.locator("#aout")).toContainText("castigar a los enemigos");
+  // 5. Verdadero o falso y la pirámide social, piso a piso
+  await next();
+  await page.locator('#vf [data-v="0"]').click();
+  await expect(page.locator("#vfc")).toHaveClass(/\bok\b/);
+  for (let k = 0; k < 4; k++) await page.locator("#piso").click();
+  await expect(page.locator("#pyr div")).toHaveCount(4);
+  await expect(page.locator("#piso")).toBeDisabled();
+  // 6a. El templo: hay que recorrerlo en orden
+  await next();
+  await page.locator('#templo [data-k="4"]').click();
+  await expect(page.locator("#camino li")).toHaveCount(0);
+  for (const k of [0, 1, 2, 3, 4]) await page.locator(`#templo [data-k="${k}"]`).click();
+  await expect(page.locator("#camino li")).toHaveCount(5);
+  await expect(page.locator("#camino li").last()).toContainText("Santuario");
+  // 6b. Momificación paso a paso y tumbas
+  await next();
+  for (let k = 0; k < 4; k++) await page.locator("#momia").click();
+  await expect(page.locator("#msteps li")).toHaveCount(4);
+  await expect(page.locator("#momia")).toBeDisabled();
+  await page.getByRole("button", { name: "⛰️ Hipogeo" }).click();
+  await expect(page.locator("#tout")).toContainText("1922");
+  // Mini-reto: falla la primera y acierta todas
+  await next();
+  const civs = ["meso", "egipto", "meso", "egipto", "meso", "egipto", "meso", "egipto", "meso", "egipto", "meso", "egipto"];
+  for (const [k, civ] of civs.entries()) {
+    if (k === 0) {
+      await page.locator('[data-a="egipto"]').click();
+      await expect(page.locator("#rout")).toContainText("Casi");
+    }
+    await page.locator(`[data-a="${civ}"]`).click();
+    await expect(page.locator("#rout")).toContainText("¡Eso es!");
+    await page.getByRole("button", { name: "Siguiente →" }).first().click();
+  }
+  await expect(page.locator(".reto-q")).toContainText("11 de 12 a la primera");
+  await next();
+  await expect(count).toHaveText("11 / 11");
+
+  // En valenciano, la presentación también cambia
+  await page.getByRole("button", { name: "Valencià" }).click();
+  await page.locator(".pips button").nth(1).click();
+  await page.getByRole("button", { name: "🐊 Egipte" }).click();
+  await expect(page.locator("#cout")).toContainText("Nil");
   expect(errors).toEqual([]);
 });
