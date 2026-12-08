@@ -1,11 +1,21 @@
 /**
  * Mazos de preguntas por tema: se sacan sin repetir hasta agotar el tema;
- * entonces se vuelve a barajar. Con `weight` (modo Repaso) las preguntas con
- * más peso (las que cuestan) salen primero; entre iguales, al azar.
+ * entonces se vuelve a barajar. Con `weight` las preguntas con más peso salen
+ * primero; entre iguales, al azar. En modo Repaso el peso es lo que cuesta;
+ * en modo Normal (`freshFirst`), hace cuánto salió cada una.
  */
 import { shuffle, type Rng } from "./rng";
 
 export type WeightFn = (id: string) => number;
+
+/**
+ * Modo Normal: primero las que nunca han salido (`lastSeen` = 0), al azar;
+ * después, de la que salió hace más tiempo a la más reciente. Así no se
+ * repiten de una partida a otra hasta haber pasado por todas.
+ */
+export const freshFirst =
+  (lastSeen: (id: string) => number): WeightFn =>
+  (id) => -lastSeen(id);
 
 export function orderPile(ids: readonly string[], rng: Rng, weight?: WeightFn): string[] {
   const shuffled = shuffle(ids, rng);
