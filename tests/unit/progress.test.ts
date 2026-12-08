@@ -55,6 +55,15 @@ describe("progreso", () => {
     expect(isMastered(s.stat(U, "c"))).toBe(true);
   });
 
+  it("lastSeen: cuándo salió por última vez (0 si nunca)", () => {
+    const s = new ProgressStore(memory());
+    expect(s.lastSeen(U, "a")).toBe(0);
+    s.record(U, "a", true, 100);
+    s.record(U, "a", false, 250);
+    expect(s.lastSeen(U, "a")).toBe(250);
+    expect(s.lastSeen("otra/u1", "a")).toBe(0);
+  });
+
   it("borrar el progreso de una unidad", () => {
     const s = new ProgressStore(memory());
     s.record(U, "a", true);

@@ -5,7 +5,7 @@
  */
 import type { Pregunta, Subject, Texto, Unit } from "../../data/schema";
 import { unitKey } from "../../data/keys";
-import { Deck } from "../../game/deck";
+import { Deck, freshFirst } from "../../game/deck";
 import { shuffle } from "../../game/rng";
 import {
   TURN_LIMIT, advance, createGame, current, fiftyRemove, missingThemes, ranking, recordAnswer, uniqueMissed, useFifty, wedgeCount,
@@ -80,7 +80,12 @@ export function startGame(app: App, cfg: GameConfig) {
   const s: Session = {
     ...cfg,
     game: createGame(cfg.players),
-    deck: new Deck(idsByTheme(cfg.unit), app.rng, cfg.review ? (id) => app.progress.weight(key, id) : undefined),
+    // Repaso: primero lo que cuesta. Normal: primero lo que no ha salido o salió hace más tiempo.
+    deck: new Deck(
+      idsByTheme(cfg.unit),
+      app.rng,
+      cfg.review ? (id) => app.progress.weight(key, id) : freshFirst((id) => app.progress.lastSeen(key, id)),
+    ),
     // Con varios jugadores, primero se anuncia quién empieza.
     phase: cfg.players.length > 1 ? "handoff" : "wheel",
     // Al empezar, el puntero señala el centro del comodín (no una línea entre colores).

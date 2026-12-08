@@ -77,6 +77,11 @@ export class ProgressStore {
     return this.data.units[unit]?.[qid];
   }
 
+  /** Cuándo se contestó por última vez (ms); 0 si nunca ha salido. */
+  lastSeen(unit: string, qid: string): number {
+    return this.stat(unit, qid)?.t ?? 0;
+  }
+
   /** Peso para el modo Repaso: >0 = «me cuesta»; cuanto más, antes sale. */
   weight(unit: string, qid: string): number {
     return weightOf(this.stat(unit, qid));
